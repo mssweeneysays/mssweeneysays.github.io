@@ -42,7 +42,7 @@ body.parent .s{display:none!important}
 /* Header */
 .hero{background:var(--cobalt);color:#fff;border-radius:22px;padding:22px 20px 20px;margin-top:12px;box-shadow:0 10px 24px -14px rgba(45,107,255,.8)}
 .eyebrow{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.9}
-.hero h1{font-size:34px;line-height:1.05;font-weight:800;margin-top:8px}
+.hero h1{font-size:34px;line-height:1.4;font-weight:800;margin-top:8px}
 .hl{background:var(--yellow);color:var(--ink);padding:0 .18em;border-radius:6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .hero .sub{margin-top:10px;font-weight:600;opacity:.95}
 .deadline{display:flex;gap:10px;align-items:stretch;margin-top:16px}
@@ -196,3 +196,6 @@ footer .share{justify-self:start;margin-top:4px}
 .ask{background:var(--paper)}
 .guide-card{background:var(--yellow)}
 .guide-card .dl{background:#fff}
+
+/* Highlights must never overlap the line above or below: a highlighted heading needs line-height >= 1.4 (Manrope's highlight box is ~1.37em tall). */
+:is(h1,h2,h3):has(.hl,mark){line-height:1.4!important}
