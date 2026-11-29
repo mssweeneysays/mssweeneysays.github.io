@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UC Last Call: 10 checks in under 30 minutes</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Submitting your UC application at the last minute? 10 quick checks that take about 28 minutes, so you submit in a better spot. From a former admissions reader.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ms Sweeney Says">
+<meta property="og:title" content="UC Last Call: 10 checks in under 30 minutes">
+<meta property="og:description" content="No time for big fixes? Do these 10 quick checks before you hit submit.">
+<meta property="og:url" content="https://mssweeneysays.github.io/uc-last-call/">
+<meta property="og:image" content="https://mssweeneysays.github.io/uc-last-call/og.png?v=2026-11-29">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="UC Last Call: 10 checks in under 30 minutes.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: older sister at your elbow the night before; calm, fast, no doom.
+   IDEA: a last-call checklist you tick off with a timer running, not a lecture.
+   LAYOUT: one phone column; cobalt header with live countdown, "short on time" box, 10 tickable checks with minutes and a why line, take, what's next, sources.
+   After the deadline the header swaps to a "deadline passed" note that points to /uc-after-submit/. */
+
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f1e6,#0c1f1c);--paper:light-dark(#fffdf7,#13302b);--ink:light-dark(#0e3b34,#eef3ef);--soft:light-dark(#4b6660,#a9c2bb);
+--cobalt:#2457f5;--yellow:#ffd43b;--jade:light-dark(#11a877,#36d39c);--coral:light-dark(#e2504d,#ff7d78);--line:light-dark(#e3dccb,#24443e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:720px;margin:0 auto;padding:0 max(4vw,16px)}
+.draft{background:var(--coral);color:#fff;text-align:center;font-weight:700;font-size:14px;padding:8px 12px}
+header{background:var(--cobalt);color:#fff;padding:28px 0 30px}
+.brand{font-weight:800;font-size:15px;margin:0 0 14px}
+.brand mark{background:var(--yellow);color:#0b2a26;padding:0 5px;border-radius:3px}
+h1{font-size:clamp(32px,7vw,46px);line-height:1.05;margin:0 0 14px;text-wrap:balance}
+h1 mark{background:var(--yellow);color:#0b2a26;padding:0 6px;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.promise{font-size:17px;margin:0 0 20px;max-width:34em}
+.bar{display:flex;flex-wrap:wrap;gap:10px}
+.seg{display:inline-flex;background:rgba(255,255,255,.16);border-radius:999px;padding:4px}
+.seg button,.btn{font:700 15px Manrope,sans-serif;border:0;border-radius:999px;min-height:44px;padding:0 18px;cursor:pointer}
+.seg button{background:transparent;color:#fff}
+.seg button[aria-pressed=true]{background:#fff;color:var(--cobalt)}
+.btn{background:var(--yellow);color:#0b2a26;box-shadow:0 3px 0 #0b2a26}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 #0b2a26}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+section{padding:32px 0 8px}
+h2{font-size:26px;line-height:1.15;margin:0 0 6px}
+.sub{color:var(--soft);margin:0 0 18px}
+.hand{font-family:Caveat,cursive;font-size:22px;line-height:1.1;color:var(--cobalt)}
+:root[data-theme=dark] .hand{color:#8fb0ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .hand{color:#8fb0ff}}
+.page{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 18px 8px;box-shadow:0 10px 24px -18px rgba(0,0,0,.45)}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:88px minmax(0,1fr);gap:14px;padding:0 0 16px;position:relative}
+.tl li::before{content:"";position:absolute;left:96px;top:10px;bottom:-4px;border-left:2px dashed var(--line)}
+.tl li:last-child::before{display:none}
+.when{font-weight:800;font-size:15px;white-space:nowrap;padding-top:2px}
+.what{padding-left:14px;position:relative}
+.what::before{content:"";position:absolute;left:-9px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--cobalt);border:2px solid var(--paper)}
+.what b{display:block}
+.what p{margin:2px 0 0;color:var(--soft);font-size:15px}
+.hl{background:linear-gradient(transparent 45%,var(--yellow) 45%,var(--yellow) 90%,transparent 90%);color:inherit}
+:root[data-theme=dark] .hl{background:linear-gradient(transparent 45%,rgba(255,212,59,.45) 45%,rgba(255,212,59,.45) 90%,transparent 90%)}
+.tl .hand{display:block;margin-top:4px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:600px){.pair{grid-template-columns:minmax(0,1fr)}.tl li{grid-template-columns:72px minmax(0,1fr)}.tl li::before{left:80px}}
+.card{border-radius:14px;padding:18px;color:#0b2a26}
+.card.do{background:#c9f2e1}.card.dont{background:#ffd9d6}
+.card .tag{font-weight:800;font-size:14px;margin:0}
+.card h3{font-size:21px;line-height:1.2;margin:4px 0 8px}
+.card p{margin:0 0 8px;font-size:15px}
+.prog{display:flex;align-items:center;gap:12px;margin:0 0 12px;font-weight:700}
+.meter{flex:1;height:12px;background:var(--line);border-radius:999px;overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:var(--jade);transition:width .3s}
+@media(prefers-reduced-motion:reduce){.meter i{transition:none}}
+.group{margin:18px 0 6px;font-weight:800;font-size:15px;color:var(--soft)}
+.check{list-style:none;margin:0;padding:0}
+.check li{border-bottom:1px solid var(--line)}
+.check label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;padding:12px 0;cursor:pointer;min-height:44px}
+.check input{width:24px;height:24px;margin:2px 0 0;accent-color:var(--jade)}
+.check span b{display:block}
+.check span small{display:block;color:var(--soft);font-size:14px;margin-top:2px}
+.check input:checked+span b{text-decoration:line-through;text-decoration-color:var(--jade);text-decoration-thickness:2px}
+.only{display:inline-block;font-size:12px;font-weight:800;background:var(--line);border-radius:4px;padding:1px 6px;margin-left:4px;vertical-align:2px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--soft)}
+.take{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:start}
+.face{width:64px;height:64px;border-radius:50%;background:var(--cobalt);color:#fff;display:grid;place-items:center;font-weight:800;font-size:22px}
+.take blockquote{margin:0;font-size:17px}
+.label{font-size:13px;color:var(--soft);margin-top:6px}
+.review{background:var(--yellow);color:#0b2a26;font-weight:800;font-size:12px;border-radius:4px;padding:1px 6px}
+.src{font-size:14px;color:var(--soft);padding-left:18px}
+.src li{margin-bottom:6px}
+.src a{color:inherit;overflow-wrap:anywhere}
+footer{padding:28px 0 48px;font-size:15px}
+footer a{color:var(--cobalt);font-weight:700}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#0b2a26;color:#fff;padding:10px 16px;border-radius:999px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+[data-p]{display:none}
+body.parent [data-s]{display:none}
+body.parent [data-p]{display:revert}
+
+.count{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.16);border-radius:12px;padding:10px 14px;margin:0 0 18px;font-weight:800;font-size:17px}
+.count b{background:var(--yellow);color:#0b2a26;border-radius:6px;padding:2px 8px;font-variant-numeric:tabular-nums}
+.count small{display:block;font-weight:600;font-size:13px;opacity:.9}
+.closed{background:var(--yellow);color:#0b2a26;border-radius:14px;padding:16px 18px;margin:0 0 18px;display:none}
+.closed a{color:#0b2a26;font-weight:800}
+body.over .closed{display:block}body.over .count{display:none}
+.fast{background:var(--paper);border:2px dashed var(--cobalt);border-radius:14px;padding:14px 16px;margin:0 0 6px}
+.fast p{margin:0}
+.mins{display:inline-block;font-size:12px;font-weight:800;background:var(--cobalt);color:#fff;border-radius:4px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+.star{color:#c99a00;margin-right:4px}
+:root[data-theme=dark] .star{color:var(--yellow)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .star{color:var(--yellow)}}
+.why{display:block;color:var(--ink);font-size:14px;margin-top:6px;padding-left:10px;border-left:3px solid var(--yellow)}
+.why i{font-style:normal;font-weight:800;color:var(--soft)}
+.why a{color:var(--cobalt);font-weight:700}
+.help{background:#c9f2e1;color:#0b2a26;border-radius:14px;padding:16px 18px;margin-top:14px}
+.help p{margin:0 0 6px}.help p:last-child{margin:0}
+.next{display:grid;gap:12px}
+.next a{display:block;background:var(--paper);border:2px solid var(--ink);border-radius:14px;padding:14px 16px;color:var(--ink);text-decoration:none;font-weight:800;box-shadow:0 4px 0 var(--ink)}
+.next a small{display:block;font-weight:600;color:var(--soft)}
+.next a:active{transform:translateY(2px);box-shadow:0 2px 0 var(--ink)}
+</style>
+</head>
+<body>
+<div class="draft">Draft for Amanda: not live yet. Check the facts and the take, then flip it live.</div>
+<header>
+  <div class="wrap">
+    <p class="brand">Ms <mark>Sweeney</mark> Says</p>
+    <h1>UC last call: <mark>10 checks in under 30 minutes.</mark></h1>
+    <p class="promise" data-s>No time for big fixes? You don't need them. These 10 quick checks catch the mistakes that cost the most, so you hit submit in a better spot than you're in right now.</p>
+    <p class="promise" data-p>No time for big fixes? Your student doesn't need them. These 10 quick checks catch the mistakes that cost the most. Sit with them for 30 minutes and they'll submit in a better spot.</p>
+    <div class="count" id="count-box" aria-live="polite"><span>Time left: <b id="left">…</b><small>Due Mon, Nov 30, 11:59 PM Pacific (2:59 AM Tue Eastern)</small></span></div>
+    <div class="closed"><p><b>The fall 2027 UC deadline has passed.</b> Submitted? <a href="../uc-after-submit/">Here's what UC does next, and what you do while you wait →</a></p></div>
+    <div class="bar">
+      <div class="seg" role="group" aria-label="Who's reading">
+        <button type="button" id="mS" aria-pressed="true">Student</button>
+        <button type="button" id="mP" aria-pressed="false">Parent</button>
+      </div>
+      <button type="button" class="btn" id="share">Share this ⧉</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+<section>
+  <h2 data-s>Your 10 checks</h2>
+  <h2 data-p>Your student's 10 checks</h2>
+  <p class="sub">About 28 minutes in total. Tap to check things off. Your checks stay on this phone.</p>
+  <div class="fast">
+    <p data-s><b><span class="star">★</span>Short on time? Do the 3 starred checks first.</b> About 11 minutes. Then do as many of the rest as you can.</p>
+    <p data-p><b><span class="star">★</span>Short on time? Start with the 3 starred checks.</b> About 11 minutes. Then work down the list together.</p>
+  </div>
+  <div class="prog" style="margin-top:14px"><div class="meter"><i id="bar"></i></div><span id="done-count">0 of 10</span></div>
+  <div id="list"></div>
+  <div class="help" data-p>
+    <p><b>How to help without taking over</b></p>
+    <p>For check 1, read the transcript out loud while your student looks at the screen. Two people catch more than one.</p>
+    <p>Let them write their own words. Your job tonight is a second set of eyes and a calm room.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Ms Sweeney's take</h2>
+  <div class="take">
+    <div class="face" aria-hidden="true">MS</div>
+    <div>
+      <blockquote>"An honest C doesn't sink you. A hidden one can. None of these checks rewrite your application. They make sure the one you have says what's true, clearly."</blockquote>
+      <p class="label">My take, from reading applications. Not a UC rule. <span class="review">draft for Amanda</span></p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>After you hit submit</h2>
+  <div class="next">
+    <a href="../uc-after-submit/">What UC does from December to July <small>The emails to watch for and the 1 thing not to do while you wait.</small></a>
+    <a href="../piq/">Stuck on a PIQ? <small>The fill-in-the-blank sheet for all 8 questions.</small></a>
+    <a href="../">Applying somewhere else too? <small>Find your school's one-page cheat sheet.</small></a>
+  </div>
+</section>
+
+<section>
+  <h2>Sources</h2>
+  <ol class="src">
+    <li><a href="https://admission.universityofcalifornia.edu/counselors/_files/documents/2026-counselor-conference-ada-pdfs/cc-ucop-and-campus-updates_ada.pdf">UC 2026 counselor conference: filing deadline Monday, Nov 30, 2026</a></li>
+    <li><a href="https://apply.universityofcalifornia.edu/docs/StatementOfIntegrity.pdf">UC Statement of Application Integrity (grades must reflect official records, including repeats)</a></li>
+    <li><a href="https://admissions.ucmerced.edu/node/1801">UC Merced: Tips for applying to the UC (don't work from memory)</a></li>
+    <li><a href="https://admission.universityofcalifornia.edu/counselors/_files/documents/2024-counselor-conference-materials/pdfs-with-notes/2024-post-decision-release-pdf-with-notes.pdf">UC counselor materials: admission is provisional until transcripts are verified</a></li>
+    <li><a href="https://admissions.ucsc.edu/resources-support/conditions-admission-faq">UC Santa Cruz: Conditions of admission FAQ (senior-year courses, repeats)</a></li>
+    <li><a href="https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/personal-insight-questions.html">UC: Personal insight questions (4 of 8, 350 words each)</a></li>
+    <li><a href="https://admission.universityofcalifornia.edu/counselors/_files/documents/2023-counselor-conference/remediated-pdfs/all-in-the-details_maximizing-the-activities-and-awards-section-remediated-pdf.pdf">UC counselor materials: Activities &amp; awards (350 characters, quality over quantity)</a></li>
+    <li><a href="https://admission.universityofcalifornia.edu/counselors/_files/documents/2023-counselor-conference/remediated-pdfs/pitfalls-pointers_successfully-navigating-the-uc-application-remediated-pdf.pdf">UC counselor materials: Additional comments limits, fee waiver</a></li>
+    <li><a href="https://admission.universityofcalifornia.edu/counselors/_files/documents/2024-counselor-conference-materials/remediated-pdfs/2024_uc-application-101_ada.pdf">UC counselor materials: alternate majors for selective majors</a></li>
+    <li><a href="https://admission.universityofcalifornia.edu/counselors/2025-counselor-conference-pdfs/ada-pdfs/cc-uc-app-basics_ada.pdf">UC counselor materials: fees ($80 per campus, $95 non-residents), accept the waiver before you submit</a></li>
+    <li><a href="https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/filling-out-the-application.html">UC: Filling out the application (fee waiver covers up to 4 campuses)</a></li>
+  </ol>
+</section>
+</main>
+
+<footer class="wrap">
+  <p><b>Applying somewhere else too?</b> Find your school's one-page cheat sheet: <a href="https://mssweeneysays.github.io/">mssweeneysays.github.io</a></p>
+  <p>Follow <b>@mssweeneysays</b> so you don't miss what's next. And that's what Ms Sweeney says.</p>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const ITEMS=[
+ {id:"grades",star:1,m:6,t:"Your grades match your transcript.",d:"Open your transcript next to the Academic History section. Check every class name, grade and year. Copy what's printed, not what you remember. Retook a class? List it both times, even the D you fixed.",w:"UC says",y:"Self-reported grades must match your official records, repeats included. If you get in, UC checks your final transcript, and a mismatch can get an admission canceled."},
+ {id:"senior",m:2,t:"Your senior classes and test scores are in.",d:"Every class you're taking now should show as In Progress (IP) or Planned (PL). Add any AP or IB scores you already have.",w:"UC says",y:"UC counts the senior classes you list when it picks students. If your schedule changes later, you have to tell them."},
+ {id:"first",star:1,m:4,t:"Each PIQ's first sentence answers the question.",d:"Read only the first sentence of each of your 4 answers. Does it say what you did? If it starts with a quote, a definition or \"Ever since I was little,\" cut it and start with sentence 2.",w:"UC says",y:"You answer 4 of the 8 questions, 350 words max each. Readers judge what you say about yourself, not fancy writing.",link:["../piq/","Stuck on one? Use the PIQ sheet →"]},
+ {id:"aloud",m:3,t:"Read each PIQ out loud once.",d:"You'll hear typos, a wrong school name and sentences that never end. Look at each one after you paste it in, too. Curly quotes and dashes can turn into odd symbols.",w:"Ms Sweeney",y:"Your ear catches what your eyes skip. And once you submit, your PIQs are locked."},
+ {id:"numbers",m:5,t:"Every activity has a number in it.",d:"Add one number to each description: people you led, dollars raised, hours tutored, customers served. Use real averages for hours per week and weeks per year. Jobs and family duties count. Put them in.",w:"UC says",y:"You get 350 characters per description, and work and volunteer entries get 250 more for the organization. UC says quality beats quantity."},
+ {id:"context",m:3,t:"Your context is in Additional Comments.",d:"Did your grades dip one semester? Do you work 20 hours a week, care for a sibling, or go to a school that limits APs? Write 2 or 3 plain sentences. This isn't a 5th essay.",w:"UC says",y:"There are 2 boxes: 550 characters in Academic History, and 550 words after the PIQs."},
+ {id:"majors",m:2,t:"Your campuses and majors are on purpose.",d:"Check that every campus you meant to pick is there. Applying to a hard-to-get-into major? If the campus offers an alternate major, pick one you'd be happy in.",w:"UC says",y:"UC recommends an alternate major for selective majors, where the campus offers one."},
+ {id:"waiver",m:1,t:"Your fee waiver is accepted and your support boxes are checked.",d:"If the app offered you a fee waiver, click to accept it. Then look at Scholarships & support programs and check anything that fits you.",w:"UC says",y:"You have to accept the waiver before you submit. It covers up to 4 campuses. Fees are $80 per campus ($95 for non-residents)."},
+ {id:"email",m:1,t:"Your email works and your name matches your transcript.",d:"Use an email you'll check all spring, not a school email that shuts off in June. Use your legal name, spelled the way your transcript spells it.",w:"Ms Sweeney",y:"Everything after this comes by email: confirmations, portals, and sometimes a request to prove something."},
+ {id:"submit",star:1,m:1,t:"Submit early and save the proof.",d:"Don't wait for 11:58. After you submit, screenshot the confirmation page, find the confirmation email (check spam), and save a PDF of your application.",w:"Ms Sweeney",y:"The deadline is in Pacific time. On the East Coast, that's 2:59 AM. Don't make it a race with the clock.",link:["../uc-after-submit/","Submitted? Here's what happens next →"]}
+];
+const KEY="ms-uc-last-call";
+let done={};
+try{done=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){done={}}
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById("list").innerHTML='<ul class="check">'+ITEMS.map((i,k)=>'<li><label><input type="checkbox" data-id="'+i.id+'"'+(done[i.id]?" checked":"")+'><span><b>'+(i.star?'<span class="star" aria-label="Do first">★</span>':'')+(k+1)+'. '+esc(i.t)+' <span class="mins">'+i.m+' min</span></b><small>'+esc(i.d)+'</small><span class="why"><i>'+esc(i.w)+':</i> '+esc(i.y)+(i.link?' <a href="'+i.link[0]+'">'+esc(i.link[1])+'</a>':'')+'</span></span></label></li>').join('')+'</ul>';
+const bar=document.getElementById("bar"),cnt=document.getElementById("done-count");
+const upd=()=>{const n=ITEMS.filter(i=>done[i.id]).length;bar.style.width=(n/ITEMS.length*100)+"%";cnt.textContent=n===ITEMS.length?"All 10 done. Go hit submit!":n+" of "+ITEMS.length};
+upd();
+document.getElementById("list").addEventListener("change",e=>{const id=e.target.dataset.id;if(!id)return;done[id]=e.target.checked;try{localStorage.setItem(KEY,JSON.stringify(done))}catch(err){}upd()});
+// Countdown to Mon Nov 30, 2026, 11:59 PM Pacific (PST, UTC-8) = Dec 1, 07:59 UTC
+const DUE=Date.UTC(2026,11,1,7,59,0),left=document.getElementById("left");
+const tick=()=>{const ms=DUE-Date.now();if(ms<=0){document.body.classList.add("over");return false}
+ const h=Math.floor(ms/3600000),m=Math.floor(ms%3600000/60000);left.textContent=(h>=48?Math.floor(h/24)+" days "+(h%24)+" hrs":h+" hrs "+m+" min");return true};
+if(tick()){const t=setInterval(()=>{if(!tick())clearInterval(t)},30000)}
+const mS=document.getElementById("mS"),mP=document.getElementById("mP");
+const setMode=(p,save)=>{document.body.classList.toggle("parent",p);mS.setAttribute("aria-pressed",String(!p));mP.setAttribute("aria-pressed",String(p));if(save){try{localStorage.setItem(KEY+"-mode",p?"p":"s")}catch(err){}}};
+let start=location.hash==="#parent";
+if(!start){try{start=localStorage.getItem(KEY+"-mode")==="p"}catch(err){}}
+setMode(start,false);
+mS.addEventListener("click",()=>setMode(false,true));
+mP.addEventListener("click",()=>setMode(true,true));
+addEventListener("hashchange",()=>setMode(location.hash==="#parent",false));
+const toast=document.getElementById("toast");
+const say=m=>{toast.textContent=m;toast.classList.add("on");setTimeout(()=>toast.classList.remove("on"),2000)};
+document.getElementById("share").addEventListener("click",async()=>{
+ const url=location.href.split("#")[0];
+ try{if(navigator.share){await navigator.share({title:"UC Last Call: 10 checks in under 30 minutes",url});return}}catch(err){if(err&&err.name==="AbortError")return}
+ try{await navigator.clipboard.writeText(url);say("Link copied")}catch(err){say("Copy the link from the address bar")}
+});
+}
+</script>
+</body>
+</html>
