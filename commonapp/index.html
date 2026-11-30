@@ -56,6 +56,9 @@ h1{font-size:clamp(30px,7vw,42px);line-height:1.4;margin:0 0 12px;text-wrap:bala
 .btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
 .btn.wide{width:100%;border-radius:14px;padding:12px 16px;margin-top:14px}
 .btn.ghost{background:#fff}
+.btn.book{width:100%;border-radius:14px;min-height:52px;font-size:16px;margin:0 0 14px}
+#share{background:#fff}
+body.parent .btn.book[data-p]{display:flex!important}
 :focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
 main section{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px 18px;margin-top:16px}
 h2{font-size:25px;line-height:1.2;margin:0 0 6px;text-wrap:balance}
@@ -146,6 +149,8 @@ footer a{color:var(--cobalt);font-weight:800}
     <p class="promise" data-s>Have a draft? Run the same 10 checks a college reader makes. About 45 minutes, and you can do it all on your phone.</p>
     <p class="promise" data-p>Your student has a draft? These are the 10 things a college reader notices. Sit with them for about 45 minutes and you'll both know where the essay stands.</p>
     <div class="count" aria-live="polite"><span><b id="left">…</b> until Jan 1<small>A common Regular Decision deadline. Check each school's date: they're not all the same.</small></span></div>
+    <a class="btn book" href="#offer" data-s>Want me to read your essay? ↓</a>
+    <a class="btn book" href="#offer" data-p>Book a read for your student ↓</a>
     <div class="bar">
       <div class="seg" role="group" aria-label="Who's reading">
         <button type="button" id="mS" aria-pressed="true">Student</button>
