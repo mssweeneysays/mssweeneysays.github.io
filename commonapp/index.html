@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Common App essay check: 10 things a reader notices · Ms Sweeney Says</title>
+<meta name="description" content="Have a Common App essay draft? Run the 10 checks a college reader makes, from a former UChicago admissions reader. Free, and it works on your phone.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://mssweeneysays.github.io/commonapp/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ms Sweeney Says">
+<meta property="og:title" content="Common App essay check: 10 things a reader notices">
+<meta property="og:description" content="It's not a longer PIQ. Run the 10 checks a college reader makes before you submit.">
+<meta property="og:url" content="https://mssweeneysays.github.io/commonapp/">
+<meta property="og:image" content="https://mssweeneysays.github.io/commonapp/og.png?v=2026-11-30">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Common App essay check: 10 things a reader notices.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mssweeneysays.github.io/commonapp/og.png?v=2026-11-30">
+<meta name="theme-color" content="#2D6BFF">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/manrope-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* VOICE: older sister reading over your shoulder; honest, warm, never doomy.
+   IDEA: a self-check a student runs on their own draft. Each check ends with "the catch": the part that's hard
+   to judge on your own essay. The ✓ / ? / ✗ score turns those honest "?"s into the reason a read helps.
+   LAYOUT: one phone column; cobalt header, "not a PIQ" compare, 10 checks with a 3-way score, score card, take, offer, sources. */
+@font-face{font-family:"Manrope";font-weight:500;font-display:swap;src:url(../assets/fonts/manrope-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-weight:700;font-display:swap;src:url(../assets/fonts/manrope-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-weight:800;font-display:swap;src:url(../assets/fonts/manrope-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Caveat";font-weight:700;font-display:swap;src:url(../assets/fonts/caveat-latin-700-normal.woff2) format("woff2")}
+:root{--bg:#F6F2E8;--paper:#FFFDF8;--ink:#06251C;--soft:#4A5D56;--cobalt:#2D6BFF;--yellow:#FFD43B;--jade:#28C97A;--coral:#FF6B6B;--line:#E3DCCB;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px}
+.draftbar{background:var(--coral);color:#fff;text-align:center;font-weight:700;font-size:14px;padding:8px 12px}
+header{background:var(--cobalt);color:#fff;padding:26px 0 28px}
+.brand{font-weight:800;font-size:15px;margin:0 0 14px}
+.brand mark,h1 mark{background:var(--yellow);color:var(--ink);padding:0 .14em;border-radius:5px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+h1{font-size:clamp(30px,7vw,42px);line-height:1.4;margin:0 0 12px;text-wrap:balance}
+.promise{font-size:17px;margin:0 0 18px;max-width:34em}
+.count{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.16);border-radius:12px;padding:10px 14px;margin:0 0 18px;font-weight:800}
+.count b{background:var(--yellow);color:var(--ink);border-radius:6px;padding:2px 8px;font-variant-numeric:tabular-nums}
+.count small{display:block;font-weight:600;font-size:13px;opacity:.92}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.seg{display:inline-flex;background:rgba(255,255,255,.16);border-radius:999px;padding:4px}
+.seg button,.btn{font:800 15px Manrope,sans-serif;border:0;border-radius:999px;min-height:44px;padding:0 18px;cursor:pointer}
+.seg button{background:transparent;color:#fff}
+.seg button[aria-pressed=true]{background:#fff;color:var(--cobalt)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;background:var(--yellow);color:var(--ink);box-shadow:0 3px 0 var(--ink);border:2px solid var(--ink)}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.btn.wide{width:100%;border-radius:14px;padding:12px 16px;margin-top:14px}
+.btn.ghost{background:#fff}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+main section{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px 18px;margin-top:16px}
+h2{font-size:25px;line-height:1.2;margin:0 0 6px;text-wrap:balance}
+h3{font-size:18px;margin:0 0 6px}
+.sub{color:var(--soft);margin:0 0 14px}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--cobalt);margin:0 0 4px}
+.hand{font-family:Caveat,"Bradley Hand",cursive;font-size:24px;line-height:1.15;color:var(--cobalt);transform:rotate(-1.2deg);margin:12px 0 0}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;border-radius:6px;padding:2px 7px;vertical-align:2px;background:#EEF3FF;color:var(--cobalt)}
+.tag.first{background:#E6F8EE;color:#167A49}
+.tag.review{background:#FFF1C2;color:#7A5B00}
+[data-p]{display:none!important}
+body.parent [data-s]{display:none!important}
+body.parent [data-p]{display:revert!important}
+/* compare */
+.vs{width:100%;border-collapse:collapse;font-size:15px;margin-top:6px}
+.vs th,.vs td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.vs thead th{font-size:14px}
+.vs thead th:last-child{background:var(--yellow);border-radius:8px 8px 0 0}
+.vs tbody th{font-size:13px;color:var(--soft);font-weight:800;width:28%}
+.vs td:last-child{font-weight:700;background:#FFF8D6}
+.nodraft{background:#fff;border:2px dashed var(--cobalt);border-radius:14px;padding:14px 16px;margin-top:16px}
+.nodraft p{margin:0}
+/* checks */
+.prog{display:flex;align-items:center;gap:12px;margin:6px 0 14px;font-weight:800;font-size:15px}
+.meter{flex:1;height:12px;background:var(--line);border-radius:999px;overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:var(--jade);transition:width .3s}
+.checks{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.ck{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
+.ck.s-y{border-color:var(--jade);background:#F2FCF6}
+.ck.s-q{border-color:#E7B900;background:#FFFBEA}
+.ck.s-n{border-color:var(--coral);background:#FFF5F4}
+.ck h3 .n{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--cobalt);color:#fff;font-size:14px;margin-right:8px;vertical-align:1px}
+.mins{display:inline-block;font-size:12px;font-weight:800;background:var(--line);border-radius:4px;padding:1px 6px;margin-left:4px;vertical-align:2px}
+.eyes{display:inline-block;font-size:12px;font-weight:800;background:#ECE7FF;color:#4B2FC2;border-radius:4px;padding:1px 6px;margin-left:4px;vertical-align:2px}
+.ck p{margin:8px 0 0;font-size:15.5px}
+.ck .lbl{font-weight:800}
+.pq{border-left:3px solid var(--cobalt);padding-left:10px}
+.try{border-left:3px solid var(--jade);padding-left:10px}
+.catch{border-left:3px solid #9D86FF;padding-left:10px;color:var(--ink)}
+.ask{background:#EEF3FF;border-radius:10px;padding:8px 10px}
+.rate{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.rate button{flex:1 1 0;min-width:90px;font:800 14px Manrope,sans-serif;min-height:44px;border-radius:12px;border:2px solid var(--ink);background:#fff;color:var(--ink);box-shadow:0 3px 0 var(--ink);cursor:pointer;padding:6px 8px}
+.rate button:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.rate button[aria-pressed=true][data-v=y]{background:var(--jade);color:#fff}
+.rate button[aria-pressed=true][data-v=q]{background:var(--yellow)}
+.rate button[aria-pressed=true][data-v=n]{background:var(--coral);color:#fff}
+/* score */
+.score{background:var(--ink);color:#fff;border:0!important}
+.score .kicker{color:var(--yellow)}
+.tally{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.tally div{background:rgba(255,255,255,.1);border-radius:14px;padding:12px;text-align:center}
+.tally b{display:block;font-size:32px;line-height:1.1;font-variant-numeric:tabular-nums}
+.tally span{font-size:13px;font-weight:700;opacity:.9}
+.verdict{font-size:18px;font-weight:700;margin:0}
+.verdict small{display:block;font-weight:500;font-size:15px;opacity:.9;margin-top:6px}
+.score .btn{margin-top:14px}
+/* take */
+.take{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;align-items:start}
+.face{width:84px;height:84px;border-radius:50%;object-fit:cover;border:3px solid var(--cobalt);display:block}
+.take blockquote{margin:0;font-size:17px;font-weight:700}
+.label{font-size:13px;color:var(--soft);margin:8px 0 0}
+/* offer */
+.offer{background:var(--yellow)!important;border:2px solid var(--ink)!important}
+.offer .kicker{color:var(--ink)}
+.offer ul{margin:12px 0 0;padding-left:20px}
+.offer li{margin-bottom:4px}
+.offer .btn{background:var(--ink);color:#fff;border-color:var(--ink)}
+.offer .btn.ghost{background:#fff;color:var(--ink)}
+.fine{font-size:14px;font-weight:600;margin:12px 0 0}
+.help{background:#C9F2E1;border-radius:14px;padding:14px 16px;margin-top:16px}
+.help p{margin:0 0 6px}.help p:last-child{margin:0}
+.src{font-size:14px;color:var(--soft);padding-left:18px;margin:0}
+.src li{margin-bottom:6px}
+.src a{color:inherit;overflow-wrap:anywhere}
+footer{padding:26px 0 48px;font-size:15px}
+footer a{color:var(--cobalt);font-weight:800}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s;z-index:9}
+.toast.on{opacity:1}
+:is(h1,h2,h3):has(mark){line-height:1.4!important}
+</style>
+</head>
+<body>
+<p class="draftbar">DRAFT for Amanda: not linked anywhere and hidden from search. Price, DM keyword and the yellow "review" tags need your OK.</p>
+<header>
+  <div class="wrap">
+    <p class="brand">Ms <mark>Sweeney</mark> Says</p>
+    <h1>Your Common App essay: <mark>10 things a reader notices.</mark></h1>
+    <p class="promise" data-s>Have a draft? Run the same 10 checks a college reader makes. About 45 minutes, and you can do it all on your phone.</p>
+    <p class="promise" data-p>Your student has a draft? These are the 10 things a college reader notices. Sit with them for about 45 minutes and you'll both know where the essay stands.</p>
+    <div class="count" aria-live="polite"><span><b id="left">…</b> until Jan 1<small>A common Regular Decision deadline. Check each school's date: they're not all the same.</small></span></div>
+    <div class="bar">
+      <div class="seg" role="group" aria-label="Who's reading">
+        <button type="button" id="mS" aria-pressed="true">Student</button>
+        <button type="button" id="mP" aria-pressed="false">Parent</button>
+      </div>
+      <button type="button" class="btn" id="share">Share this ⧉</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="not-a-piq">
+  <p class="kicker">Read this first</p>
+  <h2>It's not a longer PIQ.</h2>
+  <p class="sub">If you wrote UC essays, this one plays by different rules. The biggest one: readers judge the <b>writing</b> now, not just the facts.</p>
+  <table class="vs">
+    <thead><tr><th></th><th>UC PIQs</th><th>Common App essay</th></tr></thead>
+    <tbody>
+      <tr><th>Readers judge</th><td>What you did (content)</td><td>How you think and sound (writing)</td></tr>
+      <tr><th>How many</th><td>4 of 8 questions</td><td>1 essay, 1 of 7 prompts</td></tr>
+      <tr><th>Length</th><td>Up to 350 words each</td><td>250 to 650 words</td></tr>
+      <tr><th>Goes to</th><td>Every UC campus</td><td>Every school on your list</td></tr>
+      <tr><th>Prompt fit</th><td>Answer the question</td><td>Loose is fine. Prompt 7 is any topic.</td></tr>
+    </tbody>
+  </table>
+  <p class="hand">The prompt is a doorway, not a test. Pick your story first, then the prompt.</p>
+  <div class="nodraft">
+    <p data-s><b>No draft yet?</b> Write a messy one first, then come back. These checks only work on words you've written.</p>
+    <p data-p><b>No draft yet?</b> Help your student get a messy first draft down, then come back. These checks only work on words they've written.</p>
+  </div>
+</section>
+
+<section id="checks">
+  <p class="kicker">The 10 checks</p>
+  <h2 data-s>Score your essay</h2>
+  <h2 data-p>Score your student's essay</h2>
+  <p class="sub">For each check, tap <b>✓ Yes</b>, <b>? Not sure</b> or <b>✗ Not yet</b>. Be honest: "not sure" is a real answer. Your taps stay on this phone.</p>
+  <p class="sub" style="margin-top:-6px"><span class="eyes">👀 fresh eyes</span> means this check is hard to judge on your own essay.</p>
+  <div class="prog"><div class="meter"><i id="meter"></i></div><span id="prog">0 of 10 scored</span></div>
+  <ol class="checks" id="list"></ol>
+  <div class="help" data-p>
+    <p><b>How to help without taking over</b></p>
+    <p>Ask the questions in blue. Don't fix sentences for them. Every adult who rewrites a line makes the essay sound a little less like a 17-year-old, and readers notice.</p>
+    <p>You know the whole backstory, so you'll fill in gaps a stranger can't. That's why the 👀 checks are hard for parents too.</p>
+  </div>
+</section>
+
+<section id="score" class="score" aria-live="polite">
+  <p class="kicker">Your score</p>
+  <h2 id="score-h">Score the checks to see where you stand.</h2>
+  <div class="tally">
+    <div><b id="t-y">0</b><span>✓ Yes</span></div>
+    <div><b id="t-q">0</b><span>? Not sure</span></div>
+    <div><b id="t-n">0</b><span>✗ Not yet</span></div>
+  </div>
+  <p class="verdict" id="verdict">Tap ✓, ? or ✗ on each check above.</p>
+  <a class="btn wide" href="#offer" id="score-cta" hidden>See how a read works ↓</a>
+</section>
+
+<section>
+  <p class="kicker">Ms Sweeney's take <span class="tag first">firsthand</span> <span class="tag review">review</span></p>
+  <div class="take">
+    <img class="face" src="../assets/amanda.jpg" width="84" height="84" alt="Ms Sweeney smiling, in a green top against a blue background">
+    <div>
+      <blockquote data-s>"When I read applications, I got one read per essay. When I finished, I'd write a few words next to your name. Those words are what I remembered later. Your job is to make sure they're the right ones, and they're yours."</blockquote>
+      <blockquote data-p>"When I read applications, I got one read per essay. When I finished, I'd write a few words next to the student's name. Those words are what I remembered later. The best thing you can do is help your student make sure they're the right ones, in their own voice."</blockquote>
+      <p class="label">My take, from reading applications as a former UChicago admissions reader. Not a Common App rule.</p>
+    </div>
+  </div>
+</section>
+
+<section id="offer" class="offer">
+  <p class="kicker">Want a reader's eyes on it?</p>
+  <h2 data-s>The ?s are what I'm for.</h2>
+  <h2 data-p>The ?s are what I'm for.</h2>
+  <p data-s style="margin:8px 0 0">You can't read your own essay like a stranger. You know the backstory, and you've read it 30 times. My Common App read gives you a reader's view, as comments in your Google Doc:</p>
+  <p data-p style="margin:8px 0 0">Your student can't read their own essay like a stranger, and neither can you. My Common App read gives them a reader's view, as comments in their Google Doc:</p>
+  <ul>
+    <li><b>What's working</b> first, so it stays</li>
+    <li><b>Your top 3 moves</b>, ranked, with time estimates</li>
+    <li><b>Made-up examples</b> that show the move, so every word stays yours</li>
+    <li><b>"My favorite line"</b>: the one I'd remember you by</li>
+    <li><b>Bonus:</b> quick tips for the rest of your Common App</li>
+  </ul>
+  <p class="fine">Feedback only. I never rewrite, so the essay stays 100% yours. Feedback comes back in about 5 days, so send it well before your deadline. A parent or guardian books.</p>
+  <a class="btn wide" href="https://ig.me/m/mssweeneysays" target="_blank" rel="noopener">DM "COMMONAPP" on Instagram →</a>
+  <button class="btn wide ghost" type="button" id="copy-note" data-s>Not paying yourself? Copy a note for your parents ⧉</button>
+  <p class="fine" data-p>Message me directly on Instagram, @mssweeneysays. I'll send how it works and the price.</p>
+</section>
+
+<section>
+  <h2 style="font-size:21px">Sources</h2>
+  <p class="sub" style="font-size:14px">Common App rules checked Nov 30, 2026. Everything marked "Ms Sweeney" is my read from experience, not a rule.</p>
+  <ol class="src">
+    <li><a href="https://www.commonapp.org/apply/essay-prompts">Common App: 2026–27 essay prompts (7 prompts, 250–650 words)</a></li>
+    <li><a href="https://www.commonapp.org/blog/announcing-2026-2027-common-app-essay-prompts">Common App: prompts unchanged for 2026–27 (Feb 27, 2026)</a></li>
+    <li><a href="https://www.commonapp.org/files/Whats-New-25-26.pdf">Common App: Challenges and circumstances (250 words) and Additional information (300 words)</a></li>
+    <li><a href="https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/personal-insight-questions.html">UC: Personal insight questions (4 of 8, 350 words each)</a></li>
+  </ol>
+</section>
+</main>
+
+<footer class="wrap">
+  <p><b>Applying to UC or other schools too?</b> Find your school's one-page cheat sheet: <a href="../">mssweeneysays.github.io</a></p>
+  <p>Follow <b>@mssweeneysays</b> so you don't miss what's next. And that's what Ms Sweeney says.</p>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+// Each check: t title, m minutes, eyes (hard to judge alone), pq (not-a-PIQ note), y (try this), c (the catch),
+// a (parent: ask your student), w (who says it: "Common App" or "Ms Sweeney")
+const ITEMS=[
+ {id:"mode",m:5,t:"You switched from \"PIQ mode\" to \"essay mode.\"",w:"Ms Sweeney",
+  pq:"A PIQ can be a clear list of what you did. Here, that same list reads flat. This essay needs a story and a point of view.",
+  y:"Started from a PIQ? Cover the first and last sentences. Does the middle still sound like an answer to a question? Then it needs a new shape, not just more words.",
+  c:"Rewrites tend to keep the old PIQ skeleton. It's hard to see because you wrote both.",
+  a:"\"Did you start this from a UC essay? What did you change besides the length?\""},
+ {id:"center",m:5,t:"You're the main character.",w:"Ms Sweeney",
+  y:"Highlight every sentence where you act, think or decide. Use a second color for sentences about someone else (a grandparent, coach, teammate). Is most of it your color?",
+  c:"Essays about people you love can slowly turn into essays about them. Those are the hardest to cut, because every line feels important.",
+  a:"\"Where in this essay are you making a choice?\""},
+ {id:"takeaway",m:5,eyes:1,t:"A reader remembers 1 thing after 1 read.",w:"Ms Sweeney",
+  y:"Finish this sentence: \"After one read, a reader would remember ___.\" Then ask someone who doesn't know the story to read it once and tell you what stuck.",
+  c:"Friends and family already know your story, so they fill in the gaps. A reader can't, and gets one read.",
+  a:"\"If a stranger read this once, what's the 1 thing you want them to remember about you?\""},
+ {id:"only",m:5,eyes:1,t:"Only you could have written it.",w:"Ms Sweeney",
+  y:"Swap in a classmate's name. Does the essay still work? Circle the sentences that would break. Those are your best ones. Add more like them.",
+  c:"Your most surprising details feel normal to you, so they're easy to cut. A sports injury, a service trip or a move is a fine topic. The angle just has to be yours.",
+  a:"\"What's a detail in here that nobody else in your class could write?\""},
+ {id:"open",m:3,t:"Your first line makes a reader want the second.",w:"Ms Sweeney",
+  y:"Start in a moment, an image or a thought. Skip dictionary definitions, famous quotes and \"Ever since I was young.\" Read only your first sentence: would a tired reader keep going?",
+  c:"The best opening is often hiding in paragraph 3. Try starting there.",
+  a:"\"What's the most interesting moment in this essay? Could it start there?\""},
+ {id:"meaning",m:5,eyes:1,t:"You show it, then you say what it means.",w:"Ms Sweeney",
+  pq:"In a PIQ you mostly explain. Here, readers want to see the moment and see how you think about it.",
+  y:"Highlight scenes in yellow and thinking in green. Is it all one color? Thinking should take real space (often about a third), not just the last line.",
+  c:"\"This taught me hard work\" counts as green, and it's not enough. Knowing if your insight is surprising takes someone who's read thousands of essays.",
+  a:"\"What did you figure out from this that you didn't know before?\""},
+ {id:"change",m:3,t:"Something changes.",w:"Ms Sweeney",
+  y:"Fill this in from your essay alone: \"I used to think ___. Then ___ happened. Now I ___.\" A quiet change counts.",
+  a:"\"How are you different now than at the start of this story?\""},
+ {id:"voice",m:5,eyes:1,t:"It sounds like you at 17.",w:"Ms Sweeney",
+  y:"Read it out loud. Circle any sentence you'd never actually say. Plain, specific and a little funny beats big words every time.",
+  c:"Every adult who \"fixes\" a sentence makes it sound less like you. Smooth, grown-up writing that could be anyone's (or AI's) is now a red flag for readers.",
+  a:"\"Does this sentence sound like you talking? Which part sounds most like you?\""},
+ {id:"end",m:3,t:"Your ending lands.",w:"Ms Sweeney",
+  y:"End on an image, a thought or who you're becoming. Not a moral, not a recap. Try deleting your last paragraph. Is it better without it? Often, yes.",
+  a:"\"What's the last thing you want a reader thinking about?\""},
+ {id:"fit",m:6,t:"It fits the rest of your application.",w:"Common App",
+  y:"250 to 650 words. No college names (this essay goes to every school). Doesn't repeat your activities list or a supplement. A hard circumstance might fit better in the optional Challenges and circumstances question (250 words).",
+  c:"This check needs someone who can see your essay, activities and supplements side by side.",
+  a:"\"What does this essay tell a college that the rest of your application doesn't?\""}
+];
+const KEY="ms-commonapp-check";
+let st={};try{st=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){st={}}
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const L={y:"✓ Yes",q:"? Not sure",n:"✗ Not yet"};
+const list=document.getElementById("list");
+list.innerHTML=ITEMS.map((i,k)=>'<li class="ck" id="c-'+i.id+'"><h3><span class="n">'+(k+1)+'</span>'+esc(i.t)+' <span class="mins">~'+i.m+' min</span>'+(i.eyes?' <span class="eyes">👀 fresh eyes</span>':'')+'</h3>'
+ +(i.pq?'<p class="pq"><span class="lbl">Not a PIQ:</span> '+esc(i.pq)+'</p>':'')
+ +'<p class="try"><span class="lbl">Try this:</span> '+esc(i.y)+'</p>'
+ +(i.c?'<p class="catch"><span class="lbl">The catch:</span> '+esc(i.c)+'</p>':'')
+ +'<p class="ask" data-p><span class="lbl">Ask your student:</span> '+esc(i.a)+'</p>'
+ +'<div class="rate" role="group" aria-label="Check '+(k+1)+' score">'+["y","q","n"].map(v=>'<button type="button" data-id="'+i.id+'" data-v="'+v+'" aria-pressed="'+(st[i.id]===v)+'">'+L[v]+'</button>').join('')+'</div></li>').join('');
+const $=id=>document.getElementById(id);
+const upd=()=>{
+ let y=0,q=0,n=0,eyesQ=0;
+ ITEMS.forEach(i=>{const v=st[i.id];const el=$("c-"+i.id);el.classList.remove("s-y","s-q","s-n");if(v){el.classList.add("s-"+v)}
+  if(v==="y")y++;else if(v==="q"){q++;if(i.eyes)eyesQ++}else if(v==="n")n++});
+ const d=y+q+n;$("meter").style.width=(d/ITEMS.length*100)+"%";$("prog").textContent=d+" of 10 scored";
+ $("t-y").textContent=y;$("t-q").textContent=q;$("t-n").textContent=n;
+ let h,v,cta=false;
+ if(!d){h="Score the checks to see where you stand.";v="Tap ✓, ? or ✗ on each check above."}
+ else if(d<ITEMS.length){h=(10-d)+" check"+(10-d===1?"":"s")+" to go.";v="Keep going. Your score updates as you tap."}
+ else if(y===10){h="You're close.";v="Read it out loud one more time, fix anything that trips you up, and submit. You've got this.<small>Want a reader to confirm it before you hit submit? That's what my read is for.</small>";cta=true}
+ else if(q>=3||eyesQ>=2){h=q+" checks marked \"not sure.\" That's normal.";v="The ?s usually land on the 👀 checks, the ones you can't judge on your own essay because you know the backstory. That's exactly what a second reader is for.<small>Do the ✗ fixes you can on your own first. Then let a reader look at the ?s.</small>";cta=true}
+ else if(n>0){h="You know your next move.";v="Start with your first ✗. Use its \"Try this\" step, then come back and score it again.<small>Stuck on one? I can show you the top 3 moves for your essay, ranked.</small>";cta=true}
+ else{h="Almost there.";v="Your ?s are the last thing between you and a confident submit.<small>A fresh reader can turn those into ✓s fast.</small>";cta=true}
+ $("score-h").textContent=h;$("verdict").innerHTML=v;$("score-cta").hidden=!cta;
+};
+upd();
+list.addEventListener("click",e=>{const b=e.target.closest("button[data-v]");if(!b)return;const id=b.dataset.id,v=b.dataset.v;
+ st[id]=st[id]===v?undefined:v;
+ b.parentElement.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(st[id]===x.dataset.v)));
+ try{localStorage.setItem(KEY,JSON.stringify(st))}catch(err){}upd()});
+// Countdown to Jan 1 (local midnight)
+const left=$("left");
+const tick=()=>{const now=new Date();const due=new Date(now.getFullYear()+(now.getMonth()===0&&now.getDate()===1?0:1),0,1);
+ const ms=due-now;if(ms<=0||now.getMonth()===0){left.textContent="Check your dates";return}
+ const days=Math.ceil(ms/86400000);left.textContent=days+" day"+(days===1?"":"s")};
+tick();setInterval(tick,600000);
+// Mode
+const mS=$("mS"),mP=$("mP");
+const setMode=(p,save)=>{document.body.classList.toggle("parent",p);mS.setAttribute("aria-pressed",String(!p));mP.setAttribute("aria-pressed",String(p));if(save){try{localStorage.setItem(KEY+"-mode",p?"p":"s")}catch(err){}}};
+let start=location.hash==="#parent";if(!start){try{start=localStorage.getItem(KEY+"-mode")==="p"}catch(err){}}
+setMode(start,false);
+mS.addEventListener("click",()=>setMode(false,true));mP.addEventListener("click",()=>setMode(true,true));
+addEventListener("hashchange",()=>{if(location.hash==="#parent")setMode(true,false)});
+const toast=$("toast");const say=m=>{toast.textContent=m;toast.classList.add("on");setTimeout(()=>toast.classList.remove("on"),2200)};
+const url=location.href.split("#")[0];
+$("share").addEventListener("click",async()=>{
+ try{if(navigator.share){await navigator.share({title:"Common App essay check: 10 things a reader notices",url});return}}catch(err){if(err&&err.name==="AbortError")return}
+ try{await navigator.clipboard.writeText(url);say("Link copied")}catch(err){say("Copy the link from the address bar")}});
+$("copy-note").addEventListener("click",async()=>{
+ const y=+$("t-y").textContent,q=+$("t-q").textContent,n=+$("t-n").textContent;
+ const score=(y+q+n)?" I scored it: "+y+" yes, "+q+" not sure, "+n+" not yet.":"";
+ const note="Hi! I ran my Common App essay through Ms Sweeney's 10-check list (she's a former UChicago admissions reader)."+score+" She does a Common App essay read: comments in my Google Doc with what's working, my top 3 fixes, and examples, but she never rewrites it, so it stays mine. A parent has to book it. Could you DM her \"COMMONAPP\" on Instagram (@mssweeneysays)? Here's the checklist: "+url+"#parent";
+ try{await navigator.clipboard.writeText(note);say("Note copied. Paste it in a text.")}catch(err){say("Couldn't copy. Screenshot this page instead.")}});
+}
+</script>
+</body>
+</html>
