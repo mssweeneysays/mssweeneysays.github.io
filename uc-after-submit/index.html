@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>UC After-You-Submit Checklist</title>
-<meta name="description" content="What UC does from December to July after you hit submit, the #1 thing to do and avoid while you wait, and a checklist you can tick off. From a former admissions reader.">
+<meta name="description" content="Every step after you submit the UC application, in order, until decisions post. Who does what: student, parent or both. From a former admissions reader.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ms Sweeney Says">
 <meta property="og:title" content="You hit submit on UC. Here's what happens next.">
-<meta property="og:description" content="What UC does from December to July, the #1 do and don't while you wait, and a checklist you can tick off.">
+<meta property="og:description" content="Every step from submit to decision day, in order, with who does what: you, your parent, or both.">
 <meta property="og:url" content="https://mssweeneysays.github.io/uc-after-submit/">
 <meta property="og:image" content="https://mssweeneysays.github.io/uc-after-submit/og.png?v=2026-11-27">
 <meta property="og:image:width" content="1200">
@@ -90,8 +90,8 @@ h2{font-size:26px;line-height:1.15;margin:0 0 6px}
 table{width:100%;border-collapse:collapse;font-size:15px}
 th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
 th{font-size:14px;color:var(--soft)}
-.take{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:start}
-.face{width:64px;height:64px;border-radius:50%;background:var(--cobalt);color:#fff;display:grid;place-items:center;font-weight:800;font-size:22px}
+.take{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;align-items:start}
+.face{width:84px;height:84px;border-radius:50%;object-fit:cover;border:3px solid var(--cobalt);display:block}
 .take blockquote{margin:0;font-size:17px}
 .label{font-size:13px;color:var(--soft);margin-top:6px}
 .review{background:var(--yellow);color:#0b2a26;font-weight:800;font-size:12px;border-radius:4px;padding:1px 6px}
@@ -107,15 +107,38 @@ body.parent [data-s]{display:none}
 body.parent [data-p]{display:revert}
 /* Highlights must never overlap the line above or below. */
 :is(h1,h2,h3):has(.hl,mark){line-height:1.4!important}
+
+/* v2: who-pills, phases, filter, decision tabs */
+.who{display:inline-block;font-size:12px;font-weight:800;border-radius:999px;padding:1px 8px;margin-right:6px;vertical-align:2px;white-space:nowrap}
+.who.s{background:#dbe5ff;color:#1b3fb8}.who.p{background:#ece5ff;color:#5531c4}.who.t{background:#c9f2e1;color:#0b6b4b}
+.legend{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px;font-size:14px;color:var(--soft)}
+.legend .who{margin:0}
+.filter{display:inline-flex;background:var(--line);border-radius:999px;padding:4px;margin:0 0 14px}
+.filter button{font:700 14px Manrope,sans-serif;border:0;border-radius:999px;min-height:40px;padding:0 16px;cursor:pointer;background:transparent;color:var(--ink)}
+.filter button[aria-pressed=true]{background:var(--paper);box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.phase{margin:26px 0 4px;padding-top:4px;border-top:3px solid var(--ink)}
+.phase:first-child{margin-top:8px}
+.phase h3{font-size:20px;line-height:1.25;margin:10px 0 0}
+.phase .hand{display:block;margin:2px 0 4px}
+.check li.hide{display:none}
+.tabs{display:flex;gap:6px;margin:0 0 14px}
+.tabs button{flex:1 1 auto;font:800 14px Manrope,sans-serif;border:2px solid var(--ink);border-radius:999px;min-height:44px;padding:0 10px;white-space:nowrap;cursor:pointer;background:transparent;color:var(--ink)}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.panel[hidden]{display:none}
+.steps{margin:0;padding-left:22px}
+.steps li{margin:0 0 10px}
+.steps li b{display:block}
+.steps li span{color:var(--soft);font-size:15px}
+.pjob{background:#ece5ff;color:#2a1a66;border-radius:10px;padding:12px 14px;margin:6px 0 12px;font-size:15px}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
     <p class="brand">Ms <mark>Sweeney</mark> Says</p>
-    <h1>You hit submit on UC. <mark>Here's what happens next.</mark></h1>
-    <p class="promise" data-s>Your application isn't sitting in a black box. It's on a schedule. Here's what UC does from now to July, and the few things you have to do while you wait.</p>
-    <p class="promise" data-p>Your student's application isn't sitting in a black box. It's on a schedule. Here's what UC does from now to July, and the few things your student has to do while they wait.</p>
+    <h1>You hit submit on UC. <mark>Here's what to do next.</mark></h1>
+    <p class="promise" data-s>Your application is on a schedule now. Here's every step, in order, from tonight until your decisions post in March. Each one says who does it: you, your parent, or both of you.</p>
+    <p class="promise" data-p>Your student's application is on a schedule now. Here's every step, in order, from tonight until decisions post in March. Each one says who does it: your student, you, or both of you.</p>
     <div class="bar">
       <div class="seg" role="group" aria-label="Who's reading">
         <button type="button" id="mS" aria-pressed="true">Student</button>
@@ -128,32 +151,13 @@ body.parent [data-p]{display:revert}
 
 <main class="wrap">
 <section>
-  <h2>What UC does, month by month</h2>
-  <p class="sub">For fall 2027 applicants. Every date is from UC's own pages.</p>
-  <div class="page">
-    <ol class="tl">
-      <li><div class="when">Dec</div><div class="what"><b>Your file goes to every campus you picked.</b><p>Each campus reviews it on its own. Each one emails to confirm it got your application.</p></div></li>
-      <li><div class="when">Dec</div><div class="what"><b><span class="hl">A random group gets a verification email.</span></b><p>UC asks them to prove one thing on the application: an award, an activity, a job, even a PIQ detail. Miss the deadline in that email, and the application is withdrawn at every UC campus.</p><span class="hand">random = not in trouble. Just send proof on time.</span></div></li>
-      <li><div class="when">Oct to Dec</div><div class="what"><b>Berkeley invites some first-year applicants to send letters of recommendation.</b><p>Up to 2 letters, at least 1 from a teacher in a core academic subject. The due date is in the invite.</p></div></li>
-      <li><div class="when">Dec to Jan</div><div class="what"><b>Reading season.</b><p>Trained readers score your whole file. At UCLA, every application is read twice, start to finish.</p></div></li>
-      <li><div class="when">By Jan</div><div class="what"><b><span class="hl">Every campus sends a portal login.</span></b><p>That portal is where your decision shows up. Set it up the day the email lands.</p></div></li>
-      <li><div class="when">Jan 31</div><div class="what"><b>Transfer Academic Update due.</b> <span class="only">Transfers</span><p>Required for every transfer applicant, even with nothing to change.</p></div></li>
-      <li><div class="when">Mar 2</div><div class="what"><b>Money deadline.</b><p>FAFSA or California Dream Act Application, plus the Cal Grant GPA Verification Form.</p></div></li>
-      <li><div class="when">March</div><div class="what"><b>First-year decisions post.</b><p>Some campuses release earlier. Transfer decisions come by the end of April.</p></div></li>
-      <li><div class="when">May 1</div><div class="what"><b>Say yes to one campus.</b><p>Submit your Statement of Intent to Register. Transfers have until June 1.</p></div></li>
-      <li><div class="when">Jul 1</div><div class="what"><b>Final transcripts due</b> to the campus you're attending.<p>Your offer is provisional until they check it.</p></div></li>
-    </ol>
-  </div>
-</section>
-
-<section>
   <h2>If you only do one thing, and avoid one thing</h2>
   <div class="pair">
     <div class="card do">
       <p class="tag">#1 Do</p>
       <h3>Treat your inbox and portals like part of the application.</h3>
       <p data-s>The verification email, Berkeley's letter invite and the portal logins all come by email. Missing one is the only way a finished application can still fall apart.</p>
-      <p data-p>The verification email, Berkeley's letter invite and the portal logins all come to your student's email. Offer to be the second set of eyes: a quick Sunday check together through January.</p>
+      <p data-p>The verification email, Berkeley's letter invite and the portal logins all come to your student's email. Offer to be the second set of eyes: a quick weekly check together through March.</p>
     </div>
     <div class="card dont">
       <p class="tag">#1 Don't</p>
@@ -165,11 +169,60 @@ body.parent [data-p]{display:revert}
 </section>
 
 <section>
-  <h2 data-s>Your checklist</h2>
-  <h2 data-p>Your student's checklist</h2>
-  <p class="sub">Tap to check things off. Your checks stay on this phone.</p>
+  <h2 data-s>Your checklist, in order</h2>
+  <h2 data-p>Your family's checklist, in order</h2>
+  <p class="sub">For fall 2027 first-year applicants. Tap to check things off. Your checks stay on this phone.</p>
+  <div class="legend" id="legend"></div>
+  <div class="filter" role="group" aria-label="Show">
+    <button type="button" id="fAll" aria-pressed="true">Everything</button>
+    <button type="button" id="fMine" aria-pressed="false">Just mine</button>
+  </div>
   <div class="prog"><div class="meter"><i id="bar"></i></div><span id="count">0 of 0</span></div>
   <div id="list"></div>
+</section>
+
+<section>
+  <h2>Decision day: your next move</h2>
+  <p class="sub" data-s>Pick what your portal says. You might get all three from different campuses. That's normal.</p>
+  <p class="sub" data-p>Pick what your student's portal says. Different campuses can say different things. That's normal.</p>
+  <div class="tabs" role="tablist" aria-label="Decision">
+    <button type="button" role="tab" id="t-in" aria-controls="p-in" aria-selected="true">Admitted 🎉</button>
+    <button type="button" role="tab" id="t-wl" aria-controls="p-wl" aria-selected="false">Waitlisted</button>
+    <button type="button" role="tab" id="t-no" aria-controls="p-no" aria-selected="false">Not admitted</button>
+  </div>
+  <div class="page">
+    <div class="panel" id="p-in" role="tabpanel" aria-labelledby="t-in">
+      <p class="pjob" data-p><b>Your job:</b> help compare the money offers side by side. Let the final pick be theirs.</p>
+      <ol class="steps">
+        <li><b>Celebrate first. Then read the whole offer.</b><span>That includes your conditions of admission. They're the rules for keeping your spot.</span></li>
+        <li><b>Wait to hear from every campus before you say yes.</b><span>You can accept only one UC campus, and you can't switch later.</span></li>
+        <li><b>Compare financial aid offers side by side.</b><span>Look at the total cost, not just tuition. California families earning up to $100,000 could get enough aid to cover UC tuition. Questions go to that campus's financial aid office.</span></li>
+        <li><b>Say yes by May 1.</b><span>That's your Statement of Intent to Register. It takes a $250 deposit you don't get back. Got a UC application fee waiver? You may be able to put the deposit off until your aid comes in.</span></li>
+        <li><b>Apply for housing right away.</b><span>In 2026, some campuses' housing deadlines landed just days after May 1.</span></li>
+        <li><b>Then:</b><span>final transcript by July 1, official AP and IB scores by July 15.</span></li>
+      </ol>
+    </div>
+    <div class="panel" id="p-wl" role="tabpanel" aria-labelledby="t-wl" hidden>
+      <p class="pjob" data-p><b>Your job:</b> make sure the opt-in actually happens, and that there's a deposit down somewhere by May 1.</p>
+      <ol class="steps">
+        <li><b>Opt in through the portal before the deadline.</b><span>It's April 15 for most campuses. It is not automatic.</span></li>
+        <li><b>Join every waitlist you'd really go to.</b><span>You can be on more than one.</span></li>
+        <li><b>Still say yes to a school that admitted you, by May 1.</b><span>That way you have a seat no matter what.</span></li>
+        <li><b>Keep checking your email through summer.</b><span>Waitlist decisions usually come May to July. If you get in, you may get only a few days to decide.</span></li>
+        <li><b>Don't send extra letters unless the portal asks.</b><span>Opting in is how you show interest. UC Santa Barbara says it doesn't use letters of continued interest.</span></li>
+      </ol>
+    </div>
+    <div class="panel" id="p-no" role="tabpanel" aria-labelledby="t-no" hidden>
+      <p class="pjob" data-p><b>Your job:</b> the first night, just be there. Plans can wait until tomorrow.</p>
+      <ol class="steps">
+        <li><b>One campus said no. That's not a no to you.</b><span>Every campus reads on its own and has its own seats to fill.</span></li>
+        <li><b>Look at the offers you do have.</b><span>Use the same steps as the Admitted tab.</span></li>
+        <li><b>Appeals are rare, and narrow.</b><span>They're for a mistake in how you were reviewed, or new and important information. Follow that campus's own steps and deadline.</span></li>
+        <li><b>Watch your email for a UC Merced invite.</b><span>UC Merced invites some UC applicants who weren't admitted to the campuses they picked.</span></li>
+        <li><b>Community college is a real way in.</b><span>6 UC campuses guarantee admission to California community college students who meet their transfer requirements. It's called TAG.</span></li>
+      </ol>
+    </div>
+  </div>
 </section>
 
 <section>
@@ -190,7 +243,7 @@ body.parent [data-p]{display:revert}
 <section>
   <h2>Ms Sweeney's take</h2>
   <div class="take">
-    <div class="face" aria-hidden="true">MS</div>
+    <img class="face" src="../assets/amanda.jpg" width="84" height="84" alt="Ms Sweeney smiling, in a green top against a blue background">
     <div>
       <blockquote>"When I read applications, I could only give you credit for what was on the page. Your inbox is part of the page now. So your job isn't waiting. It's watching."</blockquote>
       <p class="label">First sentence: firsthand, from reading applications. The rest is my advice.</p>
@@ -204,12 +257,17 @@ body.parent [data-p]{display:revert}
     <li><a href="https://admission.universityofcalifornia.edu/counselors/_files/documents/quick-reference-guide-to-uc-admissions.pdf">Quick Reference Guide to UC Admissions (Aug 2026), verification section</a></li>
     <li><a href="https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html">UC: Dates and deadlines, fall 2027</a></li>
     <li><a href="https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/after-you-apply/">UC: After you apply (reporting changes)</a></li>
-    <li><a href="https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/after-you-apply/admissions-decisions.html">UC: Admissions decisions (portals, provisional offers)</a></li>
+    <li><a href="https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/after-you-apply/admissions-decisions.html">UC: Admissions decisions (portals, waitlists, SIR, appeals)</a></li>
+    <li><a href="https://admission.universityofcalifornia.edu/counselors/_files/documents/next-steps-for-admitted-first-years.pdf">UC: Next steps for admitted first-years (deposit deferral, housing deadlines)</a></li>
+    <li><a href="https://admission.universityofcalifornia.edu/tuition-financial-aid/">UC: Tuition and financial aid (Blue and Gold)</a></li>
+    <li><a href="https://studentaid.gov/">Federal Student Aid: StudentAid.gov (2027–28 FAFSA)</a></li>
+    <li><a href="https://www.alpha.ca.gov/apply-for-cal-grant/step-2">State of California: Apply for a Cal Grant (GPA form)</a></li>
     <li><a href="https://admissions.berkeley.edu/apply-to-berkeley/first-year-applicants-uc-berkeley/first-year-policy-changes/">UC Berkeley: Letters of recommendation</a></li>
     <li><a href="https://admissions.berkeley.edu/application-faqs">UC Berkeley: Application FAQs (December confirmation)</a></li>
-    <li><a href="https://www.admission.ucla.edu/apply/first-year/first-year-requirements/application-review-process">UCLA: Application review process</a></li>
+    <li><a href="https://admissions.sa.ucsb.edu/waitlist-faq">UC Santa Barbara: Waitlist FAQ</a></li>
+    <li><a href="https://admissions.ucmerced.edu/node/6101">UC Merced: Opt In FAQs</a></li>
+    <li><a href="https://admission.universityofcalifornia.edu/_assets/files/transfer-requirements/updated_202728-tag-matrix_ada.pdf">UC: Transfer Admission Guarantee, 2027–28</a></li>
     <li><a href="https://admissions.ucsc.edu/apply/dates-and-deadlines.html">UC Santa Cruz: Dates and deadlines (TAU, Jan 31, 2027)</a></li>
-    <li><a href="https://admissions.sa.ucsb.edu/freshman-conditions">UC Santa Barbara: Conditions of admission</a></li>
   </ol>
 </section>
 </main>
@@ -219,42 +277,74 @@ body.parent [data-p]{display:revert}
   <p>Follow <b>@mssweeneysays</b> so you don't miss what's next. And that's what Ms Sweeney says.</p>
 </footer>
 <div class="toast" id="toast" role="status"></div>
-
 <script>
 {
+const PHASES={
+ now:["Tonight to Dec 7","Your file is on its way to every campus you picked."],
+ dec:["December","Campuses confirm. A random few get a verification email."],
+ jan:["January","Reading season. Every campus sends a portal login."],
+ feb:["February, money deadline Mar 2","Quiet for your application. Not for the money."],
+ mar:["March: decisions","Most decisions post by Mar 31. Some come earlier."],
+ skip:["All season: skip these","Less is more here."]
+};
 const ITEMS=[
- {g:"Tonight",id:"contacts",t:"Add every UC you applied to to your email contacts.",d:"So their emails skip the spam folder."},
- {g:"Tonight",id:"save",t:"Save your UC application PDF and your application ID.",d:"You'll need the ID if anything goes wrong."},
- {g:"December",id:"confirm",t:"Get a confirmation email from each campus.",d:"No Berkeley confirmation by the end of December? Berkeley says to call the UC Application Center at 800-207-1710."},
- {g:"December",id:"verify",t:"Got a verification email? Send the proof before its deadline.",d:"It's random. The email says what counts as proof. A letter from a counselor, teacher or coach can work."},
- {g:"December",id:"berkeley",t:"Got Berkeley's letter invite? Ask 2 recommenders right away.",d:"At least 1 from a core academic teacher. Send them the link from the invite.",only:"Berkeley"},
- {g:"Through January",id:"portals",t:"Set up each campus portal the day its email arrives.",d:"That's where your decision posts."},
- {g:"Through January",id:"sunday",t:"Check spam every Sunday.",d:"Five minutes. Search 'UC' and each campus name."},
- {g:"Through January",id:"tau",t:"Submit your Transfer Academic Update by Jan 31.",d:"Even if nothing changed.",only:"Transfers"},
- {g:"All spring",id:"grades",t:"Keep every senior grade at a C or better.",d:"Offers are provisional until your final transcript is checked."},
- {g:"All spring",id:"report",t:"Report course changes and low grades the way each campus asks.",d:"See the table below."},
- {g:"All spring",id:"aid",t:"Submit FAFSA or the Dream Act Application and the Cal Grant GPA form by March 2.",d:"This is the money deadline."},
- {g:"Skip these",id:"extras",t:"Don't send extra letters, essays or updates.",d:"UC doesn't read them. Berkeley, UC San Diego and UC Santa Barbara say updates won't be considered."},
- {g:"Skip these",id:"sir",t:"Don't say yes to a campus until you've heard from all of them.",d:"UC encourages waiting. You can only accept one."}
+ {g:"now",w:"s",id:"save",t:"Save your UC application PDF and your application ID.",d:"Screenshot the confirmation page too. You'll need the ID if anything goes wrong."},
+ {g:"now",w:"s",id:"contacts",t:"Add every UC you applied to to your email contacts.",d:"So their emails skip the spam folder."},
+ {g:"now",w:"t",id:"onespot",t:"Write the application email and ID in one spot you can both find.",d:"Not the password. The login stays the student's."},
+ {g:"now",w:"t",id:"sunday",t:"Pick a 10-minute weekly inbox check, through March.",d:"Inbox, spam and promotions. Search “UC” and each campus name."},
+ {g:"dec",w:"s",id:"confirm",t:"Look for a confirmation email from each campus.",d:"No Berkeley confirmation by the end of December? Berkeley says to call the UC Application Center at 800-207-1710."},
+ {g:"dec",w:"s",id:"verify",t:"Got a verification email? Send the proof before its deadline.",d:"It's random, not a sign of trouble. Miss the deadline, and the application is withdrawn at every UC campus."},
+ {g:"dec",w:"s",id:"berkeley",t:"Got Berkeley's letter invite? Ask 2 recommenders right away.",d:"At least 1 from a core academic teacher. Send them the link from the invite.",only:"Berkeley"},
+ {g:"dec",w:"p",id:"fsaid",t:"Make your own StudentAid.gov account.",d:"Each parent who fills in part of the FAFSA needs their own. Filing the Dream Act Application instead? Skip this one."},
+ {g:"dec",w:"s",id:"fafsa",t:"Start the FAFSA or the Dream Act Application, and invite your parent.",d:"Do only one. Add every UC campus you applied to. This year's form uses 2025 tax info."},
+ {g:"dec",w:"p",id:"sign",t:"Fill in and sign your part.",d:"It isn't submitted until everyone on it signs. Aim to finish before winter break ends."},
+ {g:"jan",w:"s",id:"portals",t:"Set up each campus portal the day its email arrives.",d:"Every campus sends one by January. That's where your decision posts."},
+ {g:"jan",w:"t",id:"tour",t:"Do a 5-minute portal tour together.",d:"Look for a to-do list or missing items on each one."},
+ {g:"jan",w:"t",id:"fall",t:"Look at fall semester grades together.",d:"Got a D or F, or dropped a class? Report it the way each campus asks. See the table below."},
+ {g:"jan",w:"s",id:"tau",t:"Submit your Transfer Academic Update by Jan 31.",d:"Even if nothing changed.",only:"Transfers"},
+ {g:"feb",w:"p",id:"summary",t:"Check the FAFSA Submission Summary for errors.",d:"Log in at StudentAid.gov. Fix anything it flags right away."},
+ {g:"feb",w:"t",id:"calgrant",t:"Make sure the Cal Grant GPA is sent by March 2.",d:"Public high schools usually send it for you. Private and charter schools may not, so ask the counselor."},
+ {g:"feb",w:"s",id:"grades",t:"Keep every class at a C or better.",d:"Offers are provisional until your final transcript is checked."},
+ {g:"mar",w:"s",id:"check",t:"Check every portal, not just your email.",d:"Decisions post in the portal. Then use “Decision day” below."},
+ {g:"mar",w:"p",id:"aid",t:"Find the financial aid offer in each portal.",d:"It may come with the decision or a little after. It's an estimate, not a bill."},
+ {g:"mar",w:"t",id:"wait",t:"Don't say yes to any campus until you've heard from all of them.",d:"UC asks you to wait. You can only accept one."},
+ {g:"skip",w:"s",id:"extras",t:"Don't send extra letters, essays or updates.",d:"UC doesn't read them. Berkeley, UC San Diego and UC Santa Barbara say updates won't be considered."},
+ {g:"skip",w:"p",id:"login",t:"Don't log in to portals for your student.",d:"Offer to sit next to them instead. It's their application, and their deadlines."}
 ];
 const KEY="ms-uc-after-submit";
 let done={};
 try{done=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){done={}}
+let parent=false,mine=false;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const groups=[...new Set(ITEMS.map(i=>i.g))];
-document.getElementById("list").innerHTML=groups.map(g=>'<p class="group">'+esc(g)+'</p><ul class="check">'+ITEMS.filter(i=>i.g===g).map(i=>'<li><label><input type="checkbox" id="c-'+i.id+'" data-id="'+i.id+'"'+(done[i.id]?" checked":"")+'><span><b>'+esc(i.t)+(i.only?' <span class="only">'+esc(i.only)+'</span>':'')+'</b><small>'+esc(i.d)+'</small></span></label></li>').join('')+'</ul>').join('');
+const label=w=>parent?{s:"Your student",p:"You",t:"Together"}[w]:{s:"You",p:"Parent",t:"Together"}[w];
+const isMine=w=>w==="t"||(parent?w==="p":w==="s");
+const list=document.getElementById("list");
+const render=()=>{
+ document.getElementById("legend").innerHTML=["s","p","t"].map(w=>'<span class="who '+w+'">'+label(w)+'</span>').join("")+'<span>= who does it</span>';
+ list.innerHTML=Object.keys(PHASES).map(g=>{
+  const its=ITEMS.filter(i=>i.g===g);
+  return '<div class="phase"><h3>'+esc(PHASES[g][0])+'</h3><span class="hand">'+esc(PHASES[g][1])+'</span></div><ul class="check">'+its.map(i=>'<li class="'+(mine&&!isMine(i.w)?"hide":"")+'"><label><input type="checkbox" data-id="'+i.id+'"'+(done[i.id]?" checked":"")+'><span><b><span class="who '+i.w+'">'+esc(label(i.w))+'</span>'+esc(i.t)+(i.only?' <span class="only">'+esc(i.only)+'</span>':'')+'</b><small>'+esc(i.d)+'</small></span></label></li>').join("")+'</ul>';
+ }).join("");
+ upd();
+};
 const bar=document.getElementById("bar"),count=document.getElementById("count");
-const upd=()=>{const n=ITEMS.filter(i=>done[i.id]).length;bar.style.width=(n/ITEMS.length*100)+"%";count.textContent=n+" of "+ITEMS.length};
-upd();
-document.getElementById("list").addEventListener("change",e=>{const id=e.target.dataset.id;if(!id)return;done[id]=e.target.checked;try{localStorage.setItem(KEY,JSON.stringify(done))}catch(err){}upd()});
+const upd=()=>{const vis=ITEMS.filter(i=>!mine||isMine(i.w));const n=vis.filter(i=>done[i.id]).length;bar.style.width=(vis.length?n/vis.length*100:0)+"%";count.textContent=n+" of "+vis.length};
+list.addEventListener("change",e=>{const id=e.target.dataset.id;if(!id)return;done[id]=e.target.checked;try{localStorage.setItem(KEY,JSON.stringify(done))}catch(err){}upd()});
+const fAll=document.getElementById("fAll"),fMine=document.getElementById("fMine");
+const setF=m=>{mine=m;fAll.setAttribute("aria-pressed",String(!m));fMine.setAttribute("aria-pressed",String(m));render()};
+fAll.addEventListener("click",()=>setF(false));fMine.addEventListener("click",()=>setF(true));
 const mS=document.getElementById("mS"),mP=document.getElementById("mP");
-const setMode=(p,save)=>{document.body.classList.toggle("parent",p);mS.setAttribute("aria-pressed",String(!p));mP.setAttribute("aria-pressed",String(p));if(save){try{localStorage.setItem(KEY+"-mode",p?"p":"s")}catch(err){}}};
+const setMode=(p,save)=>{parent=p;document.body.classList.toggle("parent",p);mS.setAttribute("aria-pressed",String(!p));mP.setAttribute("aria-pressed",String(p));if(save){try{localStorage.setItem(KEY+"-mode",p?"p":"s")}catch(err){}}render()};
 let start=location.hash==="#parent";
 if(!start){try{start=localStorage.getItem(KEY+"-mode")==="p"}catch(err){}}
 setMode(start,false);
 mS.addEventListener("click",()=>setMode(false,true));
 mP.addEventListener("click",()=>setMode(true,true));
 addEventListener("hashchange",()=>setMode(location.hash==="#parent",false));
+const tabs=[...document.querySelectorAll('[role=tab]')];
+const pick=t=>{tabs.forEach(b=>{const on=b===t;b.setAttribute("aria-selected",String(on));b.tabIndex=on?0:-1;document.getElementById(b.getAttribute("aria-controls")).hidden=!on})};
+tabs.forEach((b,i)=>{b.addEventListener("click",()=>pick(b));b.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){const n=tabs[(i+(e.key==="ArrowRight"?1:tabs.length-1))%tabs.length];pick(n);n.focus()}})});
+pick(tabs[0]);
 const toast=document.getElementById("toast");
 const say=m=>{toast.textContent=m;toast.classList.add("on");setTimeout(()=>toast.classList.remove("on"),2000)};
 document.getElementById("share").addEventListener("click",async()=>{
