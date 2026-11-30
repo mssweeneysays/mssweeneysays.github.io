@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Your deadline-day plan · Ms Sweeney Says</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ms Sweeney Says">
+<meta property="og:title" content="Your deadline-day plan · Ms Sweeney Says">
+<meta property="og:description" content="Your private next-steps page from Ms Sweeney.">
+<meta property="og:url" content="https://mssweeneysays.github.io/for/keyla-e30fc04c/">
+<meta property="og:image" content="https://mssweeneysays.github.io/for/og.png?v=20261122b">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ms Sweeney Says logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2D6BFF">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm older sister on deadline night. Short, warm, ranked. No red ink.
+   IDEA: a printed to-do sheet on Ms Sweeney's desk, highlighted, with margin notes.
+   PICTURE: the live countdown + "done" meter at the top: the tool is the picture.
+   COLOUR and TYPE: Soft Cream ground, Deep Pine ink, Electric Cobalt actions, Signal Yellow highlighter, Poppy Coral notes. Manrope + Caveat.
+   LAYOUT: one calm column, steps in order, time filter dims what can wait. */
+:root{color-scheme:light dark;
+--bg:light-dark(#F6F2E8,#06251C);--card:light-dark(#fffdf8,#0B3A2E);--ink:light-dark(#0B3A2E,#F6F2E8);
+--soft:light-dark(#4d6b61,#b9cfc6);--line:light-dark(#e3dccb,#1d5444);--cob:light-dark(#2D6BFF,#7fa6ff);
+--hl:#FFD43B;--coral:light-dark(#e2514f,#FF8B8B);--jade:#28C97A}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{line-height:1.12;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(30px,6vw,46px);font-weight:800}
+h2{font-size:clamp(24px,4vw,30px);font-weight:800;margin-top:6px}
+h3{font-size:19px;font-weight:800}
+.hl{background:linear-gradient(transparent 55%,var(--hl) 55%);color:inherit;padding:0 2px}
+:root[data-theme=dark] .hl{color:#0B3A2E;background:var(--hl)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .hl{color:#0B3A2E;background:var(--hl)}}
+.note{font-family:Caveat,cursive;font-size:23px;line-height:1.15;color:var(--coral);font-weight:700}
+.hero{background:#0B3A2E;color:#F6F2E8;padding:32px 0 28px}
+.hero .note{color:#FF8B8B}
+.clock{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0 10px;max-width:460px}
+.clock div{background:#06251C;border-radius:14px;padding:12px 6px;text-align:center}
+.clock b{display:block;font-size:clamp(34px,8vw,52px);line-height:1;font-variant-numeric:tabular-nums;color:var(--hl)}
+.clock span{font-size:13px;opacity:.8}
+.meter{height:14px;border-radius:9px;background:#06251C;overflow:hidden;max-width:460px;margin-top:14px}
+.meter i{display:block;height:100%;width:0;background:var(--jade);transition:width .4s}
+@media(prefers-reduced-motion:reduce){.meter i{transition:none}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.chip{min-height:44px;padding:8px 16px;border-radius:22px;border:2px solid #F6F2E8;background:transparent;color:#F6F2E8;font:600 15px Manrope,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--hl);border-color:var(--hl);color:#0B3A2E}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--cob);outline-offset:2px}
+.band{padding:30px 0 6px}
+.step{font-weight:800;color:var(--cob);font-size:15px;margin:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
+.card.dim{opacity:.35}
+.todo{list-style:none;padding:0;margin:8px 0}
+.todo li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)}
+.todo li:first-child{border-top:0}
+.todo li.dim{opacity:.35}
+.todo input{width:24px;height:24px;flex:none;margin-top:2px;accent-color:#28C97A}
+.todo label{flex:1;cursor:pointer}
+.todo li.done label{text-decoration:line-through;opacity:.6}
+.t{white-space:nowrap;font-weight:800;color:var(--soft);font-size:14px}
+.tag{display:inline-block;font-size:13px;font-weight:800;padding:2px 9px;border-radius:9px;background:var(--hl);color:#0B3A2E;white-space:nowrap}
+.tag.c{background:var(--coral);color:#fff}
+.ex{border-left:4px solid var(--coral);padding:4px 0 4px 12px;margin:10px 0}
+.ex .note{font-size:20px}
+textarea,select{width:100%;font:16px Manrope,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px}
+textarea{min-height:86px}
+.count{font-weight:800;font-size:15px;margin-top:6px}
+.count.over{color:var(--coral)}.count.ok{color:#1f9d5f}
+.board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:600px){.board{grid-template-columns:minmax(0,1fr)}}
+.board .card{margin:0}
+.lbl{font-size:14px;font-weight:800}
+.lbl s{opacity:.6}
+.checks{font-size:14px;color:var(--soft);margin:6px 0 0;padding-left:18px}
+blockquote{margin:10px 0;font-size:20px;font-weight:600;line-height:1.4}
+details{margin:12px 0}summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;align-items:center}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+a{color:var(--cob)}
+small,.small{font-size:14px;color:var(--soft)}
+footer{padding:26px 0 50px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;font-weight:800;white-space:normal}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <p class="note">Breathe. You're closer than it feels.</p>
+  <h1>Keyla, here's your deadline-day plan.</h1>
+  <p style="margin:0;max-width:600px">Your application is due <b>tonight, Nov 30, at 11:59 PM Pacific</b>. Aim to hit Submit by <b>8 PM Pacific</b>. Sites get slow late on deadline night, so give yourself a cushion.</p>
+  <div class="clock" aria-live="polite"><div><b id="hh">--</b><span>hours</span></div><div><b id="mm">--</b><span>minutes</span></div><div><b id="ss">--</b><span>seconds</span></div></div>
+  <p class="small" id="clockline" style="color:#cfe0d9;margin:0">until 11:59 PM Pacific</p>
+  <div class="meter" aria-hidden="true"><i id="bar"></i></div>
+  <p style="margin:6px 0 0;font-weight:600" id="donecount">0 done</p>
+  <p style="margin:18px 0 0;font-weight:800">How much time do you have?</p>
+  <div class="chips" role="group" aria-label="Time available">
+    <button class="chip" data-tier="1" aria-pressed="false">About 1 hour</button>
+    <button class="chip" data-tier="2" aria-pressed="false">About 2 hours</button>
+    <button class="chip" data-tier="3" aria-pressed="true">3+ hours</button>
+  </div>
+  <p class="small" style="color:#cfe0d9;margin:4px 0 0">Pick one and I'll fade out what can wait. Your checkmarks and notes save on this device only.</p>
+</div></header>
+
+<main class="wrap">
+<section class="band">
+  <div class="card">
+    <h3>The 30-second version</h3>
+    <p style="margin:0">Your material is strong: a 4-year business, real work at Meta and Raw Farm, and a comeback a reader will root for. Tonight is <span class="hl">mechanics, not a rewrite</span>. Three of your PIQs are over 350 words, and the UC app won't take them. The best part: the paragraphs to cut are the ones a reader needs least. Each Top move below fixes a word count <i>and</i> makes the essay stronger.</p>
+  </div>
+</section>
+
+<section class="band">
+  <p class="step">Step 1 · ~60 min</p>
+  <h2>Your Top 3 moves</h2>
+  <p class="small">Do them in this order. Each one gets that PIQ to 350 or under. Paste a draft into the counter to check.</p>
+  <div id="moves"></div>
+  <div class="card">
+    <h3>Word counter</h3>
+    <select id="wcpick" aria-label="Which PIQ"><option>Required question</option><option>PIQ 1 Leadership</option><option>PIQ 4 Educational opportunity</option><option>PIQ 5 Challenge</option></select>
+    <textarea id="wc" style="margin-top:8px" placeholder="Paste a PIQ here to count words (stays on your device)"></textarea>
+    <p class="count" id="wcout">0 / 350 words</p>
+  </div>
+</section>
+
+<section class="band">
+  <p class="step">Step 2 · ~15 min</p>
+  <h2>Quick fixes in your essays</h2>
+  <div class="card"><ul class="todo" id="quick"></ul></div>
+</section>
+
+<section class="band">
+  <p class="step">Step 3 · ~35 min</p>
+  <h2>The rest of your application</h2>
+  <p class="small">A reader sees every section, not just the essays. These are the moves with the biggest payoff.</p>
+  <div class="card"><ul class="todo" id="app"></ul></div>
+  <div class="card" data-tier="2">
+    <h3>Additional comments helper (550 characters)</h3>
+    <p style="margin:0 0 6px">This box in <b>Academic History</b> is empty. It's the right place to explain your early grades, calmly, in 3 short sentences. Write it in your own words.</p>
+    <div class="ex"><span class="note">Made-up example</span><br>"In spring 2019, my mother's surgery meant I cared for my siblings, and I stopped attending 2 courses without withdrawing. Both show as F's. I retook both in 2021 and earned an A and a B+, and my GPA since then is 3.8."</div>
+    <p style="margin:0"><b>Your turn:</b> In ___, I ___ because ___. I didn't ___, so ___ show on my transcript. Since ___, I have ___.</p>
+    <textarea id="ac" style="margin-top:8px" placeholder="Draft your note here"></textarea>
+    <p class="count" id="acout">0 / 550 characters</p>
+  </div>
+</section>
+
+<section class="band" data-tier="3">
+  <p class="step">If you have extra time</p>
+  <h2>Activities polish</h2>
+  <details class="card"><summary>Small fixes in your activity entries (~10 min)</summary><ul class="todo" id="polish"></ul></details>
+</section>
+
+<section class="band">
+  <p class="step">Step 4 · ~15 min</p>
+  <h2>Before you click Submit</h2>
+  <div class="card"><ul class="todo" id="submit"></ul>
+  <p class="small" style="margin:8px 0 0">Stuck on something technical? UC's applicant help line is open until midnight Pacific tonight. Find it on <a href="https://apply.universityofcalifornia.edu/">apply.universityofcalifornia.edu</a>.</p></div>
+</section>
+
+<section class="band">
+  <h2>Your set of 4</h2>
+  <div class="card">
+    <p style="margin-top:0">Four different sides of you: <b>builder</b> (Required), <b>mentor</b> (PIQ 1), <b>professional</b> (PIQ 4) and <b>comeback</b> (PIQ 5). A few people and places show up twice, from different angles, which is fine. Your favorite-line note is waiting in your doc.</p>
+    <details><summary>Your activities → your PIQs</summary>
+    <table class="stack"><thead><tr><th>Activity</th><th>Shows up in</th><th>What it proves</th></tr></thead><tbody id="map"></tbody></table></details>
+  </div>
+</section>
+
+<section class="band">
+  <h2>After you submit</h2>
+  <div class="card"><ul class="todo" id="after"></ul>
+  <details><summary>What your 4 campuses look for (sources)</summary><div id="campus"></div></details></div>
+</section>
+
+<footer>
+  <p class="note">You've already done the hard part: you came back. Tonight is just showing a reader what you did. I'm proud of you. – Ms Sweeney</p>
+  <p class="small">Firsthand notes are from my reading experience. Campus facts are from each school's site, checked Nov 30, 2026. Made-up examples are about other students. Don't copy them; your words have to be yours.</p>
+</footer>
+</main>
+
+<script>
+{
+const MOVES=[
+ {n:1,tier:1,t:"~20 min",piq:"Required question · 373 words",title:"Swap your 'journey' paragraph for proof you're ready",
+  view:"A reader of this question is checking one thing: can you handle upper-division business courses on day 1? Your course examples are excellent. Your 4th paragraph tells instead of shows, and your last line makes your method sound like guessing, when you actually have a system.",
+  move:"Replace that paragraph with about 35 words of proof: your hardest prep class and how you handled it, your grades since you came back, and what you want to do with a business degree. Then end with the system you already use (working backwards, protecting study time). If you've taken Calculus or Macroeconomics, name them. UCLA lists both for Business Economics.",
+  ex:"Organic chemistry was my hardest class, so I rebuilt my notes into flashcards every Sunday and finished with a B+. I want to develop medicines for kids, and I'm ready for upper-division lab work.",
+  turn:"My hardest prep class was ___, so I ___. I want to ___, and I'm ready for ___.",
+  after:"Strong start → Almost there"},
+ {n:2,tier:1,t:"~15 min",piq:"PIQ 5 Challenge · 453 words",title:"Cut your last paragraph and end on who you are now",
+  view:"This is the most powerful essay in your set, and it answers the academic part that most students skip. The last paragraph switches to \"why admit me,\" which the reader has already figured out. The lines under the essay look like a note to yourself.",
+  move:"Cut the last paragraph (about 92 words) and the note under the essay (28 words; that info goes in the app's parent education questions). Add 1 short closing line about who you are now. You'll still be about 25 words over, so tighten the long first sentence of paragraph 2 (it can lose about 20 words when you split it in two) and trim a few words in paragraph 3.",
+  ex:"Now my study plan lives on the fridge next to my brother's bus schedule, and it hasn't failed me since.",
+  turn:"Now I ___, and ___.",
+  after:"Almost there → Ready to submit"},
+ {n:3,tier:1,t:"~25 min",piq:"PIQ 1 Leadership · 411 words",title:"Start with you, and show one person who changed",
+  view:"Your first 85 words are about your parents, so a fast reader meets you late. And this prompt is about others ending up better off because of you, but there's no moment yet where we see that happen. One sentence also stops mid-thought (end of paragraph 2).",
+  move:"Shrink the first paragraph to 1 sentence. Finish the unfinished sentence with what happened next for one person (no name needed). If you're still over, trim the \"etc.\" lists and the opening words of paragraph 3. One number helps too: about how many women have you mentored?",
+  short:"Short on time? Do the 1-sentence opening, finish the sentence and cut the \"etc.\" lists. That gets you to about 350; check it with the word counter.",
+  ex:"Our newest goalie kept skipping drills, so I stayed after practice to run 10 extra saves with him. By playoffs, he was the one staying late with the freshmen.",
+  turn:"When I met ___, she ___. After we ___, she ___.",
+  after:"Strong start → Almost there"}
+];
+const QUICK=[
+ [1,"PIQ 1: finish the sentence that stops mid-thought (covered by Top move #3).","3 min"],
+ [1,"PIQ 5: delete the note under the essay and answer the app's parent education questions instead.","2 min"],
+ [2,"PIQ 4: swap the internal project name and the layoff percentage for something general. Internal names can be confidential.","3 min"],
+ [2,"PIQ 4: fix the 3 small word choices I marked in your doc.","2 min"],
+ [2,"PIQ 5: replace the placeholder school wording I marked (name the school if you were admitted), and fix the typo next to it.","3 min"],
+ [3,"PIQ 1: fix the 2 typos I marked.","1 min"],
+ [3,"Required: split the tangled sentence I marked in paragraph 2.","2 min"],
+ [3,"PIQ 4: add 2–3 paragraph breaks and 1 number from your activities. You have 46 spare words.","10 min"]
+];
+const APP=[
+ [1,"Pure Storage: responsibilities are 352 characters. The limit is 350. My comment shows the easiest trim.","2 min"],
+ [2,"Additional comments (Academic History) is empty. Write a 3-sentence note. Use the helper below.","10 min"],
+ [2,"Add Starbucks (barista and trainer), Nordstrom and Amazon as Work experience with hours per week. A reader can only credit work they can see. You have 9 open slots.","15 min"],
+ [2,"K.C. Sweets: the grade and the start date don't match. Make them match, and start the description with what the business is.","3 min"],
+ [3,"Meta: move \"Intern\" into the job title so your description starts with a strong verb.","2 min"],
+ [3,"Snapchat: use one name for the fellowship (the title and description don't match).","1 min"],
+ [3,"Year Up: if you have room, add your 2 leadership awards as Award entries with their names.","5 min"]
+];
+const POLISH=[
+ [3,"Lighthouse: small wording fix I marked (designed and taught).","1 min"],
+ [3,"Online learning: fold the fragment I marked into the sentence before. Name 1 certificate you're proudest of.","3 min"],
+ [3,"Fundraising & Mentor and PCC: a missing space and an extra comma.","1 min"],
+ [3,"Raw Farm: one capital letter to lowercase.","1 min"],
+ [3,"K.C. Sweets: add 1 number, like orders per season or yearly revenue.","3 min"]
+];
+const SUBMIT=[
+ [1,"All 4 PIQs say 350 words or fewer in the app (check the app's own counter after pasting)."],
+ [1,"Majors are right for each campus: Berkeley Business Administration, UCLA Business Economics, UC Santa Cruz Business Management Economics, UC Irvine Business Administration."],
+ [1,"Every college course is entered, including first tries and retakes. UC uses the new grade in your GPA, but it asks you to report both."],
+ [1,"Preview the full application once, top to bottom, then pay the fee and submit."],
+ [1,"Save the confirmation email and download a PDF of your submitted application."]
+];
+const AFTER=[
+ [1,"Berkeley: watch your email for the Haas supplemental application (an essay plus a video interview). Last cycle it was due January 31. Your PIQ 1 and online-learning story fit Haas's \"Beyond Yourself\" and \"Students Always\" principles well."],
+ [1,"Transfer Academic Update: due January 31, 2027, for every transfer applicant. Add your fall grades."],
+ [1,"Keep going on major prep. UCLA's most competitive Business Economics applicants finish all prep by the end of fall; Haas wants prerequisites done by the end of spring."]
+];
+const MAP=[["K.C. Sweets","Required","Pricing, costs, leading a team of 7+"],["Raw Farm (now)","Required","Accounting and stats on the job"],["Year Up + Meta","PIQ 4, PIQ 5","Grit in a technical room, $400K budget"],["Fundraising & Mentor","PIQ 1","Leadership over time, $5K–$10K a year"],["Lighthouse missions","PIQ 1","Teaching 80 students, mentees today"],["Pure Storage","Activities only","Launched a cafe, interim manager"],["40+ online courses","Activities only","You teach yourself"],["Piano and vocals","Activities only","Commitment since age 9"],["Snapchat fellowship, PCC","Activities only","Global outlook"],["Starbucks, Nordstrom, Amazon","Not listed yet","The work PIQ 5 talks about"]];
+const CAMPUS=[
+ ["UC Berkeley (Haas)","3.0 minimum UC GPA. Prerequisites can be no more than 5 years old; finish as many as you can by the end of fall, all by the end of spring.","https://admissions.berkeley.edu/transfer-admissions-information-by-college/"],
+ ["UCLA (Business Economics)","Major prep is 1 microeconomics, 1 macroeconomics and 1 year of calculus. Transfers are admitted as Pre-Business Economics.","https://admission.ucla.edu/apply/transfer/deciding-on-major/major-preparation-the-college/requirements-for-business-economics"],
+ ["UC Santa Cruz (BME)","A screening major: your major prep is reviewed. TAU due Jan 31.","https://admissions.ucsc.edu/programs/business-management-economics"],
+ ["UC Irvine (Business Administration)","Selective, not a TAG major. Merage highly recommends finishing Cal-GETC/IGETC. Check their transfer page for this year's course list.","https://admissions.uci.edu/transfer"]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k){try{return localStorage.getItem('p-'+k)}catch(e){return null}},set(k,v){try{localStorage.setItem('p-'+k,v)}catch(e){}}};
+const li=(id,[tier,txt,tm])=>`<li data-tier="${tier}"><input type="checkbox" id="${id}"><label for="${id}">${esc(txt)} ${tm?`<span class="t">(~${esc(tm)})</span>`:''}</label></li>`;
+const fill=(el,arr,p)=>{document.getElementById(el).innerHTML=arr.map((r,i)=>li(p+i,r)).join('')};
+fill('quick',QUICK,'q');fill('app',APP,'a');fill('polish',POLISH,'p');fill('submit',SUBMIT,'s');fill('after',AFTER,'f');
+document.getElementById('moves').innerHTML=MOVES.map(m=>`<div class="card" data-tier="${m.tier}">
+ <p style="margin:0"><span class="tag">Top move #${m.n}</span> <span class="t">${esc(m.t)}</span></p>
+ <h3 style="margin-top:8px">${esc(m.title)}</h3><p class="small" style="margin:0 0 8px">${esc(m.piq)}</p>
+ <p><b>What a reader sees:</b> ${esc(m.view)}</p><p><b>The move:</b> ${esc(m.move)}</p>
+ ${m.short?`<p class="small"><b>${esc(m.short)}</b></p>`:''}
+ <div class="ex"><span class="note">Made-up example (a different student)</span><br>"${esc(m.ex)}"</div>
+ <p style="margin:0"><b>Your turn:</b> ${esc(m.turn)}</p>
+ <textarea id="turn${m.n}" style="margin-top:8px" placeholder="Try your version here"></textarea>
+ <ul class="todo"><li><input type="checkbox" id="m${m.n}"><label for="m${m.n}">Done: pasted into my doc and under 350</label></li></ul>
+ <p class="small" style="margin:0">After this move: <b>${esc(m.after)}</b></p></div>`).join('');
+document.getElementById('map').innerHTML=MAP.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('');
+document.getElementById('campus').innerHTML=CAMPUS.map(c=>`<p><b>${esc(c[0])}:</b> ${esc(c[1])} <a href="${esc(c[2])}">Source</a></p>`).join('')+'<p class="small">Repeated classes: UC replaces a D or F with the new grade in your GPA, and all attempts must be reported. <a href="https://admission.universityofcalifornia.edu/counselors/preparing-transfer-students/transfer-credit-practice.html">Source</a></p>';
+const boxes=[...document.querySelectorAll('.todo input')];
+const prog=()=>{const d=boxes.filter(b=>b.checked).length;document.getElementById('bar').style.width=(100*d/boxes.length)+'%';document.getElementById('donecount').textContent=`${d} of ${boxes.length} done`};
+boxes.forEach(b=>{b.checked=store.get(b.id)==='1';b.closest('li').classList.toggle('done',b.checked);b.addEventListener('change',()=>{store.set(b.id,b.checked?'1':'0');b.closest('li').classList.toggle('done',b.checked);prog()})});prog();
+document.querySelectorAll('textarea').forEach(t=>{const v=store.get(t.id);if(v)t.value=v;t.addEventListener('input',()=>store.set(t.id,t.value))});
+const wc=document.getElementById('wc'),wo=document.getElementById('wcout');
+const wcount=()=>{const n=(wc.value.trim().match(/\S+/g)||[]).length;wo.textContent=`${n} / 350 words`+(n>350?` · trim ${n-350}`:n?' · fits':'');wo.className='count '+(n>350?'over':n?'ok':'')};wc.addEventListener('input',wcount);wcount();
+const ac=document.getElementById('ac'),ao=document.getElementById('acout');
+const acount=()=>{const n=ac.value.length;ao.textContent=`${n} / 550 characters`+(n>550?` · trim ${n-550}`:'');ao.className='count '+(n>550?'over':n?'ok':'')};ac.addEventListener('input',acount);acount();
+const setTier=t=>{document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',String(c.dataset.tier===t)));document.querySelectorAll('main [data-tier]').forEach(e=>e.classList.toggle('dim',+e.dataset.tier>+t));store.set('tier',t)};
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>setTier(c.dataset.tier)));setTier(store.get('tier')||'3');
+const END=Date.UTC(2026,11,1,7,59,0);
+const tick=()=>{let s=Math.max(0,Math.floor((END-Date.now())/1000));const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;
+ document.getElementById('hh').textContent=h;document.getElementById('mm').textContent=String(m).padStart(2,'0');document.getElementById('ss').textContent=String(x).padStart(2,'0');
+ const buf=Math.floor((END-4*3600e3+60e3-Date.now())/60000);document.getElementById('clockline').textContent=s?(buf>0?`until 11:59 PM Pacific · about ${Math.floor(buf/60)}h ${buf%60}m until your 8 PM goal`:'until 11:59 PM Pacific · submit as soon as you can'):'The deadline has passed. If you submitted, you did it!'};
+tick();setInterval(tick,1000);
+}
+</script>
+</body>
+</html>
