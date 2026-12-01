@@ -120,6 +120,46 @@ def render_images(jobs):
     tmp.unlink(missing_ok=True)
 
 
+def home_faq(h):
+    e = h["email"]
+    return [
+        {"q": "How fast do I get feedback?",
+         "a": "Within 5 business days of when the Google Doc arrives. During deadline weeks I sometimes open Express reads with a faster turnaround; message me to ask."},
+        {"q": "Who books, me or my student?",
+         "a": "A parent or guardian books and pays. Students: send this page to a parent."},
+        {"q": "Do you rewrite or edit the essay?",
+         "a": "No. It's feedback only. I explain each fix and show it with a made-up example, and your student writes the change in their own words."},
+        {"q": "How do we share the essay?",
+         "a": f"Share the Google Doc with {e} as a Commenter. At the top, add your student's first name, their top schools and their intended major."},
+        {"q": "Do I need a PayPal account?",
+         "a": "No. On PayPal's checkout page, choose Pay with Debit or Credit Card. PayPal emails your receipt."},
+        {"q": "What's your refund policy?",
+         "a": "Full refund before I start reading, or if I miss the 5 business days. No refund after the feedback is delivered."},
+        {"q": "Can you guarantee my student gets in?",
+         "a": "No, and no one honestly can. What I can do is show your student how a reader will see the essay, and what to fix first."},
+        {"q": "What if my student needs more than one essay read?",
+         "a": "Use a bundle above, or message me on Instagram and I'll suggest the right mix."},
+    ]
+
+
+def home_schema(h, faq):
+    offers = [h["featured"], h["featured"]["plus"]] + [o for g in h["groups"] for o in g["items"]]
+    data = {"@context": "https://schema.org", "@graph": [
+        {"@type": "Person", "@id": BASE + "#amanda", "name": "Amanda Sweeney", "alternateName": "Ms Sweeney",
+         "jobTitle": "College essay coach; former UChicago admissions reader and AP English teacher",
+         "image": BASE + "assets/amanda.jpg", "email": "mailto:" + h["email"], "url": BASE,
+         "sameAs": ["https://www.instagram.com/mssweeneysays/"]},
+        {"@type": "ProfessionalService", "@id": BASE + "#service", "name": "Ms Sweeney Says", "url": BASE,
+         "founder": {"@id": BASE + "#amanda"},
+         "description": "Written feedback on Common App, supplement and scholarship essays. Feedback only; essays are never rewritten.",
+         "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Essay reads", "itemListElement": [
+             {"@type": "Offer", "name": o["name"], "price": str(o["price"]), "priceCurrency": "USD"} for o in offers]}},
+        {"@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q["q"], "acceptedAnswer": {"@type": "Answer", "text": q["a"]}} for q in faq]},
+    ]}
+    return json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+
+
 def main():
     schools = load_schools()
     sheet, library, og = env.get_template("sheet.html"), env.get_template("library.html"), env.get_template("og.html")
@@ -159,11 +199,23 @@ def main():
     listed = [s for s in schools if s["status"] == "live" or PREVIEW]
     listed.sort(key=lambda s: s["name"])
     desc = "One-page college cheat sheets from a former admissions reader: what each school says matters most, straight from its own Common Data Set."
-    (ROOT / "index.html").write_text(library.render(
-        schools=listed, guides=[g for g in guides if g["status"] == "live" or PREVIEW], url=BASE, build=BUILD, share_icon=SHARE_ICON, description=desc))
+    lib_dir = ROOT / "cheat-sheets"
+    lib_dir.mkdir(exist_ok=True)
+    (lib_dir / "index.html").write_text(library.render(
+        schools=listed, guides=[g for g in guides if g["status"] == "live" or PREVIEW], url=BASE + "cheat-sheets/", build=BUILD, share_icon=SHARE_ICON, description=desc))
     images.append((og.render(title='Your school, <span class="hl">on one page</span>', title_size=76,
                              sub="College cheat sheets from a former admissions reader",
                              note="Straight from each school's own data", chip=""),
+                   lib_dir / "og.png", (1200, 630)))
+
+    # Home page: services, prices and about (data in site/home.json)
+    home = json.loads((ROOT / "site" / "home.json").read_text())
+    faq = home_faq(home)
+    (ROOT / "index.html").write_text(env.get_template("home.html").render(
+        home=home, faq=faq, url=BASE, build=BUILD, schema=home_schema(home, faq)))
+    images.append((og.render(title='Essay feedback from a <span class="hl">former admissions reader</span>', title_size=70,
+                             sub="Common App, supplement and scholarship essay reads",
+                             note="Feedback only. Every word stays your student's.", chip=""),
                    ROOT / "og.png", (1200, 630)))
     print(f"  library: {len(listed)} school(s){' (preview: drafts included)' if PREVIEW else ''}")
 

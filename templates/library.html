@@ -18,10 +18,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="{{ url }}og.png?v={{ build }}">
 <meta name="theme-color" content="#2D6BFF">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="assets/sheet.css?v={{ build }}">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/sheet.css?v={{ build }}">
 </head>
 <body>
 <div class="wrap">
@@ -41,7 +41,7 @@
 {%- if guides %}
 <ul class="cards">
   {%- for g in guides %}
-  <li><a class="card tap guide-card" href="{{ g.slug }}/">
+  <li><a class="card tap guide-card" href="../{{ g.slug }}/">
     <div class="row"><h2>{{ g.name }}: fill in the blanks</h2><span class="dl">{{ g.library.deadline_text }}</span></div>
     <p>{{ g.library.blurb }}</p>
     <span class="go">Open the PIQ sheet →</span>
@@ -52,7 +52,7 @@
 {%- endif %}
 <ul class="cards">
   {%- for s in schools %}
-  <li><a class="card tap" href="{{ s.slug }}/">
+  <li><a class="card tap" href="../{{ s.slug }}/">
     <div class="row"><h2>{{ s.name }}</h2><span class="dl">{{ s.library.deadline_text }}</span></div>
     <p>{{ s.library.blurb }}</p>
     <span class="go">Open the cheat sheet →</span>
@@ -70,10 +70,11 @@
 <footer>
   <span class="me">Made by Ms Sweeney, former UChicago admissions reader.</span>
   <span>Every sheet comes from the school's own Common Data Set and admissions site. Check the school's site for anything that changes.</span>
+  <a href="../">Want a reader's eyes on your essay? See reads and prices →</a>
   <a href="https://www.instagram.com/mssweeneysays/" target="_blank" rel="noopener">Follow @mssweeneysays for your next school →</a>
 </footer>
 
 </div>
-<script src="assets/sheet.js?v={{ build }}"></script>
+<script src="../assets/sheet.js?v={{ build }}"></script>
 </body>
 </html>

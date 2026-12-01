@@ -1,0 +1,54 @@
+{
+  "_how": "The home page (services + about). Prices live here. To turn on PayPal checkout for an offer, paste its PayPal Payment Link into pay_url and run python3 build.py. Empty pay_url = the button opens Instagram DMs instead.",
+  "email": "MsSweeneySays@gmail.com",
+  "dm_url": "https://ig.me/m/mssweeneysays",
+  "featured": {
+    "id": "common-app",
+    "name": "Common App essay read",
+    "price": 149,
+    "pay_url": "",
+    "turnaround": "Back in 5 business days",
+    "pitch": "Your student's personal statement, read the way a college reader reads it: once, quickly, looking for proof of who they are.",
+    "includes": [
+      "<b>What's working</b> first, so it stays",
+      "<b>The top 3 fixes</b>, ranked, with how long each one takes",
+      "<b>Made-up examples</b> that show the move, so every word stays your student's",
+      "<b>\"My favorite line\"</b>: the one I'd remember them by",
+      "<b>Bonus:</b> a page on what your student's top schools say they weigh, plus a check that the essay and activities tell one story"
+    ],
+    "plus": {"id": "common-app-plus", "name": "Add a Revision Check", "price": 199, "was": 228, "pay_url": "", "note": "I read the revised essay once more and confirm the fixes landed."}
+  },
+  "groups": [
+    {
+      "title": "Supplement essays",
+      "why": "The \"Why us?\" and short-answer essays are where a student can match one school's priorities. They're often the strongest edge in the application.",
+      "items": [
+        {"id": "supp-one", "name": "One school's supplements", "price": 99, "pay_url": "", "scope": "Every supplement essay for one school, up to 3 short responses."},
+        {"id": "supp-bundle", "name": "Common App + 2 schools' supplements", "price": 299, "was": 347, "pay_url": "", "scope": "The personal statement plus every supplement for 2 schools, read together so the story doesn't repeat.", "bundle": true}
+      ]
+    },
+    {
+      "title": "Scholarship essays",
+      "why": "A college essay asks who your student is. A scholarship essay asks why someone should invest in them. Same story, different job.",
+      "items": [
+        {"id": "schol-one", "name": "One scholarship essay", "price": 99, "pay_url": "", "scope": "One essay, checked against what that scholarship is actually asking."},
+        {"id": "schol-three", "name": "3 scholarship essays", "price": 249, "was": 297, "pay_url": "", "scope": "3 essays for the same or different scholarships. Reuse a story without repeating it.", "bundle": true}
+      ]
+    },
+    {
+      "title": "Add-ons",
+      "why": "",
+      "items": [
+        {"id": "activities", "name": "Activities list read", "price": 79, "pay_url": "", "scope": "The 10 Common App activities: clear, specific and in the right order."},
+        {"id": "revision", "name": "Revision Check", "price": 79, "pay_url": "", "scope": "After any read: one more look to confirm the fixes landed. The final read."}
+      ]
+    }
+  ],
+  "seasonal": {"name": "UC Personal Insight Questions read", "price": 199, "scope": "All 4 PIQs, first-year or transfer. Opens again in August for the Nov 30 UC deadline. Express 24-hour reads open during deadline weeks.", "cta": "Get on the August list"},
+  "bigger": [
+    {"name": "Strategy session", "price": "$325", "scope": "90 minutes on Zoom for one big decision: school list, essay plan or major. Recording and a written game plan within 24 hours."},
+    {"name": "Quarterly check-ins: high school", "price": "Ask", "scope": "For 9th to 11th graders. Four check-ins a year on classes, activities and summers, so senior year isn't a scramble."},
+    {"name": "Quarterly check-ins: college", "price": "Ask", "scope": "For college students. Classes, internships and proof of skills, so they get chosen for the job after graduation."},
+    {"name": "Families with more than one student", "price": "Ask", "scope": "One plan and one price for siblings."}
+  ]
+}

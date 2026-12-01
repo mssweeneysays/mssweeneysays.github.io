@@ -1,0 +1,338 @@
+{%- set h = home -%}
+{%- macro book(item, label=None, cls="btn") -%}
+{%- if item.pay_url -%}
+<a class="{{ cls }}" href="{{ item.pay_url }}" target="_blank" rel="noopener">{{ label or "Book" }} · ${{ item.price }} →</a>
+{%- else -%}
+<a class="{{ cls }}" href="{{ h.dm_url }}" target="_blank" rel="noopener">{{ label or "Book" }} · ${{ item.price }} →</a>
+{%- endif -%}
+{%- endmacro -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ms Sweeney Says · College and scholarship essay feedback from a former admissions reader</title>
+<meta name="description" content="Written feedback on Common App, supplement and scholarship essays from Amanda Sweeney, a former UChicago admissions reader and AP English teacher. Feedback only, never rewritten. Common App read $149, back in 5 business days.">
+<link rel="canonical" href="{{ url }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ms Sweeney Says">
+<meta property="og:title" content="Ms Sweeney Says: essay feedback from a former admissions reader">
+<meta property="og:description" content="Common App, supplement and scholarship essay reads. Feedback only, so every word stays your student's.">
+<meta property="og:url" content="{{ url }}">
+<meta property="og:image" content="{{ url }}og.png?v={{ build }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ms Sweeney Says: essay feedback from a former admissions reader">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ url }}og.png?v={{ build }}">
+<meta name="theme-color" content="#2D6BFF">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/manrope-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{{ schema|safe }}</script>
+<style>
+/* VOICE: parent register. Frank, warm, executive presence; less sass than the videos.
+   JOB: a parent (most often a mom who found me on Instagram) decides in one scroll: is she legit, what do I get,
+   what does it cost, how do I pay safely, what happens next. Booking sits above the fold.
+   AI-READABLE: every answer is plain text in the HTML at load (no tabs, accordions or tap-to-reveal). */
+@font-face{font-family:"Manrope";font-weight:500;font-display:swap;src:url(assets/fonts/manrope-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-weight:700;font-display:swap;src:url(assets/fonts/manrope-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-weight:800;font-display:swap;src:url(assets/fonts/manrope-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Caveat";font-weight:700;font-display:swap;src:url(assets/fonts/caveat-latin-700-normal.woff2) format("woff2")}
+:root{--bg:#F6F2E8;--paper:#FFFDF8;--ink:#06251C;--soft:#4A5D56;--cobalt:#2D6BFF;--yellow:#FFD43B;--jade:#28C97A;--pine:#0B3A2E;--lav:#B9A7FF;--line:#E3DCCB;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Manrope,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0}
+a{color:var(--cobalt)}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:2px;border-radius:6px}
+mark{background:var(--yellow);color:var(--ink);padding:0 .14em;border-radius:5px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+
+/* header */
+header{background:var(--cobalt);color:#fff;padding:22px 0 26px}
+.brand{font-weight:800;font-size:16px;margin:0 0 16px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand a{color:#fff;font-weight:700;font-size:14px}
+h1{font-size:clamp(30px,7.4vw,42px);line-height:1.4;font-weight:800;margin:0 0 12px}
+.promise{font-size:17px;max-width:34em;font-weight:600}
+.creds{list-style:none;padding:0;margin:16px 0 18px;display:flex;flex-wrap:wrap;gap:8px}
+.creds li{background:rgba(255,255,255,.16);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:700}
+.hero-book{display:grid;gap:10px}
+.hero-book small{display:block;font-size:14px;font-weight:600;opacity:.95}
+
+/* buttons: interactive = ink outline + lift; static = flat */
+.btn{display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;font:800 16px Manrope,sans-serif;color:var(--ink);background:var(--yellow);border:2px solid var(--ink);box-shadow:0 3px 0 var(--ink);border-radius:14px;min-height:52px;padding:10px 16px;transition:transform .08s,box-shadow .08s}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.btn.ghost{background:#fff}
+.btn.small{min-height:46px;font-size:15px;margin-top:12px}
+
+/* sections */
+main{padding-bottom:28px}
+section{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px 18px;margin-top:16px}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--cobalt)}
+section h2{font-size:26px;line-height:1.2;font-weight:800;margin-top:6px}
+.lede{margin-top:10px}
+.note{font-family:Caveat,"Bradley Hand",cursive;font-size:25px;line-height:1.1;color:var(--cobalt);margin-top:12px;transform:rotate(-1.5deg)}
+.fine{font-size:14px;color:var(--soft);margin-top:10px}
+
+/* worries */
+.worries{display:grid;gap:12px;margin-top:16px}
+.worry{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.worry h3{font-size:18px;line-height:1.3}
+.worry p{margin-top:6px;color:var(--ink)}
+
+/* steps */
+.steps{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:12px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:start}
+.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800}
+.steps b{display:block}
+
+/* offers */
+.featured{border:2px solid var(--cobalt);background:#fff}
+.price-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:8px}
+.price{font-size:34px;font-weight:800;line-height:1}
+.chip{display:inline-block;font-size:13px;font-weight:800;background:#E6F8EE;color:#167A49;border-radius:999px;padding:4px 10px}
+.featured ul,.group ul.inc{margin:14px 0 0;padding-left:20px}
+.featured li{margin-top:6px}
+.plus{margin-top:16px;background:var(--bg);border-radius:14px;padding:12px 14px}
+.plus .row,.offer .row{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.plus b,.offer b{font-size:17px}
+.amt{font-weight:800;font-size:20px;white-space:nowrap;flex-shrink:0}
+.was{color:var(--soft);text-decoration:line-through;font-weight:600;font-size:15px;margin-right:4px}
+.group h3{font-size:21px;margin-top:4px}
+.group .why{margin-top:6px;color:var(--soft);font-size:16px}
+.offers{display:grid;gap:12px;margin-top:14px}
+.offer{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.offer.bundle{border:2px solid var(--jade)}
+.offer p{margin-top:6px;font-size:16px}
+.save{display:inline-block;margin-top:8px;font-size:13px;font-weight:800;background:var(--yellow);border-radius:6px;padding:2px 8px}
+.season{border:2px dashed var(--line);background:transparent}
+
+/* pay help */
+.pay{background:var(--pine);color:#fff;border:0}
+.pay .kicker{color:var(--yellow)}
+.pay ol{margin:14px 0 0;padding-left:22px}
+.pay li{margin-top:8px}
+.pay a{color:#fff;font-weight:800}
+.pay .fine{color:#D6E5DE}
+
+/* proof */
+.doc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:14px;font-size:15px}
+.doc .q{background:#FFF6CC;border-radius:4px;padding:0 3px}
+.cmt{border-left:4px solid var(--cobalt);background:#F3F6FF;border-radius:0 10px 10px 0;padding:10px 12px;margin-top:10px}
+.cmt b{display:block;font-size:14px}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;font-size:14px;font-weight:700}
+.legend span{background:var(--bg);border-radius:999px;padding:4px 10px}
+
+/* about */
+.about-head{display:flex;gap:14px;align-items:center;margin-top:10px}
+.about-head img{width:84px;height:84px;border-radius:50%;object-fit:cover;border:3px solid var(--yellow);flex:0 0 auto}
+.about-head p{font-weight:700}
+.about p+p{margin-top:12px}
+.facts{margin:14px 0 0;padding-left:20px}
+.facts li{margin-top:6px}
+
+/* bigger */
+.bigger .offer .amt{font-size:17px}
+
+/* faq: every answer visible (no accordions) so people and AI both see it */
+.faq dt{font-weight:800;margin-top:16px}
+.faq dd{margin:4px 0 0}
+
+/* free */
+.free-links{display:grid;gap:10px;margin-top:14px}
+
+footer{padding:8px 0 40px;font-size:14px;color:var(--soft)}
+footer p{margin-top:8px}
+
+@media(min-width:720px){
+  header{padding:34px 0 36px}
+  .hero-book{grid-template-columns:1fr 1fr}
+  .hero-book small{grid-column:1/-1}
+  .offers{grid-template-columns:1fr 1fr}
+  .worries{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <p class="brand"><span>Ms <mark>Sweeney</mark> Says</span><a href="https://www.instagram.com/mssweeneysays/" target="_blank" rel="noopener">@mssweeneysays</a></p>
+    <h1>A former admissions reader in your student's corner</h1>
+    <p class="promise">Written feedback on college and scholarship essays from Amanda Sweeney. Feedback only, so every word stays your student's.</p>
+    <ul class="creds">
+      <li>Former UChicago admissions reader</li>
+      <li>Former AP English teacher</li>
+      <li>Hiring manager</li>
+    </ul>
+    <div class="hero-book">
+      {{ book(h.featured, "Book a Common App read") }}
+      <a class="btn ghost" href="#reads">See every read and price ↓</a>
+      <small>A parent or guardian books. {% if h.featured.pay_url %}Secure checkout through PayPal. No account needed. <a href="#pay" style="color:#fff">What to expect ↓</a>{% else %}I'll reply with a secure checkout link.{% endif %}</small>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section aria-labelledby="h-worries">
+  <p class="kicker">Sound familiar?</p>
+  <h2 id="h-worries">You want to help. You don't want to take over.</h2>
+  <div class="worries">
+    <div class="worry">
+      <h3>"I can't tell if it's good anymore."</h3>
+      <p>You've read it too many times. So has your student. I read it the way an admissions reader does: once, quickly, looking for proof of who your student is.</p>
+    </div>
+    <div class="worry">
+      <h3>"I don't want to be the editor."</h3>
+      <p>My feedback goes to your student, in their own Google Doc. They hear it from someone else, and you get to stay the parent.</p>
+    </div>
+    <div class="worry">
+      <h3>"What if someone rewrites it? Or AI does?"</h3>
+      <p>I never rewrite. I show the move with a made-up example, and your student writes it in their own words. The Doc's version history shows the work is theirs.</p>
+    </div>
+    <div class="worry">
+      <h3>"Everyone else seems to have a counselor."</h3>
+      <p>You don't need a big package to get an expert read. Pay per essay, only for what your student needs right now.</p>
+    </div>
+  </div>
+</section>
+
+<section id="reads" aria-labelledby="h-reads" class="featured">
+  <p class="kicker">Open now for January deadlines</p>
+  <h2 id="h-reads">{{ h.featured.name }}</h2>
+  <div class="price-row"><span class="price">${{ h.featured.price }}</span><span class="chip">{{ h.featured.turnaround }}</span></div>
+  <p class="lede">{{ h.featured.pitch }} Comments go right in your student's Google Doc:</p>
+  <ul>{% for i in h.featured.includes %}<li>{{ i|safe }}</li>{% endfor %}</ul>
+  {{ book(h.featured, "Book the Common App read", "btn small") }}
+  <div class="plus">
+    <div class="row"><b>Read + Revision Check</b><span class="amt"><span class="was">${{ h.featured.plus.was }}</span>${{ h.featured.plus.price }}</span></div>
+    <p class="fine" style="margin-top:4px">{{ h.featured.plus.note }} Most families add it: one last look from the same reader.</p>
+    {{ book(h.featured.plus, "Book the read + Revision Check", "btn ghost small") }}
+  </div>
+</section>
+
+{% for g in h.groups %}
+<section class="group" aria-labelledby="h-g{{ loop.index }}">
+  <p class="kicker">{% if g.title == "Add-ons" %}Add-ons{% else %}Also available{% endif %}</p>
+  <h3 id="h-g{{ loop.index }}">{{ g.title }}</h3>
+  {% if g.why %}<p class="why">{{ g.why }}</p>{% endif %}
+  <div class="offers">
+  {% for o in g["items"] %}
+    <div class="offer{% if o.get('bundle') %} bundle{% endif %}">
+      <div class="row"><b>{{ o.name }}</b><span class="amt">{% if o.get('was') %}<span class="was">${{ o.was }}</span>{% endif %}${{ o.price }}</span></div>
+      <p>{{ o.scope }}</p>
+      {% if o.get('was') %}<span class="save">Bundle: save ${{ o.was - o.price }}</span>{% endif %}
+      {{ book(o, "Book", "btn ghost small") }}
+    </div>
+  {% endfor %}
+  </div>
+</section>
+{% endfor %}
+
+<section class="season" aria-labelledby="h-season">
+  <p class="kicker">Opens in August</p>
+  <h3 id="h-season" style="font-size:21px;margin-top:4px">{{ h.seasonal.name }}: ${{ h.seasonal.price }}</h3>
+  <p class="lede" style="font-size:16px">{{ h.seasonal.scope }}</p>
+  <a class="btn ghost small" href="{{ h.dm_url }}" target="_blank" rel="noopener">{{ h.seasonal.cta }}: DM me →</a>
+</section>
+
+<section id="how" aria-labelledby="h-how">
+  <p class="kicker">How it works</p>
+  <h2 id="h-how">4 steps, all from your phone</h2>
+  <ol class="steps">
+    <li><span><b>Pick the read.</b> Not sure which one? <a href="{{ h.dm_url }}" target="_blank" rel="noopener">Message me on Instagram</a> and I'll tell you honestly.</span></li>
+    <li><span><b>Pay through PayPal.</b> A card works. You don't need a PayPal account.</span></li>
+    <li><span><b>Share the essay.</b> Share your student's Google Doc with <b>{{ h.email }}</b> as a Commenter. At the top, put their first name, their top schools and their intended major.</span></li>
+    <li><span><b>Get the feedback.</b> Comments land in the Doc within 5 business days of when it arrives. Your student revises in their own words.</span></li>
+  </ol>
+</section>
+
+<section id="pay" class="pay" aria-labelledby="h-pay">
+  <p class="kicker">Before you tap "Book"</p>
+  <h2 id="h-pay">What to expect at checkout</h2>
+  <ol>
+    <li>You'll go to <b>PayPal's secure checkout page</b>. The web address starts with <b>paypal.com</b>.</li>
+    <li><b>No PayPal account? You don't need one.</b> Choose <b>Pay with Debit or Credit Card</b> and check out as a guest.</li>
+    <li>The seller shows as <b>Ms Sweeney Says</b>, and the item matches the read you picked.</li>
+    <li>PayPal emails you a receipt right away. That email is real, and it's your proof of purchase.</li>
+    <li>Then share your student's Google Doc with <b>{{ h.email }}</b>. I'll confirm when it arrives, and your 5 business days start then.</li>
+  </ol>
+  <p class="fine">Questions first? <a href="{{ h.dm_url }}" target="_blank" rel="noopener">Message me on Instagram</a>. A real person answers: me.</p>
+</section>
+
+<section aria-labelledby="h-inside">
+  <p class="kicker">What a read looks like</p>
+  <h2 id="h-inside">Ranked fixes, not a wall of red ink</h2>
+  <p class="lede">Every comment starts with an emoji so your student knows what to do with it, and a time estimate so they know where to start.</p>
+  <div class="legend"><span>✅ working</span><span>🔧 fix</span><span>✏️ polish</span><span>❓ question</span></div>
+  <div class="doc" aria-label="A made-up example of a comment">
+    <p>…and that's when I realized <span class="q">leadership is about listening</span>.</p>
+    <div class="cmt"><b>🔧 Fix #1 (~20 min)</b>A reader has seen this sentence many times. Show the moment you listened instead: who said what, and what you did next. Made-up example: "Maya said the schedule wasn't working for anyone, so I…"</div>
+  </div>
+  <p class="fine">A made-up example. Real feedback stays private between me, your student and you.</p>
+  <!-- TESTIMONIALS: add 2–3 parent quotes here once each parent says yes (Amanda's rules: parent picks how she's named; never student writing). -->
+</section>
+
+<section id="about" class="about" aria-labelledby="h-about">
+  <p class="kicker">Who's reading</p>
+  <h2 id="h-about">Hi, I'm Amanda Sweeney</h2>
+  <div class="about-head">
+    <img src="assets/amanda.jpg" width="84" height="84" alt="Amanda Sweeney smiling, in a green top against a blue background">
+    <p>Ms Sweeney to my students. Former UChicago admissions reader, AP English teacher and hiring manager.</p>
+  </div>
+  <p style="margin-top:14px">I've sat on both sides of the decision. I read applications for UChicago and worked in the deans' office at Wesleyan. Then I taught AP English and honors literature at a top high school, side by side with its college counselors. My students got into the UCs, Brown, Yale and Harvard.</p>
+  <p>I also know what happens after college. I've hired people myself, most recently at a brand you'd immediately know and recognize. So I read every essay with both decisions in mind: getting chosen by the college, then getting chosen for the job.</p>
+  <p>And I didn't take the easy road in. I transferred into Wesleyan, then studied at Oxford and finished a graduate program at UChicago. I know what it takes to scrap your way in.</p>
+  <p class="note">Same smart kids. Different playbook.</p>
+</section>
+
+<section class="bigger" aria-labelledby="h-bigger">
+  <p class="kicker">Limited spots</p>
+  <h2 id="h-bigger">Want more than one essay?</h2>
+  <p class="lede">I keep a small number of spots for families who want a longer plan. Message me to ask if one is open.</p>
+  <div class="offers">
+  {% for b in h.bigger %}
+    <div class="offer">
+      <div class="row"><b>{{ b.name }}</b><span class="amt">{{ b.price }}</span></div>
+      <p>{{ b.scope }}</p>
+    </div>
+  {% endfor %}
+  </div>
+  <a class="btn ghost small" href="{{ h.dm_url }}" target="_blank" rel="noopener">Ask about a spot: DM me →</a>
+</section>
+
+<section class="faq" aria-labelledby="h-faq">
+  <p class="kicker">Good questions</p>
+  <h2 id="h-faq">Before you book</h2>
+  <dl>
+  {% for q in faq %}
+    <dt>{{ q.q }}</dt>
+    <dd>{{ q.a }}</dd>
+  {% endfor %}
+  </dl>
+</section>
+
+<section aria-labelledby="h-free">
+  <p class="kicker">Free, no sign-up</p>
+  <h2 id="h-free">Start with a free guide</h2>
+  <div class="free-links">
+    <a class="btn ghost" href="commonapp/">Common App essay: the 10-point check →</a>
+    <a class="btn ghost" href="cheat-sheets/">One-page school cheat sheets →</a>
+    <a class="btn ghost" href="piq/">UC PIQs: fill in the blanks →</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p><b>Ms Sweeney Says</b> · Amanda Sweeney · <a href="mailto:{{ h.email }}">{{ h.email }}</a> · <a href="https://www.instagram.com/mssweeneysays/" target="_blank" rel="noopener">@mssweeneysays on Instagram</a></p>
+  <p>Feedback only. I don't write or rewrite essays, and no one can honestly guarantee an admission.</p>
+</footer>
+
+</body>
+</html>
