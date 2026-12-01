@@ -3,7 +3,7 @@
 {%- if item.pay_url -%}
 <a class="{{ cls }}" href="{{ item.pay_url }}" target="_blank" rel="noopener">{{ label or "Book" }} · ${{ item.price }} →</a>
 {%- else -%}
-<a class="{{ cls }}" href="{{ h.dm_url }}" target="_blank" rel="noopener">{{ label or "Book" }} · ${{ item.price }} →</a>
+<a class="{{ cls }}" href="{{ h.dm_url }}" target="_blank" rel="noopener" data-copy="📌 BOOKING REQUEST: {{ item.name }} (${{ item.price }}). Student first name: ___. Deadline: ___.">{{ label or "Book" }} · ${{ item.price }} →</a>
 {%- endif -%}
 {%- endmacro -%}
 <!DOCTYPE html>
@@ -175,6 +175,9 @@ section h2{font-size:26px;line-height:1.2;font-weight:800;margin-top:6px}
 
 /* calculator */
 #calc-book{width:100%;margin-top:14px}
+.dm-hint{font-size:14px;color:var(--soft);margin-top:10px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%) translateY(140%);background:var(--ink);color:#fff;font-weight:700;font-size:15px;border-radius:14px;padding:12px 16px;max-width:calc(100% - 32px);box-shadow:0 10px 24px -10px rgba(0,0,0,.6);transition:transform .25s;z-index:9}
+.toast.on{transform:translateX(-50%) translateY(0)}
 .calc{margin-top:18px;background:#fff;border:2px solid var(--cobalt);border-radius:18px;padding:16px}
 .calc h4{font-size:19px;margin:0}
 .calc-rule{margin-top:6px;font-size:15px}
@@ -276,9 +279,10 @@ footer p{margin-top:8px}
     <div class="express" id="express">
       <div class="row"><b>⚡ Express</b><span class="amt">+${{ h.express.add }}</span></div>
       <p>{{ h.express.line }} {{ h.express.cap|capitalize }}, so message me first to check one is open.</p>
-      <a class="btn secondary small" href="{{ h.dm_url }}" target="_blank" rel="noopener">Ask for an Express spot →</a>
+      <a class="btn secondary small" href="{{ h.dm_url }}" target="_blank" rel="noopener" data-copy="📌 EXPRESS REQUEST: I'd like to add Express (+${{ h.express.add }}, back in {{ h.express.hours }} hours) to: ___. Deadline: ___.">Copy my request and DM me →</a>
     </div>
   </div>
+  <p class="dm-hint">Any button that opens my Instagram DMs copies your request first. Just paste it.</p>
   <p class="fine">Not sure which one? <a href="{{ h.dm_url }}" target="_blank" rel="noopener">Message me on Instagram</a> and I'll tell you honestly. {% if h.tiers[0].pay_url %}Checkout is through PayPal, no account needed. <a href="#pay">What to expect ↓</a>{% else %}I'll reply with a secure PayPal checkout link.{% endif %}</p>
 </section>
 
@@ -326,8 +330,8 @@ footer p{margin-top:8px}
       <p id="lines"></p>
       <p class="saved" id="saved"></p>
     </div>
-    <button type="button" class="btn small" id="calc-book">Copy my bundle and DM me →</button>
-    <p class="fine" id="calc-msg">Tap to copy your bundle, then paste it in my Instagram DMs. I'll confirm and send a secure PayPal checkout link. Big bundles come back in stages, Common App first, so your student can revise while I read.</p>
+    <a class="btn small" id="calc-book" href="{{ h.dm_url }}" target="_blank" rel="noopener" data-copy="">Copy my bundle and DM me →</a>
+    <p class="fine" id="calc-msg">Tap and your bundle is copied. Paste it in my Instagram DMs, and I'll confirm and send a secure PayPal checkout link. Big bundles come back in stages, Common App first, so your student can revise while I read.</p>
   </div>
   {% endif %}
 </section>
@@ -337,7 +341,7 @@ footer p{margin-top:8px}
   <p class="kicker">Opens in August</p>
   <h3 id="h-season" style="font-size:21px;margin-top:4px">{{ h.seasonal.name }}: ${{ h.seasonal.price }}</h3>
   <p class="lede" style="font-size:16px">{{ h.seasonal.scope }}</p>
-  <a class="btn secondary small" href="{{ h.dm_url }}" target="_blank" rel="noopener">{{ h.seasonal.cta }}: DM me →</a>
+  <a class="btn secondary small" href="{{ h.dm_url }}" target="_blank" rel="noopener" data-copy="📌 AUGUST LIST: Please add us to the list for the UC PIQ read. Student is applying as a: first-year / transfer.">{{ h.seasonal.cta }}: DM me →</a>
 </section>
 
 <section id="how" aria-labelledby="h-how">
@@ -399,10 +403,10 @@ footer p{margin-top:8px}
     <div class="offer">
       <div class="row"><b>{{ b.name }}</b><span class="amt">{{ b.price }}</span></div>
       <p>{{ b.scope }}</p>
+      <a class="tlink" href="{{ h.dm_url }}" target="_blank" rel="noopener" data-copy="📌 SPOT REQUEST: Is a spot open for: {{ b.name }}? Student grade: ___.">Ask about this spot →</a>
     </div>
   {% endfor %}
   </div>
-  <a class="btn secondary small" href="{{ h.dm_url }}" target="_blank" rel="noopener">Ask about a spot: DM me →</a>
 </section>
 
 <section class="faq" aria-labelledby="h-faq">
@@ -447,14 +451,18 @@ function calc(){const b=c.querySelector("input[name=base]:checked"),bp=+b.datase
  const parts=[];if(ca)parts.push(`${b.dataset.label} ${f(bp)}`);if(n)parts.push(`supplements for ${n} school${n>1?"s":""} ${f(n*each)}`);if(xp&&(ca||n))parts.push(`Express ${f(xp)}`);
  $("lines").textContent=parts.join(" + ")||"Pick at least one.";
  $("saved").textContent=save>0?`You save ${f(save)} vs. booking each one separately`:"";
- c.dataset.summary=`Hi Ms Sweeney! I'd like to book: ${parts.join(" + ")}. Total ${f(total)}.`;
- $("calc-book").disabled=!(bp||n);}
+ const bk=$("calc-book");bk.dataset.copy=`📌 BOOKING REQUEST (my bundle): ${parts.join(" + ")}. Total ${f(total)}. Student first name: ___. Deadline: ___.`;
+ bk.toggleAttribute("aria-disabled",!(bp||n));bk.style.opacity=(bp||n)?"":".45";bk.style.pointerEvents=(bp||n)?"":"none";}
 c.addEventListener("change",calc);
 c.querySelectorAll(".step").forEach(s=>s.addEventListener("click",()=>{n=Math.max(0,Math.min(MAX,n+ +s.dataset.d));calc();}));
-$("calc-book").addEventListener("click",async()=>{let ok=false;try{await navigator.clipboard.writeText(c.dataset.summary);ok=true}catch(e){}
- $("calc-msg").textContent=ok?"Copied! Paste it in my Instagram DMs and I'll send your checkout link.":"Send me this in my Instagram DMs: "+c.dataset.summary;
- window.open(DM,"_blank","noopener");});
 calc();})();
+// Any DM button with data-copy: copy the request, then the link opens Instagram as normal (works without JS too).
+(()=>{const toast=document.createElement("div");toast.className="toast";toast.setAttribute("role","status");document.body.appendChild(toast);
+let tm;const say=m=>{toast.textContent=m;toast.classList.add("on");clearTimeout(tm);tm=setTimeout(()=>toast.classList.remove("on"),6000)};
+document.addEventListener("click",e=>{const a=e.target.closest("a[data-copy]");if(!a||!a.dataset.copy)return;
+ const msg=a.dataset.copy;let p;try{p=navigator.clipboard&&navigator.clipboard.writeText(msg)}catch(_){}
+ if(p&&p.then)p.then(()=>say("Copied! In my Instagram DMs, press and hold, then tap Paste."),()=>say("Opening my DMs. Tell me which read you'd like."));
+ else say("Opening my DMs. Tell me which read you'd like.");});})();
 </script>
 </body>
 </html>
