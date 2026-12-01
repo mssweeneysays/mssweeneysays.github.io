@@ -154,5 +154,36 @@
       "value": "",
       "limit": ""
     }
-  ]
+  ],
+  "calc": {
+    "per_school": 99,
+    "per_school_with_ca": 75,
+    "max_schools": 12,
+    "bases": [
+      {
+        "key": "none",
+        "label": "No Common App read",
+        "price": 0,
+        "alone": 0
+      },
+      {
+        "key": "read",
+        "label": "Common App read",
+        "price": 149,
+        "alone": 149
+      },
+      {
+        "key": "plus",
+        "label": "Read + Revision Check",
+        "price": 199,
+        "alone": 228
+      },
+      {
+        "key": "pkg",
+        "label": "Submit-ready package",
+        "price": 349,
+        "alone": 349
+      }
+    ]
+  }
 }

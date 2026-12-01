@@ -166,6 +166,28 @@ section h2{font-size:26px;line-height:1.2;font-weight:800;margin-top:6px}
 /* free */
 .free-links{display:grid;gap:10px;margin-top:14px}
 
+
+/* calculator */
+#calc-book{width:100%;margin-top:14px}
+.calc{margin-top:18px;background:#fff;border:2px solid var(--cobalt);border-radius:18px;padding:16px}
+.calc h4{font-size:19px;margin:0}
+.calc-rule{margin-top:6px;font-size:15px}
+.calc fieldset{border:0;padding:0;margin:14px 0 0}
+.calc legend{font-weight:800;font-size:15px;margin-bottom:8px}
+.opts{display:grid;gap:8px}
+.opt{display:flex;align-items:center;gap:10px;border:2px solid var(--ink);box-shadow:0 3px 0 var(--ink);border-radius:12px;padding:10px 12px;font-weight:700;font-size:15px;cursor:pointer;background:#fff}
+.opt input{accent-color:var(--ink);width:18px;height:18px;margin:0}
+.opt:has(input:checked){background:#EEF3FF;border-color:var(--cobalt);box-shadow:0 3px 0 var(--cobalt)}
+.stepper{display:flex;align-items:center;gap:12px}
+.step{width:48px;height:48px;border-radius:50%;border:2px solid var(--ink);box-shadow:0 3px 0 var(--ink);background:#fff;font:800 24px Manrope,sans-serif;color:var(--ink);cursor:pointer}
+.step:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+#n-schools{font-size:30px;font-weight:800;min-width:2ch;text-align:center;font-variant-numeric:tabular-nums}
+.each{font-size:14px;color:var(--soft);font-weight:700}
+.total{margin-top:16px;background:var(--pine);color:#fff;border-radius:14px;padding:12px 14px}
+.total .row{display:flex;justify-content:space-between;align-items:baseline;font-weight:800}
+.total b{font-size:30px;font-variant-numeric:tabular-nums}
+.total p{font-size:14px;color:#D6E5DE;margin-top:4px}
+.total .saved{color:#9BF0C2;font-weight:800}
 footer{padding:8px 0 40px;font-size:14px;color:var(--soft)}
 footer p{margin-top:8px}
 
@@ -264,6 +286,34 @@ footer p{margin-top:8px}
     </div>
   {% endfor %}
   </div>
+  {% if loop.first %}{% set c = h.calc %}
+  <div class="calc" id="calc">
+    <h4>Applying to more schools? Build your bundle</h4>
+    <p class="calc-rule">With any Common App read, each school's supplements are <b>${{ c.per_school_with_ca }}</b> instead of ${{ c.per_school }}. Up to 3 short responses per school; if a school asks for more, I'll quote it before you pay.</p>
+    <fieldset>
+      <legend>1. The Common App essay</legend>
+      <div class="opts">
+      {% for b in c.bases %}<label class="opt"><input type="radio" name="base" value="{{ b.key }}" data-price="{{ b.price }}" data-alone="{{ b.alone }}" data-label="{{ b.label }}"{% if b.key == "plus" %} checked{% endif %}><span>{{ b.label }}{% if b.price %} · ${{ b.price }}{% endif %}</span></label>{% endfor %}
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>2. How many schools' supplements?</legend>
+      <div class="stepper">
+        <button type="button" class="step" data-d="-1" aria-label="One fewer school">−</button>
+        <output id="n-schools" aria-live="polite">5</output>
+        <button type="button" class="step" data-d="1" aria-label="One more school">+</button>
+        <span class="each" id="each"></span>
+      </div>
+    </fieldset>
+    <div class="total" aria-live="polite">
+      <div class="row"><span>Your total</span><b id="total">$</b></div>
+      <p id="lines"></p>
+      <p class="saved" id="saved"></p>
+    </div>
+    <button type="button" class="btn small" id="calc-book">Copy my bundle and DM me →</button>
+    <p class="fine" id="calc-msg">Tap to copy your bundle, then paste it in my Instagram DMs. I'll confirm and send a secure PayPal checkout link. Big bundles come back in stages, Common App first, so your student can revise while I read.</p>
+  </div>
+  {% endif %}
 </section>
 {% endfor %}
 
@@ -367,5 +417,26 @@ footer p{margin-top:8px}
   <p>Feedback only. I don't write or rewrite essays, and no one can honestly guarantee an admission.</p>
 </footer>
 
+<script>
+// Bundle calculator. Prices come from site/home.json (rendered into the page); no JS = the rule above still reads fine.
+(()=>{const c=document.getElementById("calc");if(!c)return;
+const PER={{ h.calc.per_school }},PERCA={{ h.calc.per_school_with_ca }},MAX={{ h.calc.max_schools }},DM="{{ h.dm_url }}";
+let n=5;const $=id=>document.getElementById(id),f=v=>"$"+v.toLocaleString("en-US");
+function calc(){const b=c.querySelector("input[name=base]:checked"),bp=+b.dataset.price,ba=+b.dataset.alone,ca=bp>0,each=ca?PERCA:PER;
+ const total=bp+n*each,separate=ba+n*PER,save=separate-total;
+ $("n-schools").textContent=n;$("each").textContent=n?`${f(each)} per school`:"";
+ $("total").textContent=f(total);
+ const parts=[];if(ca)parts.push(`${b.dataset.label} ${f(bp)}`);if(n)parts.push(`supplements for ${n} school${n>1?"s":""} ${f(n*each)}`);
+ $("lines").textContent=parts.join(" + ")||"Pick at least one.";
+ $("saved").textContent=save>0?`You save ${f(save)} vs. booking each one separately`:"";
+ c.dataset.summary=`Hi Ms Sweeney! I'd like to book: ${parts.join(" + ")}. Total ${f(total)}.`;
+ $("calc-book").disabled=!total;}
+c.addEventListener("change",calc);
+c.querySelectorAll(".step").forEach(s=>s.addEventListener("click",()=>{n=Math.max(0,Math.min(MAX,n+ +s.dataset.d));calc();}));
+$("calc-book").addEventListener("click",async()=>{let ok=false;try{await navigator.clipboard.writeText(c.dataset.summary);ok=true}catch(e){}
+ $("calc-msg").textContent=ok?"Copied! Paste it in my Instagram DMs and I'll send your checkout link.":"Send me this in my Instagram DMs: "+c.dataset.summary;
+ window.open(DM,"_blank","noopener");});
+calc();})();
+</script>
 </body>
 </html>
