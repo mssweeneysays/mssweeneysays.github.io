@@ -124,7 +124,7 @@ def home_faq(h):
     e = h["email"]
     return [
         {"q": "How fast do I get feedback?",
-         "a": "Within 5 business days of when the Google Doc arrives. During deadline weeks I sometimes open Express reads with a faster turnaround; message me to ask."},
+         "a": "Within 5 business days of when the Google Doc arrives, and often sooner. Need it faster? Express gets feedback back in 48 hours for $100 more, with 2 spots a day. Message me on Instagram to check one is open."},
         {"q": "Who books, me or my student?",
          "a": "A parent or guardian books and pays. Students: send this page to a parent."},
         {"q": "Do you rewrite or edit the essay?",

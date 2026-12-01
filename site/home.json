@@ -7,7 +7,7 @@
     "name": "Common App essay read",
     "price": 149,
     "pay_url": "",
-    "turnaround": "Back in 5 business days",
+    "turnaround": "Back in 5 business days or less",
     "pitch": "The personal statement is the one part of the application your student can still change. I read it the way a college reader does, once and quickly, and show your student exactly what to keep, what to fix first and why.",
     "includes": [
       "<b>What to keep, and why.</b> The parts that are working, so they don't get cut in revision",
@@ -185,5 +185,11 @@
         "alone": 349
       }
     ]
+  },
+  "express": {
+    "add": 100,
+    "hours": 48,
+    "cap": "2 spots a day",
+    "line": "Deadline close? Get feedback back in 48 hours. Add Express to any Common App option."
   }
 }
