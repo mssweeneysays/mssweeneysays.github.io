@@ -54,8 +54,11 @@ mark{background:var(--yellow);color:var(--ink);padding:0 .14em;border-radius:5px
 
 /* header */
 header{background:var(--cobalt);color:#fff;padding:22px 0 26px}
-.brand{font-weight:800;font-size:16px;margin:0 0 16px;display:flex;justify-content:space-between;align-items:center;gap:12px}
-.brand a{color:#fff;font-weight:700;font-size:14px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 16px}
+.brand{font-weight:800;font-size:17px}
+.me{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:14px;line-height:1.25;text-align:right;flex-direction:row-reverse}
+.me img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:3px solid var(--yellow)}
+.me small{font-weight:600;opacity:.9}
 h1{font-size:clamp(30px,7.4vw,42px);line-height:1.4;font-weight:800;margin:0 0 12px}
 .promise{font-size:17px;max-width:34em;font-weight:600}
 .creds{list-style:none;padding:0;margin:16px 0 18px;display:flex;flex-wrap:wrap;gap:8px}
@@ -66,7 +69,19 @@ h1{font-size:clamp(30px,7.4vw,42px);line-height:1.4;font-weight:800;margin:0 0 1
 /* buttons: interactive = ink outline + lift; static = flat */
 .btn{display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;font:800 16px Manrope,sans-serif;color:var(--ink);background:var(--yellow);border:2px solid var(--ink);box-shadow:0 3px 0 var(--ink);border-radius:14px;min-height:52px;padding:10px 16px;transition:transform .08s,box-shadow .08s}
 .btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
-.btn.ghost{background:#fff}
+/* BUTTONS: primary = yellow fill (one per decision); secondary = white fill, same outline;
+   tertiary = text link with arrow (no box). All interactive things press down; static things never lift. */
+.btn.secondary{background:#fff}
+.tlink{display:inline-block;margin-top:12px;font-weight:800;color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.urgent{margin-top:14px;background:#FFF6CC;border-radius:12px;padding:10px 12px;font-weight:700;font-size:15px}
+.tiers{display:grid;gap:12px;margin-top:16px}
+.tier{position:relative;background:var(--bg);border-radius:16px;padding:14px 16px}
+.tier .row{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.tier b{font-size:17px}
+.tier p{margin-top:6px;font-size:16px}
+.tier .inc{margin:8px 0 0;padding-left:20px;font-size:15px}
+.top-tier{background:#FFF9E0;border:3px solid var(--yellow);box-shadow:0 8px 20px -12px rgba(6,37,28,.45);padding-top:22px}
+.ribbon{position:absolute;top:-12px;left:14px;background:var(--ink);color:#fff;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:3px 10px}
 .btn.small{min-height:46px;font-size:15px;margin-top:12px}
 
 /* sections */
@@ -161,18 +176,21 @@ footer p{margin-top:8px}
 
 <header>
   <div class="wrap">
-    <p class="brand"><span>Ms <mark>Sweeney</mark> Says</span><a href="https://www.instagram.com/mssweeneysays/" target="_blank" rel="noopener">@mssweeneysays</a></p>
+    <div class="top">
+      <p class="brand">Ms <mark>Sweeney</mark> Says</p>
+      <a class="me" href="#about"><img src="assets/amanda.jpg" width="56" height="56" alt="Amanda Sweeney"><span>Amanda Sweeney<br><small>@mssweeneysays</small></span></a>
+    </div>
     <h1>A former admissions reader in your student's corner</h1>
-    <p class="promise">Written feedback on college and scholarship essays from Amanda Sweeney. Feedback only, so every word stays your student's.</p>
+    <p class="promise">I read your student's essays the way a college reader will, then show them what to keep, what to fix first and why. Feedback only, so every word stays theirs.</p>
     <ul class="creds">
       <li>Former UChicago admissions reader</li>
       <li>Former AP English teacher</li>
-      <li>Hiring manager</li>
+      <li>Fortune 100 hiring manager</li>
     </ul>
     <div class="hero-book">
-      {{ book(h.featured, "Book a Common App read") }}
-      <a class="btn ghost" href="#reads">See every read and price ↓</a>
-      <small>A parent or guardian books. {% if h.featured.pay_url %}Secure checkout through PayPal. No account needed. <a href="#pay" style="color:#fff">What to expect ↓</a>{% else %}I'll reply with a secure checkout link.{% endif %}</small>
+      <a class="btn" href="#reads">See Common App options · from ${{ h.featured.price }} ↓</a>
+      <a class="btn secondary" href="#more">Supplements, scholarships and more ↓</a>
+      <small>{{ h.urgency }} A parent or guardian books.</small>
     </div>
   </div>
 </header>
@@ -184,20 +202,20 @@ footer p{margin-top:8px}
   <h2 id="h-worries">You want to help. You don't want to take over.</h2>
   <div class="worries">
     <div class="worry">
-      <h3>"I can't tell if it's good anymore."</h3>
-      <p>You've read it too many times. So has your student. I read it the way an admissions reader does: once, quickly, looking for proof of who your student is.</p>
+      <h3>"The essay is the one part we can still change. Is it good enough?"</h3>
+      <p>Grades and scores are set. The essay isn't, and you've both read it too many times to see it fresh. I read it the way an admissions reader does: once, quickly, looking for proof of who your student is. Then I rank what to fix first.</p>
     </div>
     <div class="worry">
-      <h3>"I don't want to be the editor."</h3>
-      <p>My feedback goes to your student, in their own Google Doc. They hear it from someone else, and you get to stay the parent.</p>
-    </div>
-    <div class="worry">
-      <h3>"What if someone rewrites it? Or AI does?"</h3>
-      <p>I never rewrite. I show the move with a made-up example, and your student writes it in their own words. The Doc's version history shows the work is theirs.</p>
+      <h3>"What if it stops sounding like my kid, or gets flagged?"</h3>
+      <p>I never rewrite. I explain each fix and show it with a made-up example, and your student writes it in their own words. My comments and the Doc's version history are a record that the work is theirs.</p>
     </div>
     <div class="worry">
       <h3>"Everyone else seems to have a counselor."</h3>
-      <p>You don't need a big package to get an expert read. Pay per essay, only for what your student needs right now.</p>
+      <p>You don't need a big package to get an expert read. I sat on the other side of the table at UChicago. Pay per essay, only for what your student needs right now.</p>
+    </div>
+    <div class="worry">
+      <h3>"I don't want this to turn into a fight."</h3>
+      <p>The feedback goes to your student, in their own Google Doc, from someone who isn't their parent. They hear it, and you get to stay the parent.</p>
     </div>
   </div>
 </section>
@@ -205,19 +223,28 @@ footer p{margin-top:8px}
 <section id="reads" aria-labelledby="h-reads" class="featured">
   <p class="kicker">Open now for January deadlines</p>
   <h2 id="h-reads">{{ h.featured.name }}</h2>
-  <div class="price-row"><span class="price">${{ h.featured.price }}</span><span class="chip">{{ h.featured.turnaround }}</span></div>
-  <p class="lede">{{ h.featured.pitch }} Comments go right in your student's Google Doc:</p>
+  <div class="price-row"><span class="price">from ${{ h.featured.price }}</span><span class="chip">{{ h.featured.turnaround }}</span></div>
+  <p class="lede">{{ h.featured.pitch }}</p>
+  <p class="lede"><b>Every read includes:</b></p>
   <ul>{% for i in h.featured.includes %}<li>{{ i|safe }}</li>{% endfor %}</ul>
-  {{ book(h.featured, "Book the Common App read", "btn small") }}
-  <div class="plus">
-    <div class="row"><b>Read + Revision Check</b><span class="amt"><span class="was">${{ h.featured.plus.was }}</span>${{ h.featured.plus.price }}</span></div>
-    <p class="fine" style="margin-top:4px">{{ h.featured.plus.note }} Most families add it: one last look from the same reader.</p>
-    {{ book(h.featured.plus, "Book the read + Revision Check", "btn ghost small") }}
+  <p class="urgent">{{ h.urgency }}</p>
+  <div class="tiers">
+  {% for tr in h.tiers %}
+    <div class="tier{% if tr.get('primary') %} top-tier{% endif %}">
+      {% if tr.tag %}<span class="ribbon">{{ tr.tag }}</span>{% endif %}
+      <div class="row"><b>{{ tr.name }}</b><span class="amt">{% if tr.get('was') %}<span class="was">${{ tr.was }}</span>{% endif %}${{ tr.price }}</span></div>
+      <p>{{ tr.line }}</p>
+      {% if tr["items"] %}<ul class="inc">{% for i in tr["items"] %}<li>{{ i }}</li>{% endfor %}</ul>{% endif %}
+      {% if tr.value or tr.limit %}<p class="fine">{{ tr.value }}{% if tr.value and tr.limit %} · {% endif %}{{ tr.limit }}</p>{% endif %}
+      {% if tr.get('primary') %}{{ book(tr, "Book the package", "btn small") }}{% elif tr.get('was') %}{{ book(tr, "Book read + check", "btn secondary small") }}{% else %}{{ book(tr, "Book the read only", "tlink") }}{% endif %}
+    </div>
+  {% endfor %}
   </div>
+  <p class="fine">Not sure which one? <a href="{{ h.dm_url }}" target="_blank" rel="noopener">Message me on Instagram</a> and I'll tell you honestly. {% if h.tiers[0].pay_url %}Checkout is through PayPal, no account needed. <a href="#pay">What to expect ↓</a>{% else %}I'll reply with a secure PayPal checkout link.{% endif %}</p>
 </section>
 
 {% for g in h.groups %}
-<section class="group" aria-labelledby="h-g{{ loop.index }}">
+<section {% if loop.first %}id="more" {% endif %}class="group" aria-labelledby="h-g{{ loop.index }}">
   <p class="kicker">{% if g.title == "Add-ons" %}Add-ons{% else %}Also available{% endif %}</p>
   <h3 id="h-g{{ loop.index }}">{{ g.title }}</h3>
   {% if g.why %}<p class="why">{{ g.why }}</p>{% endif %}
@@ -227,7 +254,7 @@ footer p{margin-top:8px}
       <div class="row"><b>{{ o.name }}</b><span class="amt">{% if o.get('was') %}<span class="was">${{ o.was }}</span>{% endif %}${{ o.price }}</span></div>
       <p>{{ o.scope }}</p>
       {% if o.get('was') %}<span class="save">Bundle: save ${{ o.was - o.price }}</span>{% endif %}
-      {{ book(o, "Book", "btn ghost small") }}
+      {% if o.get('bundle') %}{{ book(o, "Book the bundle", "btn small") }}{% elif g.title == "Add-ons" %}{{ book(o, "Add it", "tlink") }}{% else %}{{ book(o, "Book", "btn secondary small") }}{% endif %}
     </div>
   {% endfor %}
   </div>
@@ -238,7 +265,7 @@ footer p{margin-top:8px}
   <p class="kicker">Opens in August</p>
   <h3 id="h-season" style="font-size:21px;margin-top:4px">{{ h.seasonal.name }}: ${{ h.seasonal.price }}</h3>
   <p class="lede" style="font-size:16px">{{ h.seasonal.scope }}</p>
-  <a class="btn ghost small" href="{{ h.dm_url }}" target="_blank" rel="noopener">{{ h.seasonal.cta }}: DM me →</a>
+  <a class="btn secondary small" href="{{ h.dm_url }}" target="_blank" rel="noopener">{{ h.seasonal.cta }}: DM me →</a>
 </section>
 
 <section id="how" aria-labelledby="h-how">
@@ -303,7 +330,7 @@ footer p{margin-top:8px}
     </div>
   {% endfor %}
   </div>
-  <a class="btn ghost small" href="{{ h.dm_url }}" target="_blank" rel="noopener">Ask about a spot: DM me →</a>
+  <a class="btn secondary small" href="{{ h.dm_url }}" target="_blank" rel="noopener">Ask about a spot: DM me →</a>
 </section>
 
 <section class="faq" aria-labelledby="h-faq">
@@ -321,9 +348,9 @@ footer p{margin-top:8px}
   <p class="kicker">Free, no sign-up</p>
   <h2 id="h-free">Start with a free guide</h2>
   <div class="free-links">
-    <a class="btn ghost" href="commonapp/">Common App essay: the 10-point check →</a>
-    <a class="btn ghost" href="cheat-sheets/">One-page school cheat sheets →</a>
-    <a class="btn ghost" href="piq/">UC PIQs: fill in the blanks →</a>
+    <a class="btn secondary" href="commonapp/">Common App essay: the 10-point check →</a>
+    <a class="btn secondary" href="cheat-sheets/">One-page school cheat sheets →</a>
+    <a class="btn secondary" href="piq/">UC PIQs: fill in the blanks →</a>
   </div>
 </section>
 

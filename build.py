@@ -131,6 +131,8 @@ def home_faq(h):
          "a": "No. It's feedback only. I explain each fix and show it with a made-up example, and your student writes the change in their own words."},
         {"q": "How do we share the essay?",
          "a": f"Share the Google Doc with {e} as a Commenter. At the top, add your student's first name, their top schools and their intended major."},
+        {"q": "How do we keep a record that the essay is my student's own work?",
+         "a": "Keep working in the original Google Doc, and don't delete it after you submit. Its version history shows every change your student made after my comments. A downloaded file or a copy of the Doc doesn't carry that history. The UC application verifies a random sample of applicants each December, and the Common App and every college require that essays be the student's own work."},
         {"q": "Do I need a PayPal account?",
          "a": "No. On PayPal's checkout page, choose Pay with Debit or Credit Card. PayPal emails your receipt."},
         {"q": "What's your refund policy?",
@@ -143,7 +145,7 @@ def home_faq(h):
 
 
 def home_schema(h, faq):
-    offers = [h["featured"], h["featured"]["plus"]] + [o for g in h["groups"] for o in g["items"]]
+    offers = h["tiers"] + [o for g in h["groups"] for o in g["items"]]
     data = {"@context": "https://schema.org", "@graph": [
         {"@type": "Person", "@id": BASE + "#amanda", "name": "Amanda Sweeney", "alternateName": "Ms Sweeney",
          "jobTitle": "College essay coach; former UChicago admissions reader and AP English teacher",
