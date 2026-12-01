@@ -11,12 +11,12 @@
 <meta property="og:title" content="Ms Sweeney Says: essay feedback from a former admissions reader">
 <meta property="og:description" content="Common App, supplement and scholarship essay reads. Feedback only, so every word stays your student's.">
 <meta property="og:url" content="https://mssweeneysays.github.io/">
-<meta property="og:image" content="https://mssweeneysays.github.io/og.png?v=202612011141">
+<meta property="og:image" content="https://mssweeneysays.github.io/og.png?v=202612011149">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Ms Sweeney Says: essay feedback from a former admissions reader">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://mssweeneysays.github.io/og.png?v=202612011141">
+<meta name="twitter:image" content="https://mssweeneysays.github.io/og.png?v=202612011149">
 <meta name="theme-color" content="#2D6BFF">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
@@ -65,15 +65,21 @@ h1{font-size:clamp(30px,7.4vw,42px);line-height:1.4;font-weight:800;margin:0 0 1
    tertiary = text link with arrow (no box). All interactive things press down; static things never lift. */
 .btn.secondary{background:#fff}
 .tlink{display:inline-block;margin-top:12px;font-weight:800;color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
-.urgent{margin-top:14px;background:#FFF6CC;border-radius:12px;padding:10px 12px;font-weight:700;font-size:15px}
+.urgent{margin-top:14px;background:#fff;border-left:5px solid var(--yellow);border-radius:4px 12px 12px 4px;padding:10px 12px;font-weight:700;font-size:15px}
 .tiers{display:grid;gap:12px;margin-top:16px}
 .tier{position:relative;background:var(--bg);border-radius:16px;padding:14px 16px}
 .tier .row{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
 .tier b{font-size:17px}
 .tier p{margin-top:6px;font-size:16px}
 .tier .inc{margin:8px 0 0;padding-left:20px;font-size:15px}
-.top-tier{background:#FFF9E0;border:3px solid var(--yellow);box-shadow:0 8px 20px -12px rgba(6,37,28,.45);padding-top:22px}
-.ribbon{position:absolute;top:-12px;left:14px;background:var(--ink);color:#fff;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:3px 10px}
+/* COLOR JOBS: yellow = the one thing to tap; pine = trust/premium; jade = savings; cobalt = structure; coral never here */
+.top-tier{background:var(--pine);color:#F6F2E8;box-shadow:0 14px 28px -14px rgba(6,37,28,.7);padding-top:24px}
+.top-tier b{color:#fff}
+.top-tier p,.top-tier .inc{color:#E7EFEA}
+.top-tier .fine{color:#B9D3C7}
+.top-tier .was{color:#9DB9AD}
+.top-tier .btn{box-shadow:0 3px 0 #000;border-color:#000}
+.ribbon{position:absolute;top:-12px;left:14px;background:var(--yellow);color:var(--ink);font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:3px 10px}
 .btn.small{min-height:46px;font-size:15px;margin-top:12px}
 
 /* sections */
@@ -115,7 +121,7 @@ section h2{font-size:26px;line-height:1.2;font-weight:800;margin-top:6px}
 .offer{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px}
 .offer.bundle{border:2px solid var(--jade)}
 .offer p{margin-top:6px;font-size:16px}
-.save{display:inline-block;margin-top:8px;font-size:13px;font-weight:800;background:var(--yellow);border-radius:6px;padding:2px 8px}
+.save{display:inline-block;margin-top:8px;font-size:13px;font-weight:800;background:#E6F8EE;color:#167A49;border-radius:6px;padding:2px 8px}
 .season{border:2px dashed var(--line);background:transparent}
 
 /* pay help */
