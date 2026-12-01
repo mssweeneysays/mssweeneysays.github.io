@@ -316,6 +316,11 @@ footer p{margin-top:8px}
         <span class="each" id="each"></span>
       </div>
     </fieldset>
+    <fieldset>
+      <legend>3. Need it faster?</legend>
+      <label class="opt"><input type="checkbox" id="express-on" data-price="{{ h.express.add }}"><span>⚡ Add Express: back in {{ h.express.hours }} hours · +${{ h.express.add }}</span></label>
+      <p class="fine" id="express-note" hidden>For 3 or more schools, I'll confirm the Express timing in DMs before you pay.</p>
+    </fieldset>
     <div class="total" aria-live="polite">
       <div class="row"><span>Your total</span><b id="total">$</b></div>
       <p id="lines"></p>
@@ -434,14 +439,16 @@ footer p{margin-top:8px}
 const PER={{ h.calc.per_school }},PERCA={{ h.calc.per_school_with_ca }},MAX={{ h.calc.max_schools }},DM="{{ h.dm_url }}";
 let n=5;const $=id=>document.getElementById(id),f=v=>"$"+v.toLocaleString("en-US");
 function calc(){const b=c.querySelector("input[name=base]:checked"),bp=+b.dataset.price,ba=+b.dataset.alone,ca=bp>0,each=ca?PERCA:PER;
- const total=bp+n*each,separate=ba+n*PER,save=separate-total;
+ const ex=document.getElementById("express-on"),xp=ex.checked&&(bp>0||n>0)?+ex.dataset.price:0;
+ document.getElementById("express-note").hidden=!(ex.checked&&n>=3);
+ const total=bp+n*each+xp,separate=ba+n*PER+xp,save=separate-total;
  $("n-schools").textContent=n;$("each").textContent=n?`${f(each)} per school`:"";
  $("total").textContent=f(total);
- const parts=[];if(ca)parts.push(`${b.dataset.label} ${f(bp)}`);if(n)parts.push(`supplements for ${n} school${n>1?"s":""} ${f(n*each)}`);
+ const parts=[];if(ca)parts.push(`${b.dataset.label} ${f(bp)}`);if(n)parts.push(`supplements for ${n} school${n>1?"s":""} ${f(n*each)}`);if(xp&&(ca||n))parts.push(`Express ${f(xp)}`);
  $("lines").textContent=parts.join(" + ")||"Pick at least one.";
  $("saved").textContent=save>0?`You save ${f(save)} vs. booking each one separately`:"";
  c.dataset.summary=`Hi Ms Sweeney! I'd like to book: ${parts.join(" + ")}. Total ${f(total)}.`;
- $("calc-book").disabled=!total;}
+ $("calc-book").disabled=!(bp||n);}
 c.addEventListener("change",calc);
 c.querySelectorAll(".step").forEach(s=>s.addEventListener("click",()=>{n=Math.max(0,Math.min(MAX,n+ +s.dataset.d));calc();}));
 $("calc-book").addEventListener("click",async()=>{let ok=false;try{await navigator.clipboard.writeText(c.dataset.summary);ok=true}catch(e){}
