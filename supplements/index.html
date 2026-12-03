@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supplement map: 15 prompts, 4 stories · Ms Sweeney Says</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="A pile of supplement essays left? Sort every prompt into 5 kinds and plan the 4 or 5 stories that cover them all. Free, from a former UChicago admissions reader. Works on your phone.">
+<link rel="canonical" href="https://mssweeneysays.github.io/supplements/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ms Sweeney Says">
+<meta property="og:title" content="15 supplements? You need 4 stories.">
+<meta property="og:description" content="Sort your supplement prompts into 5 kinds and plan the stories that cover them all. Free, on your phone.">
+<meta property="og:url" content="https://mssweeneysays.github.io/supplements/">
+<meta property="og:image" content="https://mssweeneysays.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ms Sweeney Says">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2D6BFF">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/manrope-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* VOICE: older sister at the kitchen table with the whole pile; calm, specific, never doomy.
+   IDEA: the free half of the Supplement Map. Step 1 sorts every prompt into 5 kinds (the pile shrinks).
+   Step 2 picks 4-5 core stories and assigns one to each prompt, with a "no repeats at one school" check.
+   Steps 3-5 (use this / new here / adapt) are the paid Tiny Offer, teased at the end. Nothing leaves the phone. */
+@font-face{font-family:"Manrope";font-weight:500;font-display:swap;src:url(../assets/fonts/manrope-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-weight:700;font-display:swap;src:url(../assets/fonts/manrope-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-weight:800;font-display:swap;src:url(../assets/fonts/manrope-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Caveat";font-weight:700;font-display:swap;src:url(../assets/fonts/caveat-latin-700-normal.woff2) format("woff2")}
+:root{--bg:#F6F2E8;--paper:#FFFDF8;--ink:#06251C;--soft:#4A5D56;--cobalt:#2D6BFF;--yellow:#FFD43B;--jade:#28C97A;--coral:#FF6B6B;--line:#E3DCCB;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px}
+.draftbar{background:var(--coral);color:#fff;text-align:center;font-weight:700;font-size:14px;padding:8px 12px}
+header{background:var(--cobalt);color:#fff;padding:26px 0 28px}
+.brand{font-weight:800;font-size:15px;margin:0 0 14px}
+.brand mark,h1 mark{background:var(--yellow);color:var(--ink);padding:0 .14em;border-radius:5px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+h1{font-size:clamp(30px,7vw,42px);line-height:1.4;margin:0 0 12px;text-wrap:balance}
+.promise{font-size:17px;margin:0 0 18px;max-width:34em}
+.count{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.16);border-radius:12px;padding:10px 14px;margin:0 0 18px;font-weight:800}
+.count b{background:var(--yellow);color:var(--ink);border-radius:6px;padding:2px 8px;font-variant-numeric:tabular-nums}
+.count small{display:block;font-weight:600;font-size:13px;opacity:.92}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.seg{display:inline-flex;background:rgba(255,255,255,.16);border-radius:999px;padding:4px}
+.seg button,.btn{font:800 15px Manrope,sans-serif;border:0;border-radius:999px;min-height:44px;padding:0 18px;cursor:pointer}
+.seg button{background:transparent;color:#fff}
+.seg button[aria-pressed=true]{background:#fff;color:var(--cobalt)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;background:var(--yellow);color:var(--ink);box-shadow:0 3px 0 var(--ink);border:2px solid var(--ink)}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.btn.wide{width:100%;border-radius:14px;padding:12px 16px;margin-top:14px}
+.btn.ghost{background:#fff}
+.btn.book{width:100%;border-radius:14px;min-height:52px;font-size:16px;margin:0 0 14px}
+#share{background:#fff}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+main section{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px 18px;margin-top:16px}
+h2{font-size:25px;line-height:1.2;margin:0 0 6px;text-wrap:balance}
+h3{font-size:18px;margin:0 0 6px}
+.sub{color:var(--soft);margin:0 0 14px}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--cobalt);margin:0 0 4px}
+.hand{font-family:Caveat,"Bradley Hand",cursive;font-size:24px;line-height:1.15;color:var(--cobalt);transform:rotate(-1.2deg);margin:12px 0 0}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;border-radius:6px;padding:2px 7px;vertical-align:2px;background:#EEF3FF;color:var(--cobalt)}
+.tag.first{background:#E6F8EE;color:#167A49}
+.tag.review{background:#FFF1C2;color:#7A5B00}
+[data-p]{display:none!important}
+body.parent [data-s]{display:none!important}
+body.parent [data-p]{display:revert!important}
+/* kinds */
+.kinds{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.kind{background:#fff;border:1px solid var(--line);border-left:6px solid var(--c);border-radius:14px;padding:14px 16px}
+.kind h3{display:flex;align-items:center;gap:8px}
+.kind p{margin:6px 0 0;font-size:15.5px}
+.lbl{font-weight:800}
+.ns{background:#EEF3FF;border-radius:10px;padding:8px 10px}
+.mine{border-left:3px solid var(--coral);padding-left:10px}
+/* step forms */
+.step{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--cobalt);color:#fff;font-size:15px;font-weight:800;margin-right:8px;vertical-align:2px}
+label{display:block;font-weight:800;font-size:14px;margin:12px 0 4px}
+input[type=text],input[type=number],textarea,select{width:100%;font:500 16px Manrope,sans-serif;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 12px}
+textarea{min-height:88px;resize:vertical}
+input:focus,textarea:focus,select:focus{border-color:var(--cobalt);outline:none}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) 110px;gap:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:800 14px Manrope,sans-serif;min-height:40px;border-radius:999px;border:2px solid var(--ink);background:#fff;color:var(--ink);padding:4px 12px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:#fff}
+.err{color:#B3261E;font-weight:700;font-size:14px;margin:8px 0 0;min-height:1em}
+.pile{display:grid;gap:14px;margin-top:16px}
+.grp h3{font-size:16px;margin:0 0 8px;display:flex;align-items:center;gap:8px}
+.grp h3 i{width:12px;height:12px;border-radius:50%;background:var(--c);display:inline-block}
+.grp h3 small{color:var(--soft);font-weight:700}
+.pr{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.pr.warn{border-color:#E7B900;background:#FFFBEA}
+.pr .top{display:flex;justify-content:space-between;gap:8px;align-items:start}
+.pr .sch{font-weight:800;font-size:14px}
+.pr .txt{font-size:14.5px;margin:4px 0 0;color:var(--soft);overflow-wrap:anywhere}
+.pr .x{border:0;background:transparent;font-size:20px;line-height:1;cursor:pointer;color:var(--soft);min-width:36px;min-height:36px}
+.pr select{margin-top:8px;font-size:15px;padding:8px 10px}
+.pr .w{font-size:13px;font-weight:700;color:#7A5B00;margin:6px 0 0}
+.empty{background:#fff;border:2px dashed var(--line);border-radius:14px;padding:14px 16px;color:var(--soft);margin:16px 0 0}
+.shrink{background:var(--yellow);border:2px solid var(--ink);border-radius:14px;padding:12px 14px;font-weight:800;margin-top:16px}
+.shrink small{display:block;font-weight:600;font-size:14px;margin-top:4px}
+.stories{display:grid;gap:10px}
+.st{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;align-items:center}
+.st b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:8px;background:var(--yellow);border:2px solid var(--ink);font-size:14px}
+.where{background:#C9F2E1;border-radius:14px;padding:14px 16px;margin-top:16px;font-size:15.5px}
+.where p{margin:0 0 6px}.where ul{margin:0;padding-left:20px}
+/* map card */
+.score{background:var(--ink);color:#fff;border:0!important}
+.score .kicker{color:var(--yellow)}
+.tally{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.tally div{background:rgba(255,255,255,.1);border-radius:14px;padding:12px;text-align:center}
+.tally b{display:block;font-size:32px;line-height:1.1;font-variant-numeric:tabular-nums}
+.tally span{font-size:13px;font-weight:700;opacity:.9}
+.uses{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.uses li{background:rgba(255,255,255,.1);border-radius:12px;padding:10px 12px;font-size:15px}
+.uses li b{color:var(--yellow)}
+.verdict{font-size:17px;font-weight:700;margin:14px 0 0}
+.verdict small{display:block;font-weight:500;font-size:15px;opacity:.9;margin-top:6px}
+/* full map */
+.cols{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
+.cols li{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:12px 14px}
+.cols li b{display:block}
+.lock{font-size:13px;font-weight:800;color:var(--soft)}
+/* take */
+.take{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;align-items:start}
+.face{width:84px;height:84px;border-radius:50%;object-fit:cover;border:3px solid var(--cobalt);display:block}
+.take blockquote{margin:0;font-size:17px;font-weight:700}
+.label{font-size:13px;color:var(--soft);margin:8px 0 0}
+/* offer */
+.offer{background:var(--yellow)!important;border:2px solid var(--ink)!important}
+.offer .kicker{color:var(--ink)}
+.offer ul{margin:12px 0 0;padding-left:20px}
+.offer li{margin-bottom:4px}
+.offer .btn{background:var(--ink);color:#fff;border-color:var(--ink)}
+.offer .btn.ghost{background:#fff;color:var(--ink)}
+.fine{font-size:14px;font-weight:600;margin:12px 0 0}
+footer{padding:26px 0 48px;font-size:15px}
+footer a{color:var(--cobalt);font-weight:800}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s;z-index:9;white-space:nowrap}
+.toast.on{opacity:1}
+:is(h1,h2,h3):has(mark){line-height:1.4!important}
+</style>
+</head>
+<body>
+<div class="draftbar">DRAFT for Amanda's review · not linked anywhere yet</div>
+<header>
+  <div class="wrap">
+    <p class="brand">Ms <mark>Sweeney</mark> Says</p>
+    <h1>15 supplements left? <mark>You need 4 stories.</mark></h1>
+    <p class="promise" data-s>Your pile looks huge because every school asks in its own words. Sort your prompts here and watch the pile shrink. Then plan the few stories that cover all of them. About 30 minutes, all on your phone.</p>
+    <p class="promise" data-p>Your student's pile looks huge because every school asks in its own words. Sort the prompts together and watch it shrink. Then plan the few stories that cover all of them. About 30 minutes, all on a phone.</p>
+    <div class="count" aria-live="polite"><span><b id="left">…</b> until Jan 1<small>A common Regular Decision deadline. Check each school's date: they're not all the same.</small></span></div>
+    <a class="btn book" href="#offer" data-s>Want me to read your supplements? ↓</a>
+    <a class="btn book" href="#offer" data-p>Book a supplements read ↓</a>
+    <div class="bar">
+      <div class="seg" role="group" aria-label="Who's reading">
+        <button type="button" id="mS" aria-pressed="true">Student</button>
+        <button type="button" id="mP" aria-pressed="false">Parent</button>
+      </div>
+      <button type="button" class="btn" id="share">Share this ⧉</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="kinds">
+  <p class="kicker">Read this first</p>
+  <h2>Almost every prompt is 1 of 5 kinds.</h2>
+  <p class="sub">Schools word them differently, but readers are asking a handful of the same questions. Learn the 5 and your pile stops looking like 15 different essays.</p>
+  <ol class="kinds" id="kindlist"></ol>
+  <p class="hand">Same kind of prompt at 2 schools? That's 1 story, adapted. Not 2 essays from scratch.</p>
+</section>
+
+<section id="sort">
+  <p class="kicker">Step 1 · Free</p>
+  <h2><span class="step">1</span>Sort your pile</h2>
+  <p class="sub" data-s>Add every supplement prompt you have left, one at a time. Paste it in, then tap the kind it is. Your list stays on this phone. Nothing is sent anywhere.</p>
+  <p class="sub" data-p>Sit with your student and add every supplement prompt they have left. Paste it in, then tap the kind it is. Your list stays on this phone. Nothing is sent anywhere.</p>
+  <form id="add" autocomplete="off">
+    <label for="f-school">School</label>
+    <input type="text" id="f-school" maxlength="60" placeholder="e.g. Northwestern">
+    <label for="f-text">Prompt (paste it or write a short version)</label>
+    <textarea id="f-text" maxlength="900" placeholder="e.g. Why are you drawn to studying the major you selected?"></textarea>
+    <div class="row2">
+      <div>
+        <label id="kind-l">What kind is it?</label>
+        <div class="chips" id="chips" role="group" aria-labelledby="kind-l"></div>
+      </div>
+      <div>
+        <label for="f-words">Word limit</label>
+        <input type="number" id="f-words" min="0" max="2000" inputmode="numeric" placeholder="250">
+      </div>
+    </div>
+    <p class="err" id="err" aria-live="polite"></p>
+    <button class="btn wide" type="submit">Add this prompt +</button>
+  </form>
+  <div id="shrink" class="shrink" hidden></div>
+  <div class="pile" id="pile"></div>
+  <p class="empty" id="empty">No prompts yet. Add your first one above. Not sure of the kind? Pick your best guess. You can change it later.</p>
+</section>
+
+<section id="stories">
+  <p class="kicker">Step 2 · Free</p>
+  <h2><span class="step">2</span>Pick your 4 or 5 stories</h2>
+  <p class="sub" data-s>Name each story in a few words, like "night shifts at my aunt's bakery." Then go back up to Step 1 and pick a story for every prompt.</p>
+  <p class="sub" data-p>Help your student name each story in a few words, like "night shifts at my aunt's bakery." Then go back up to Step 1 and pick a story for every prompt. Let them choose. They know which ones they can write.</p>
+  <div class="stories" id="storyin"></div>
+  <div class="where">
+    <p><b>Where to find your stories</b></p>
+    <ul>
+      <li>The top 3 lines of your activities list</li>
+      <li>A class, book or project you kept thinking about after it ended</li>
+      <li>A group you belong to: family, team, job, faith, culture, an online crew</li>
+      <li>Something you do every week that no one makes you do</li>
+      <li>Your Common App essay story. Use it again only if you show a new side of it.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="map" class="score" aria-live="polite">
+  <p class="kicker">Your map so far</p>
+  <h2 id="map-h">Add prompts to see your map.</h2>
+  <div class="tally">
+    <div><b id="t-p">0</b><span>prompts</span></div>
+    <div><b id="t-k">0</b><span>kinds</span></div>
+    <div><b id="t-s">0</b><span>stories used</span></div>
+  </div>
+  <ul class="uses" id="uses"></ul>
+  <p class="verdict" id="verdict">Start with Step 1.</p>
+  <button class="btn wide" type="button" id="copy-map">Copy my map ⧉</button>
+</section>
+
+<section id="full">
+  <p class="kicker">Coming soon <span class="tag review">Tiny Offer · price TBD</span></p>
+  <h2>The full Supplement Map</h2>
+  <p class="sub">Steps 1 and 2 tell you how many essays you're really writing. The full map tells you what goes in each one, so nothing repeats and nothing strong gets left out.</p>
+  <ul class="cols">
+    <li><span class="lock">Step 3</span><b>Use this</b>Match each prompt to the exact activity, class or moment from your application that fits it best.</li>
+    <li><span class="lock">Step 4</span><b>New here</b>For every essay: what does this show that your Common App essay and activities list don't? This is the step readers notice most.</li>
+    <li><span class="lock">Step 5</span><b>Adapt, don't start over</b>Turn one strong draft into the right version for each school's similar prompt.</li>
+  </ul>
+  <p class="fine">With short step-by-step videos from me for each step.</p>
+</section>
+
+<section>
+  <p class="kicker">Ms Sweeney's take <span class="tag review">draft for Amanda</span></p>
+  <div class="take">
+    <img class="face" src="../assets/amanda.jpg" width="84" height="84" alt="Ms Sweeney smiling, in a green top against a blue background">
+    <div>
+      <blockquote data-s>"A reader sees your whole application together. Your essay, your activities and your supplements sit side by side. When a supplement repeats what I already read, it's a missed chance. When it shows me something new, I learn more about you, and that's what I remember."</blockquote>
+      <blockquote data-p>"A reader sees your student's whole application together: the essay, the activities and the supplements, side by side. When a supplement repeats what the reader already saw, it's a missed chance. When it shows something new, the reader learns more about your student, and that's what sticks."</blockquote>
+      <p class="label">My take, from reading applications as a former UChicago admissions reader. Not any school's rule.</p>
+    </div>
+  </div>
+</section>
+
+<section id="offer" class="offer">
+  <p class="kicker">Want a reader's eyes on it?</p>
+  <h2 data-s>Your map is the plan. I check the essays.</h2>
+  <h2 data-p>The map is the plan. I check the essays.</h2>
+  <p data-s style="margin:8px 0 0">The supplements are where you win over one specific school. I read them as comments in your Google Doc:</p>
+  <p data-p style="margin:8px 0 0">The supplements are where your student wins over one specific school. I read them as comments in their Google Doc:</p>
+  <ul>
+    <li><b>What's working</b> first, so it stays</li>
+    <li><b>Ranked fixes</b>, with time estimates</li>
+    <li><b>No repeats:</b> every essay checked against the rest of the application</li>
+    <li><b>School fit:</b> does it match what that school's readers care about?</li>
+  </ul>
+  <p class="fine">Feedback only. I never rewrite, so every word stays the student's. Feedback comes back in about 5 days. A parent or guardian books.</p>
+  <a class="btn wide" href="https://www.paypal.com/ncp/payment/G2BSHYRRS49U6" target="_blank" rel="noopener" data-p>One school's supplements · $99 →</a>
+  <a class="btn wide" href="https://www.paypal.com/ncp/payment/CX2SPL4Z2TXRY" target="_blank" rel="noopener" data-p>Common App + 2 schools' supplements · $299 →</a>
+  <p class="fine" data-p>Pay by card, no PayPal account needed. Need something bigger? See every option at <a href="../" style="color:inherit">mssweeneysays.github.io</a>.</p>
+  <button class="btn wide ghost" type="button" id="copy-note" data-s>Not paying yourself? Copy a note for your parents ⧉</button>
+</section>
+</main>
+
+<footer class="wrap">
+  <p><b>Still working on your Common App essay?</b> Run the free 10-point check: <a href="../commonapp/">Common App essay check</a></p>
+  <p>Follow <b>@mssweeneysays</b> so you don't miss what's next. And that's what Ms Sweeney says.</p>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+// The 5 kinds (plus Other). ns = what the reader is really asking (North Star); use = what to pull from;
+// mine = the landmine. Ms Sweeney's framing from known admissions practice, not any school's rule.
+const KINDS=[
+ {id:"why",n:"Why us",c:"#2D6BFF",
+  ns:"Have you actually looked at us, and do you fit here?",
+  use:"Specific classes, programs or traditions at that school, tied to something you've already done.",
+  mine:"Anything true of lots of schools: the location, the ranking, \"great reputation.\" Test: swap in another school's name. If it still works, it's too general."},
+ {id:"comm",n:"Community",c:"#28C97A",
+  ns:"What will you add to the people around you?",
+  use:"A group you belong to and what you actually do in it.",
+  mine:"Describing the group instead of your part in it."},
+ {id:"act",n:"Activity",c:"#FF9F1C",
+  ns:"Why does this matter to you, beyond the line in your activities list?",
+  use:"One activity, one moment, and why you keep showing up.",
+  mine:"Retelling your activities list in longer sentences."},
+ {id:"acad",n:"Academic interest",c:"#9D86FF",
+  ns:"How do you think, and how did you get curious?",
+  use:"A class, project, book or question you chased on your own.",
+  mine:"\"I've always loved science\" with no proof."},
+ {id:"short",n:"Short answers",c:"#FF6B6B",
+  ns:"Who are you when you're not trying to impress us?",
+  use:"Small, real, specific details. Favorite things, quick lists, 50-word answers.",
+  mine:"Playing it safe or trying to sound smart. These are where you get to be a person."},
+ {id:"other",n:"Other",c:"#8A9A93",
+  ns:"Read it twice. What is it really asking?",
+  use:"Challenges, values, a quote to respond to. Most still map to one of your stories.",
+  mine:"Answering the topic instead of the question."}
+];
+const K=Object.fromEntries(KINDS.map(k=>[k.id,k]));
+const KEY="ms-supp-map";
+let st={p:[],s:["","","","",""]};
+try{const v=JSON.parse(localStorage.getItem(KEY)||"null");if(v&&Array.isArray(v.p)&&Array.isArray(v.s))st=v}catch(e){}
+while(st.s.length<5)st.s.push("");
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+// Kinds explainer
+$("kindlist").innerHTML=KINDS.filter(k=>k.id!=="other").map(k=>'<li class="kind" style="--c:'+k.c+'"><h3>'+esc(k.n)+'</h3>'
+ +'<p class="ns"><span class="lbl">Really asking:</span> '+esc(k.ns)+'</p>'
+ +'<p><span class="lbl">Use:</span> '+esc(k.use)+'</p>'
+ +'<p class="mine"><span class="lbl">Landmine:</span> '+esc(k.mine)+'</p></li>').join('');
+// Chips
+let pick="";
+const chips=$("chips");
+chips.innerHTML=KINDS.map(k=>'<button type="button" data-k="'+k.id+'" aria-pressed="false">'+esc(k.n)+'</button>').join('');
+chips.addEventListener("click",e=>{const b=e.target.closest("button[data-k]");if(!b)return;pick=b.dataset.k;
+ chips.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)))});
+// Story inputs
+$("storyin").innerHTML=st.s.map((v,i)=>'<div class="st"><b>'+String.fromCharCode(65+i)+'</b><input type="text" maxlength="60" data-i="'+i+'" value="'+esc(v)+'" placeholder="'+(["e.g. my Common App essay story","e.g. running the robotics team's budget","e.g. Sunday shifts at the food bank","e.g. teaching myself to code a game","Story "+(i+1)+" (optional)"][i])+'" aria-label="Story '+String.fromCharCode(65+i)+'"></div>').join('');
+$("storyin").addEventListener("input",e=>{const t=e.target.closest("input[data-i]");if(!t)return;st.s[+t.dataset.i]=t.value;save();render()});
+const storyName=i=>st.s[i]&&st.s[i].trim()?String.fromCharCode(65+i)+": "+st.s[i].trim():"";
+// Add prompt
+$("add").addEventListener("submit",e=>{e.preventDefault();
+ const school=$("f-school").value.trim(),text=$("f-text").value.trim(),words=parseInt($("f-words").value,10);
+ if(!school||!text){$("err").textContent="Add the school and the prompt first.";return}
+ if(!pick){$("err").textContent="Tap the kind of prompt. Best guess is fine.";return}
+ $("err").textContent="";
+ st.p.push({id:Date.now().toString(36),school,text,words:isNaN(words)?null:words,k:pick,s:null});save();
+ $("f-text").value="";$("f-words").value="";pick="";chips.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));
+ render();say("Added. Next prompt?");$("f-text").focus()});
+const pile=$("pile");
+pile.addEventListener("click",e=>{const b=e.target.closest("button.x");if(!b)return;st.p=st.p.filter(p=>p.id!==b.dataset.id);save();render()});
+pile.addEventListener("change",e=>{const s=e.target.closest("select[data-id]");if(!s)return;const p=st.p.find(p=>p.id===s.dataset.id);if(!p)return;
+ if(s.dataset.f==="k")p.k=s.value;else p.s=s.value===""?null:+s.value;save();render()});
+function render(){
+ const named=st.s.map((v,i)=>v.trim()?i:-1).filter(i=>i>=0);
+ // repeats: same story used twice at the same school
+ const rep=new Set();const seen={};
+ st.p.forEach(p=>{if(p.s===null||!storyName(p.s))return;const key=p.school.toLowerCase()+"|"+p.s;(seen[key]=seen[key]||[]).push(p.id)});
+ Object.values(seen).forEach(a=>{if(a.length>1)a.forEach(id=>rep.add(id))});
+ const groups=KINDS.map(k=>({k,items:st.p.filter(p=>p.k===k.id)})).filter(g=>g.items.length);
+ pile.innerHTML=groups.map(g=>'<div class="grp" style="--c:'+g.k.c+'"><h3><i></i>'+esc(g.k.n)+' <small>· '+g.items.length+'</small></h3>'
+  +g.items.map(p=>'<div class="pr'+(rep.has(p.id)?' warn':'')+'"><div class="top"><span class="sch">'+esc(p.school)+(p.words?' · '+p.words+' words':'')+'</span><button class="x" type="button" data-id="'+p.id+'" aria-label="Remove this prompt">×</button></div>'
+   +'<p class="txt">'+esc(p.text)+'</p>'
+   +'<select data-id="'+p.id+'" data-f="s" aria-label="Story for this prompt"><option value="">'+(named.length?"Pick a story…":"Name your stories in Step 2")+'</option>'
+   +named.map(i=>'<option value="'+i+'"'+(p.s===i?' selected':'')+'>'+esc(storyName(i))+'</option>').join('')+'</select>'
+   +'<select data-id="'+p.id+'" data-f="k" aria-label="Kind of prompt" style="margin-top:6px">'+KINDS.map(k=>'<option value="'+k.id+'"'+(p.k===k.id?' selected':'')+'>Kind: '+esc(k.n)+'</option>').join('')+'</select>'
+   +(rep.has(p.id)?'<p class="w">Same story twice at '+esc(p.school)+'. One school reads these together, so give each prompt there a different story.</p>':'')
+   +'</div>').join('')+'</div>').join('');
+ $("empty").hidden=st.p.length>0;
+ const n=st.p.length,kinds=groups.length;
+ const sh=$("shrink");
+ if(n>=2){sh.hidden=false;sh.innerHTML=n+" prompts. Only "+kinds+" kind"+(kinds===1?"":"s")+" of essay.<small>"+(groups.filter(g=>g.items.length>1).map(g=>g.items.length+" × "+esc(g.k.n)).join(" · ")||"Keep adding. The repeats show up fast.")+"</small>"}else sh.hidden=true;
+ // map card
+ const used=new Set(st.p.filter(p=>p.s!==null&&storyName(p.s)).map(p=>p.s));
+ const open=st.p.filter(p=>p.s===null||!storyName(p.s)).length;
+ $("t-p").textContent=n;$("t-k").textContent=kinds;$("t-s").textContent=used.size;
+ $("uses").innerHTML=[...used].sort().map(i=>{const ps=st.p.filter(p=>p.s===i);return '<li><b>'+esc(storyName(i))+'</b><br>'+ps.length+' prompt'+(ps.length===1?'':'s')+': '+esc(ps.map(p=>p.school+" ("+K[p.k].n+")").join(", "))+'</li>'}).join('');
+ let h,v;
+ if(!n){h="Add prompts to see your map.";v="Start with Step 1."}
+ else if(!named.length){h=n+" prompt"+(n===1?"":"s")+", "+kinds+" kind"+(kinds===1?"":"s")+".";v="Now name your stories in Step 2."}
+ else if(open){h=open+" prompt"+(open===1?"":"s")+" still need"+(open===1?"s":"")+" a story.";v="Go back to Step 1 and pick a story for each one."}
+ else if(rep.size){h="Almost there.";v="One school has the same story twice. Swap one so each prompt there shows something different."}
+ else{h=n+" prompts. "+used.size+" stor"+(used.size===1?"y":"ies")+". You've got a plan.";v="Write each story once, start to finish, then adapt it for each prompt it covers.<small>Next: check that each essay shows something your Common App essay and activities list don't. That's Step 4.</small>"}
+ $("map-h").textContent=h;$("verdict").innerHTML=v;
+}
+render();
+const mapText=()=>{
+ if(!st.p.length)return"";
+ const lines=["My supplement map ("+st.p.length+" prompts)"];
+ KINDS.forEach(k=>{const ps=st.p.filter(p=>p.k===k.id);if(!ps.length)return;lines.push("","["+k.n+"]");
+  ps.forEach(p=>lines.push("- "+p.school+(p.words?" ("+p.words+" words)":"")+": "+p.text+"\n  Story: "+(p.s!==null&&storyName(p.s)?storyName(p.s):"not picked yet")))});
+ return lines.join("\n");
+};
+// Countdown to Jan 1
+const left=$("left");
+const tick=()=>{const now=new Date();const due=new Date(now.getFullYear()+1,0,1);
+ if(now.getMonth()===0){left.textContent="Check your dates";return}
+ const days=Math.ceil((due-now)/86400000);left.textContent=days+" day"+(days===1?"":"s")};
+tick();setInterval(tick,600000);
+// Mode
+const mS=$("mS"),mP=$("mP");
+const setMode=(p,sv)=>{document.body.classList.toggle("parent",p);mS.setAttribute("aria-pressed",String(!p));mP.setAttribute("aria-pressed",String(p));if(sv){try{localStorage.setItem(KEY+"-mode",p?"p":"s")}catch(err){}}};
+let start=location.hash==="#parent";if(!start){try{start=localStorage.getItem(KEY+"-mode")==="p"}catch(err){}}
+setMode(start,false);
+mS.addEventListener("click",()=>setMode(false,true));mP.addEventListener("click",()=>setMode(true,true));
+addEventListener("hashchange",()=>{if(location.hash==="#parent")setMode(true,false)});
+const toast=$("toast");let tt;const say=m=>{toast.textContent=m;toast.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove("on"),2200)};
+const url=location.href.split("#")[0];
+$("share").addEventListener("click",async()=>{
+ try{if(navigator.share){await navigator.share({title:"15 supplements? You need 4 stories.",url});return}}catch(err){if(err&&err.name==="AbortError")return}
+ try{await navigator.clipboard.writeText(url);say("Link copied")}catch(err){say("Copy the link from the address bar")}});
+$("copy-map").addEventListener("click",async()=>{const t=mapText();if(!t){say("Add a prompt first");return}
+ try{await navigator.clipboard.writeText(t+"\n\nMade with "+url);say("Map copied. Paste it in Notes.")}catch(err){say("Couldn't copy. Screenshot your map instead.")}});
+$("copy-note").addEventListener("click",async()=>{
+ const n=st.p.length,s=new Set(st.p.filter(p=>p.s!==null).map(p=>p.s)).size;
+ const mine=n?" I mapped my "+n+" supplement prompts"+(s?" down to "+s+" stories":"")+".":"";
+ const note="Hi! I've been planning my supplement essays with Ms Sweeney's free Supplement Map (she's a former UChicago admissions reader)."+mine+" She does supplement reads: comments in my Google Doc with what's working and ranked fixes, and she checks nothing repeats across my application. She never rewrites, so it stays mine. A parent has to book it: $99 for one school, or $299 for my Common App essay plus 2 schools. Here's the page: "+url+"#parent";
+ try{await navigator.clipboard.writeText(note);say("Note copied. Paste it in a text.")}catch(err){say("Couldn't copy. Screenshot this page instead.")}});
+}
+</script>
+</body>
+</html>
