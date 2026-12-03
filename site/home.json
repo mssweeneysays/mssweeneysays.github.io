@@ -6,7 +6,7 @@
     "id": "common-app",
     "name": "Common App essay read",
     "price": 149,
-    "pay_url": "",
+    "pay_url": "https://www.paypal.com/ncp/payment/WV2P83ATFME92",
     "turnaround": "Back in 5 business days or less",
     "pitch": "The personal statement is the one part of the application your student can still change. I read it the way a college reader does, once and quickly, and show your student exactly what to keep, what to fix first and why.",
     "includes": [
@@ -27,7 +27,7 @@
           "id": "supp-one",
           "name": "One school's supplements",
           "price": 99,
-          "pay_url": "",
+          "pay_url": "https://www.paypal.com/ncp/payment/G2BSHYRRS49U6",
           "scope": "Every supplement essay for one school, up to 3 short responses."
         },
         {
@@ -35,7 +35,7 @@
           "name": "Common App + 2 schools' supplements",
           "price": 299,
           "was": 347,
-          "pay_url": "",
+          "pay_url": "https://www.paypal.com/ncp/payment/CX2SPL4Z2TXRY",
           "scope": "The personal statement plus every supplement for 2 schools, read together so no story repeats and each school gets its own reason.",
           "bundle": true
         }
@@ -49,7 +49,7 @@
           "id": "schol-one",
           "name": "One scholarship essay",
           "price": 99,
-          "pay_url": "",
+          "pay_url": "https://www.paypal.com/ncp/payment/9XECYHGMYES9L",
           "scope": "One essay, checked against what that scholarship is actually asking."
         },
         {
@@ -57,7 +57,7 @@
           "name": "3 scholarship essays",
           "price": 249,
           "was": 297,
-          "pay_url": "",
+          "pay_url": "https://www.paypal.com/ncp/payment/EEEB25ZT2CWAQ",
           "scope": "3 essays for the same or different scholarships. Reuse a story without repeating it.",
           "bundle": true
         }
@@ -71,14 +71,14 @@
           "id": "activities",
           "name": "Activities list read",
           "price": 79,
-          "pay_url": "",
+          "pay_url": "https://www.paypal.com/ncp/payment/8DW5D282ADSKS",
           "scope": "The 10 Common App activities: clear, specific and in the right order."
         },
         {
           "id": "revision",
           "name": "Revision Check",
           "price": 79,
-          "pay_url": "",
+          "pay_url": "https://www.paypal.com/ncp/payment/99JVU5AZMPHL4",
           "scope": "After any read: one more look to confirm the fixes landed. The final read."
         }
       ]
@@ -119,7 +119,7 @@
       "tag": "Most support",
       "name": "Submit-ready package",
       "price": 349,
-      "pay_url": "",
+      "pay_url": "https://www.paypal.com/ncp/payment/RVTS555XEJNMS",
       "line": "For families who want a reader in their corner all the way to submit.",
       "items": [
         "Common App essay read",
@@ -137,7 +137,7 @@
       "name": "Read + Revision Check",
       "price": 199,
       "was": 228,
-      "pay_url": "",
+      "pay_url": "https://www.paypal.com/ncp/payment/TQ5LE2EDNJ2QS",
       "line": "The read, then one more look at the revised essay to confirm the fixes landed.",
       "items": [],
       "value": "",
@@ -148,7 +148,7 @@
       "tag": "",
       "name": "Common App read only",
       "price": 149,
-      "pay_url": "",
+      "pay_url": "https://www.paypal.com/ncp/payment/WV2P83ATFME92",
       "line": "One read, one round of feedback.",
       "items": [],
       "value": "",

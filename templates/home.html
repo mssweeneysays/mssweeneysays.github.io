@@ -176,8 +176,8 @@ section h2{font-size:26px;line-height:1.2;font-weight:800;margin-top:6px}
 /* calculator */
 #calc-book{width:100%;margin-top:14px}
 .dm-hint{font-size:14px;color:var(--soft);margin-top:10px}
-.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%) translateY(140%);background:var(--ink);color:#fff;font-weight:700;font-size:15px;border-radius:14px;padding:12px 16px;max-width:calc(100% - 32px);box-shadow:0 10px 24px -10px rgba(0,0,0,.6);transition:transform .25s;z-index:9}
-.toast.on{transform:translateX(-50%) translateY(0)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%) translateY(140%);background:var(--ink);color:#fff;font-weight:700;font-size:15px;border-radius:14px;padding:12px 16px;max-width:calc(100% - 32px);box-shadow:0 10px 24px -10px rgba(0,0,0,.6);transition:transform .25s,visibility .25s;z-index:9;visibility:hidden}
+.toast.on{transform:translateX(-50%) translateY(0);visibility:visible}
 .calc{margin-top:18px;background:#fff;border:2px solid var(--cobalt);border-radius:18px;padding:16px}
 .calc h4{font-size:19px;margin:0}
 .calc-rule{margin-top:6px;font-size:15px}
@@ -361,9 +361,9 @@ footer p{margin-top:8px}
   <ol>
     <li>You'll go to <b>PayPal's secure checkout page</b>. The web address starts with <b>paypal.com</b>.</li>
     <li><b>No PayPal account? You don't need one.</b> Choose <b>Pay with Debit or Credit Card</b> and check out as a guest.</li>
-    <li>The seller shows as <b>Ms Sweeney Says</b>, and the item matches the read you picked.</li>
+    <li>You'll see the <b>Ms Sweeney Says</b> logo, and the item matches the read you picked.</li>
     <li>PayPal emails you a receipt right away. That email is real, and it's your proof of purchase.</li>
-    <li>Then share your student's Google Doc with <b>{{ h.email }}</b>. I'll confirm when it arrives, and your 5 business days start then.</li>
+    <li>After you pay, you'll land on a page with your one next step: share your student's Google Doc with <b>{{ h.email }}</b>. I'll confirm when it arrives, and your 5 business days start then.</li>
   </ol>
   <p class="fine">Questions first? <a href="{{ h.dm_url }}" target="_blank" rel="noopener">Message me on Instagram</a>. A real person answers: me.</p>
 </section>
