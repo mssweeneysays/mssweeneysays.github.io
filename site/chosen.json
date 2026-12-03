@@ -1,0 +1,93 @@
+{
+  "_how": "The CHOSEN offer page (/chosen/). Same rule as home.json: paste a PayPal Payment Link into pay_url to turn on checkout; empty pay_url = the button copies a request and opens Instagram DMs. Keep status 'draft' (banner + noindex) until Amanda approves prices and wording.",
+  "status": "draft",
+  "kicker": "The CHOSEN method · Common App essay",
+  "h1": "Your student picked a prompt. Do they know what it's really asking?",
+  "promise": "Every Common App prompt hides one question a college reader wants answered. The CHOSEN method shows your student how to find it, then how to write the essay a reader fights for.",
+  "steps": [
+    {"l": "C", "name": "Circle the keywords", "line": "The 3 or 4 words the prompt can't live without."},
+    {"l": "H", "name": "Hunt the landmines", "line": "The OR that means pick one. The second question most students skip."},
+    {"l": "O", "name": "Opt out of the easy no's", "line": "Cross off the prompts that don't fit your story, fast."},
+    {"l": "S", "name": "Spark", "line": "An opening that makes a reader sit up and lean in."},
+    {"l": "E", "name": "Evidence", "line": "The lines a reader writes down so they can fight for you."},
+    {"l": "N", "name": "Next", "line": "Why this matters in college, not just in high school."}
+  ],
+  "tiers": [
+    {
+      "id": "submit-ready",
+      "style": "anchor",
+      "tag": "Most support",
+      "name": "Submit-ready",
+      "price": 349,
+      "pay_url": "https://www.paypal.com/ncp/payment/RVTS555XEJNMS",
+      "line": "For families who want a reader in their corner all the way to submit.",
+      "items": [
+        "Everything in Write it with me",
+        "Activities list read, so the essay and activities tell one story",
+        "Revision Check on the revised essay, to confirm the fixes landed",
+        "Your questions answered by DM until you submit, including what goes in Additional Information"
+      ],
+      "fine": "Bought separately: $307 in reads, plus the kit",
+      "label": "Book Submit-ready"
+    },
+    {
+      "id": "write-with-me",
+      "style": "pick",
+      "tag": "My pick for most students",
+      "name": "Write it with me",
+      "price": 149,
+      "pay_url": "https://www.paypal.com/ncp/payment/WV2P83ATFME92",
+      "line": "Your student writes with the CHOSEN Kit. Then I read the draft the way a college reader will.",
+      "items": [
+        "The full CHOSEN Kit, included",
+        "My read of the draft: what to keep, the top 3 fixes ranked, and my favorite line",
+        "One question answered by DM before they start writing: which prompt fits their story"
+      ],
+      "fine": "Back in 5 business days or less",
+      "label": "Book Write it with me"
+    },
+    {
+      "id": "kit",
+      "style": "diy",
+      "tag": "",
+      "name": "The CHOSEN Kit",
+      "price": 29,
+      "pay_url": "",
+      "line": "Do it yourself, step by step, on your phone.",
+      "items": [],
+      "fine": "Book a read later and your $29 comes off the price.",
+      "label": "Get the kit"
+    }
+  ],
+  "kit": [
+    {"h": "Short videos from me", "items": [
+      "A 1-minute welcome: how to finish the essay in 3 sittings",
+      "6 step videos, 2 to 3 minutes each: I walk through every CHOSEN step on a real prompt"
+    ]},
+    {"h": "All 7 prompts, decoded", "items": [
+      "What each prompt is really asking, and what a reader thinks before reading a word",
+      "The landmines in each prompt, and the 2 traps students fall into most",
+      "3 directions a story could take, and what a strong ending sounds like"
+    ]},
+    {"h": "Tools that work on a phone", "items": [
+      "The Spark, Evidence, Next builder: fill in the boxes, get an outline to paste into Google Docs",
+      "The Spark lab: 8 kinds of opening lines, each shown weak and strong",
+      "The favorite-line finder: spot the one line a reader would write down, and protect it"
+    ]},
+    {"h": "For the December crunch", "items": [
+      "Cut to 650 words without losing the voice",
+      "Just finished UC essays? What changes for the Common App",
+      "Which parts can carry into supplements, and which can't",
+      "A 3-day plan to finish before Jan 1"
+    ]}
+  ],
+  "urgency": "Applying by Jan 1? Send the draft by Fri, Dec 18 so your student has time to revise.",
+  "faq": [
+    {"q": "Who is the kit for?", "a": "Students writing a Common App personal statement who want to do it themselves, with a clear method instead of guessing. A parent or guardian usually pays."},
+    {"q": "Do we need to print anything?", "a": "No. Everything works on a phone, including the videos and the builder."},
+    {"q": "How do we get the kit after paying?", "a": "Right after checkout, PayPal sends you back to a page with the kit link. PayPal also emails a receipt."},
+    {"q": "Can we start with the kit and add a read later?", "a": "Yes. Book any read and your $29 comes off the price. Message me on Instagram with your PayPal receipt."},
+    {"q": "Do you rewrite the essay?", "a": "No. It's feedback only. Every word stays your student's."},
+    {"q": "Can you guarantee my student gets in?", "a": "No, and no one honestly can. What I can do is show your student how a reader will see the essay, and what to fix first."}
+  ]
+}

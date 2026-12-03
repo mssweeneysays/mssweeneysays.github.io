@@ -224,6 +224,18 @@ def main():
     (ROOT / "booked" / "index.html").write_text(env.get_template("booked.html").render(
         home=home, url=BASE + "booked/", base=BASE, build=BUILD))
     print("  booked/")
+    # CHOSEN offer page (data in site/chosen.json; "draft" = banner + noindex until Amanda approves)
+    chosen_f = ROOT / "site" / "chosen.json"
+    if chosen_f.exists():
+        ch = json.loads(chosen_f.read_text())
+        (ROOT / "chosen").mkdir(exist_ok=True)
+        (ROOT / "chosen" / "index.html").write_text(env.get_template("chosen.html").render(
+            home=home, chosen=ch, draft=ch["status"] == "draft", url=BASE + "chosen/", build=BUILD))
+        images.append((og.render(title='Write the essay a reader <span class="hl">fights for</span>', title_size=76,
+                                 sub="The CHOSEN method for the Common App essay",
+                                 note="From a former admissions reader", chip=""),
+                       ROOT / "chosen" / "og.png", (1200, 630)))
+        print(f"  chosen/  ({ch['status']})")
     print(f"  library: {len(listed)} school(s){' (preview: drafts included)' if PREVIEW else ''}")
 
     (ROOT / "favicon.svg").write_text(ICON_SVG)

@@ -1,0 +1,244 @@
+{%- set h = home -%}
+{%- set c = chosen -%}
+{%- macro book(t, cls) -%}
+{%- if t.pay_url -%}
+<a class="{{ cls }}" href="{{ t.pay_url }}" target="_blank" rel="noopener">{{ t.label }} · ${{ t.price }} →</a>
+{%- else -%}
+<a class="{{ cls }}" href="{{ h.dm_url }}" target="_blank" rel="noopener" data-copy="📌 KIT REQUEST: The CHOSEN Kit (${{ t.price }}). Student first name: ___.">{{ t.label }} · ${{ t.price }} →</a>
+{%- endif -%}
+{%- endmacro -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The CHOSEN method · Ms Sweeney Says</title>
+<meta name="description" content="{{ c.promise }}">
+{% if draft %}<meta name="robots" content="noindex, nofollow">{% endif %}
+<link rel="canonical" href="{{ url }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ms Sweeney Says">
+<meta property="og:title" content="The CHOSEN method: write the essay a reader fights for">
+<meta property="og:description" content="{{ c.promise }}">
+<meta property="og:url" content="{{ url }}">
+<meta property="og:image" content="{{ url }}og.png?v={{ build }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ url }}og.png?v={{ build }}">
+<meta name="theme-color" content="#2D6BFF">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/manrope-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* JOB: the CHOSEN offer page. A parent (or a student who sends it to a parent) picks one of 3 ways to start.
+   Order is high to low so $149 reads as the sensible middle; the middle is the only yellow button (the one we want).
+   VOICE: parent register, same as the home page. Same button and color system as the home page. */
+@font-face{font-family:"Manrope";font-weight:500;font-display:swap;src:url(../assets/fonts/manrope-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-weight:700;font-display:swap;src:url(../assets/fonts/manrope-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-weight:800;font-display:swap;src:url(../assets/fonts/manrope-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Caveat";font-weight:700;font-display:swap;src:url(../assets/fonts/caveat-latin-700-normal.woff2) format("woff2")}
+:root{--bg:#F6F2E8;--paper:#FFFDF8;--ink:#06251C;--soft:#4A5D56;--cobalt:#2D6BFF;--yellow:#FFD43B;--jade:#28C97A;--pine:#0B3A2E;--line:#E3DCCB;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Manrope,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0}
+a{color:var(--cobalt)}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:2px;border-radius:6px}
+mark{background:var(--yellow);color:var(--ink);padding:0 .14em;border-radius:5px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.draft{background:var(--yellow);color:var(--ink);font-weight:800;font-size:14px;text-align:center;padding:8px 12px}
+header{background:var(--cobalt);color:#fff;padding:22px 0 26px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 16px}
+.brand{font-weight:800;font-size:17px;color:#fff;text-decoration:none}
+.me{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:14px;line-height:1.25;text-align:right;flex-direction:row-reverse}
+.me img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:3px solid var(--yellow)}
+.me small{font-weight:600;opacity:.9}
+.hk{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--yellow);margin-bottom:8px}
+h1{font-size:clamp(30px,7.4vw,42px);line-height:1.3;font-weight:800;margin:0 0 12px}
+.promise{font-size:17px;max-width:34em;font-weight:600}
+.creds{list-style:none;padding:0;margin:16px 0 18px;display:flex;flex-wrap:wrap;gap:8px}
+.creds li{background:rgba(255,255,255,.16);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:700}
+.hero-book{display:grid;gap:10px}
+.hero-book small{display:block;font-size:14px;font-weight:600;opacity:.95}
+.btn{display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;font:800 16px Manrope,sans-serif;color:var(--ink);background:var(--yellow);border:2px solid var(--ink);box-shadow:0 3px 0 var(--ink);border-radius:14px;min-height:52px;padding:10px 16px;transition:transform .08s,box-shadow .08s;cursor:pointer;width:100%}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.btn.secondary{background:#fff}
+.btn.small{min-height:46px;font-size:15px;margin-top:12px}
+.tlink{display:inline-block;margin-top:12px;font-weight:800;color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+main{padding-bottom:28px}
+section{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px 18px;margin-top:16px}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--cobalt)}
+section h2{font-size:26px;line-height:1.2;font-weight:800;margin-top:6px}
+.lede{margin-top:10px}
+.note{font-family:Caveat,"Bradley Hand",cursive;font-size:25px;line-height:1.1;color:var(--cobalt);margin-top:14px;transform:rotate(-1.5deg)}
+.fine{font-size:14px;color:var(--soft);margin-top:10px}
+/* CHOSEN letters */
+.letters{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px}
+.letters li{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start}
+.letters .l{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--ink);color:var(--yellow);font-weight:800;font-size:22px}
+.letters li:nth-child(n+4) .l{background:var(--cobalt);color:#fff}
+.letters b{display:block}
+.split{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;font-size:14px;font-weight:700}
+.split span{background:var(--bg);border-radius:999px;padding:4px 10px}
+/* tiers */
+.urgent{margin-top:14px;background:#fff;border-left:5px solid var(--yellow);border-radius:4px 12px 12px 4px;padding:10px 12px;font-weight:700;font-size:15px}
+.tiers{display:grid;gap:16px;margin-top:18px}
+.tier{position:relative;border-radius:16px;padding:16px}
+.tier .row{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.tier b{font-size:18px}
+.tier p{margin-top:6px;font-size:16px}
+.tier ul{margin:8px 0 0;padding-left:20px;font-size:15px}
+.tier li{margin-top:4px}
+.amt{font-weight:800;font-size:22px;white-space:nowrap;flex-shrink:0}
+.ribbon{position:absolute;top:-12px;left:14px;background:var(--yellow);color:var(--ink);font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:3px 10px;border:2px solid var(--ink)}
+/* COLOR JOBS: anchor = pine (premium, shown first); pick = white with ink outline + the page's only yellow button; diy = quiet */
+.tier.anchor{background:var(--pine);color:#F6F2E8;padding-top:22px}
+.tier.anchor b{color:#fff}
+.tier.anchor p,.tier.anchor ul{color:#E7EFEA}
+.tier.anchor .fine{color:#B9D3C7}
+.tier.anchor .ribbon{background:#fff;border-color:#fff}
+.tier.anchor .btn{background:#fff;border-color:#000;box-shadow:0 3px 0 #000}
+.tier.pick{background:#fff;border:3px solid var(--ink);box-shadow:0 8px 0 -2px var(--yellow);padding-top:24px}
+.tier.diy{background:var(--bg)}
+/* kit */
+.kitgrid{display:grid;gap:12px;margin-top:16px}
+.kitbox{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.kitbox h3{font-size:18px}
+.kitbox ul{margin:8px 0 0;padding-left:20px;font-size:16px}
+.kitbox li{margin-top:4px}
+/* pay */
+.pay{background:var(--pine);color:#fff;border:0}
+.pay .kicker{color:var(--yellow)}
+.pay ol{margin:14px 0 0;padding-left:22px}
+.pay li{margin-top:8px}
+.pay a{color:#fff;font-weight:800}
+/* faq: every answer visible */
+.faq dt{font-weight:800;margin-top:16px}
+.faq dd{margin:4px 0 0}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%) translateY(140%);background:var(--ink);color:#fff;font-weight:700;font-size:15px;border-radius:14px;padding:12px 16px;max-width:calc(100% - 32px);transition:transform .25s,visibility .25s;z-index:9;visibility:hidden}
+.toast.on{transform:translateX(-50%) translateY(0);visibility:visible}
+footer{padding:8px 0 40px;font-size:14px;color:var(--soft)}
+footer p{margin-top:8px}
+@media(min-width:720px){header{padding:34px 0 36px}.hero-book{grid-template-columns:1fr 1fr}.hero-book small{grid-column:1/-1}.kitgrid{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+{% if draft %}<p class="draft">Draft for Amanda · not public yet</p>{% endif %}
+
+<header>
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="../">Ms <mark>Sweeney</mark> Says</a>
+      <a class="me" href="../#about"><img src="../assets/amanda.jpg" width="56" height="56" alt="Amanda Sweeney"><span>Amanda Sweeney<br><small>@mssweeneysays</small></span></a>
+    </div>
+    <p class="hk">{{ c.kicker }}</p>
+    <h1>{{ c.h1 }}</h1>
+    <p class="promise">{{ c.promise }}</p>
+    <ul class="creds">
+      <li>Former UChicago admissions reader</li>
+      <li>Former AP English teacher</li>
+    </ul>
+    <div class="hero-book">
+      <a class="btn" href="#start">See the 3 ways to start · from ${{ c.tiers[-1].price }} ↓</a>
+      <button class="btn secondary" type="button" id="send-parent">Student? Send this to a parent</button>
+      <small>{{ c.urgency }}</small>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section aria-labelledby="h-method">
+  <p class="kicker">The method</p>
+  <h2 id="h-method"><mark>CHOSEN</mark>, in 6 steps</h2>
+  <p class="lede">The first 3 steps find what the prompt is really asking. The last 3 write the essay that answers it.</p>
+  <ol class="letters">
+  {% for s in c.steps %}
+    <li><span class="l" aria-hidden="true">{{ s.l }}</span><span><b>{{ s.name }}</b>{{ s.line }}</span></li>
+  {% endfor %}
+  </ol>
+  <div class="split"><span>C · H · O = read the prompt like a reader</span><span>S · E · N = write like someone they'll fight for</span></div>
+  <p class="note">Same essay prompts. Different playbook.</p>
+</section>
+
+<section id="start" aria-labelledby="h-start">
+  <p class="kicker">Open now for January deadlines</p>
+  <h2 id="h-start">3 ways to start</h2>
+  <p class="urgent">{{ c.urgency }} A parent or guardian books.</p>
+  <div class="tiers">
+  {% for t in c.tiers %}
+    <div class="tier {{ t.style }}">
+      {% if t.tag %}<span class="ribbon">{{ t.tag }}</span>{% endif %}
+      <div class="row"><b>{{ t.name }}</b><span class="amt">${{ t.price }}</span></div>
+      <p>{{ t.line }}</p>
+      {% if t["items"] %}<ul>{% for i in t["items"] %}<li>{{ i }}</li>{% endfor %}</ul>{% endif %}
+      {% if t.fine %}<p class="fine">{{ t.fine }}</p>{% endif %}
+      {% if t.style == "pick" %}{{ book(t, "btn small") }}{% elif t.style == "anchor" %}{{ book(t, "btn secondary small") }}{% else %}{{ book(t, "tlink") }}{% endif %}
+    </div>
+  {% endfor %}
+  </div>
+  <p class="fine">Not sure which one? <a href="{{ h.dm_url }}" target="_blank" rel="noopener">Message me on Instagram</a> and I'll tell you honestly. Checkout is through PayPal, no account needed. <a href="#pay">What to expect ↓</a></p>
+</section>
+
+<section aria-labelledby="h-kit">
+  <p class="kicker">Inside the CHOSEN Kit</p>
+  <h2 id="h-kit">Everything your student needs to write it, on their phone</h2>
+  <p class="lede">Nothing to print. Included in every option above.</p>
+  <div class="kitgrid">
+  {% for k in c.kit %}
+    <div class="kitbox">
+      <h3>{{ k.h }}</h3>
+      <ul>{% for i in k["items"] %}<li>{{ i }}</li>{% endfor %}</ul>
+    </div>
+  {% endfor %}
+  </div>
+  <p class="fine">It's the same method I use in every essay read.</p>
+</section>
+
+<section id="pay" class="pay" aria-labelledby="h-pay">
+  <p class="kicker">Before you tap a button</p>
+  <h2 id="h-pay">What to expect at checkout</h2>
+  <ol>
+    <li>You'll go to <b>PayPal's secure checkout page</b>. The web address starts with <b>paypal.com</b>.</li>
+    <li><b>No PayPal account? You don't need one.</b> Choose <b>Pay with Debit or Credit Card</b>.</li>
+    <li>You'll see the <b>Ms Sweeney Says</b> logo, and the item matches what you picked.</li>
+    <li>PayPal emails your receipt right away. Then you'll land on a page with your one next step.</li>
+  </ol>
+</section>
+
+<section class="faq" aria-labelledby="h-faq">
+  <p class="kicker">Good questions</p>
+  <h2 id="h-faq">Before you start</h2>
+  <dl>
+  {% for q in c.faq %}
+    <dt>{{ q.q }}</dt>
+    <dd>{{ q.a }}</dd>
+  {% endfor %}
+  </dl>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p><b>Ms Sweeney Says</b> · Amanda Sweeney · <a href="mailto:{{ h.email }}">{{ h.email }}</a> · <a href="https://www.instagram.com/mssweeneysays/" target="_blank" rel="noopener">@mssweeneysays on Instagram</a> · <a href="../">All essay reads</a></p>
+  <p>Feedback only. I don't write or rewrite essays, and no one can honestly guarantee an admission.</p>
+</footer>
+
+<script>
+(()=>{const toast=document.createElement("div");toast.className="toast";toast.setAttribute("role","status");document.body.appendChild(toast);
+let tm;const say=m=>{toast.textContent=m;toast.classList.add("on");clearTimeout(tm);tm=setTimeout(()=>toast.classList.remove("on"),6000)};
+document.addEventListener("click",e=>{const a=e.target.closest("a[data-copy]");if(!a||!a.dataset.copy)return;
+ let p;try{p=navigator.clipboard&&navigator.clipboard.writeText(a.dataset.copy)}catch(_){}
+ if(p&&p.then)p.then(()=>say("Copied! In my Instagram DMs, press and hold, then tap Paste."),()=>say("Opening my DMs. Tell me you'd like the kit."));
+ else say("Opening my DMs. Tell me you'd like the kit.");});
+const b=document.getElementById("send-parent");
+b.addEventListener("click",async()=>{const url="{{ url }}",text="Can you look at this? It's the essay method from Ms Sweeney (former admissions reader). I'd like to use it for my Common App essay.";
+ if(navigator.share){try{await navigator.share({title:"The CHOSEN method",text,url});return}catch(_){return}}
+ try{await navigator.clipboard.writeText(text+" "+url);say("Link copied. Paste it in a text to your parent.")}catch(_){location.href="sms:?&body="+encodeURIComponent(text+" "+url)}});})();
+</script>
+</body>
+</html>
