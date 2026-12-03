@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>You're booked! · Ms Sweeney Says</title>
+<meta name="description" content="You're booked with Ms Sweeney Says. Next: share the essay's Google Doc so the read can start.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://mssweeneysays.github.io/booked/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ms Sweeney Says">
+<meta property="og:title" content="You're booked with Ms Sweeney Says">
+<meta property="og:description" content="Next step: share the essay's Google Doc so the read can start.">
+<meta property="og:url" content="https://mssweeneysays.github.io/booked/">
+<meta property="og:image" content="https://mssweeneysays.github.io/og.png?v=202612031441">
+<meta name="theme-color" content="#2D6BFF">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/manrope-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* JOB: PayPal sends every buyer here after paying. One action matters: get the essay's Google Doc shared with me.
+   Parents usually pay, students usually own the Doc, so the page hands the step to whoever has the Doc.
+   VOICE: warm thank-you up top, then parent register (frank, practical). One margin note in Amanda's handwriting.
+   Not a dead end: share the Doc -> (parent) send it to the student -> know what happens next -> free guide while waiting -> DM. */
+@font-face{font-family:"Manrope";font-weight:500;font-display:swap;src:url(../assets/fonts/manrope-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-weight:700;font-display:swap;src:url(../assets/fonts/manrope-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-weight:800;font-display:swap;src:url(../assets/fonts/manrope-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Caveat";font-weight:700;font-display:swap;src:url(../assets/fonts/caveat-latin-700-normal.woff2) format("woff2")}
+:root{--bg:#F6F2E8;--paper:#FFFDF8;--ink:#06251C;--soft:#4A5D56;--cobalt:#2D6BFF;--yellow:#FFD43B;--jade:#28C97A;--pine:#0B3A2E;--line:#E3DCCB;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Manrope,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0}
+a{color:var(--cobalt)}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:2px;border-radius:6px}
+mark{background:var(--yellow);color:var(--ink);padding:0 .14em;border-radius:5px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+
+/* header */
+header{background:var(--cobalt);color:#fff;padding:22px 0 30px;position:relative;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 22px}
+.brand{font-weight:800;font-size:17px;color:#fff;text-decoration:none}
+.hero{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}
+.hero img{width:92px;height:92px;border-radius:50%;object-fit:cover;border:4px solid var(--yellow)}
+h1{font-size:clamp(36px,9vw,50px);line-height:1.25;font-weight:800}
+.thanks{font-size:18px;font-weight:600;margin-top:12px;max-width:32em}
+.sig{font-family:Caveat,"Bradley Hand",cursive;font-size:28px;line-height:1.1;color:var(--yellow);margin-top:14px;transform:rotate(-2deg);transform-origin:left}
+.receipt{margin-top:18px;background:rgba(255,255,255,.16);border-radius:14px;padding:10px 14px;font-size:15px;font-weight:600}
+/* doodles: a little celebration, drawn not animated */
+.spark{position:absolute;pointer-events:none;opacity:.9}
+
+/* buttons: same system as the home page */
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;text-align:center;text-decoration:none;font:800 16px Manrope,sans-serif;color:var(--ink);background:var(--yellow);border:2px solid var(--ink);box-shadow:0 3px 0 var(--ink);border-radius:14px;min-height:52px;padding:10px 16px;cursor:pointer;width:100%;transition:transform .08s,box-shadow .08s}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.btn.secondary{background:#fff}
+.btn.done{background:#E6F8EE}
+.tlink{display:inline-block;margin-top:12px;font-weight:800;color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+
+main{padding-bottom:28px}
+section{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px 18px;margin-top:16px}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--cobalt)}
+section h2{font-size:26px;line-height:1.2;font-weight:800;margin-top:6px}
+.lede{margin-top:10px}
+.fine{font-size:14px;color:var(--soft);margin-top:10px}
+.note{font-family:Caveat,"Bradley Hand",cursive;font-size:25px;line-height:1.15;color:var(--cobalt);margin-top:14px;transform:rotate(-1.5deg)}
+
+/* the one action */
+.next{border:3px solid var(--ink);box-shadow:0 6px 0 var(--ink);margin-top:-14px;position:relative}
+.next .kicker{color:var(--ink);background:var(--yellow);display:inline-block;border-radius:999px;padding:3px 10px}
+.steps{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:18px;counter-reset:s}
+.steps>li{display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:start}
+.steps>li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800}
+.steps b{display:block}
+.steps .btn{margin-top:10px}
+.email{font-weight:800;word-break:break-all}
+.how{margin:8px 0 0;padding-left:20px;font-size:16px}
+.how li{margin-top:4px}
+.paste{margin-top:10px;background:#fff;border:2px dashed var(--line);border-radius:12px;padding:12px 14px;font-size:15px;white-space:pre-line;font-family:inherit}
+.done-line{margin-top:18px;background:#E6F8EE;border-radius:12px;padding:12px 14px;font-weight:700}
+
+/* who */
+.who{display:grid;gap:12px;margin-top:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
+.card h3{font-size:19px;line-height:1.3}
+.card p{margin-top:6px}
+.card .btn{margin-top:12px}
+
+/* timeline */
+.time{list-style:none;padding:0;margin:16px 0 0;position:relative}
+.time li{position:relative;padding:0 0 16px 30px}
+.time li::before{content:"";position:absolute;left:6px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--cobalt);box-shadow:0 0 0 4px #DCE6FF}
+.time li::after{content:"";position:absolute;left:12px;top:24px;bottom:0;width:2px;background:#DCE6FF}
+.time li:last-child{padding-bottom:0}
+.time li:last-child::after{display:none}
+.time li:last-child::before{background:var(--jade);box-shadow:0 0 0 4px #D5F5E5}
+.time b{display:block}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;font-size:14px;font-weight:700}
+.legend span{background:var(--bg);border-radius:999px;padding:4px 10px}
+
+/* tip */
+.tip{background:var(--pine);color:#F6F2E8;border:0}
+.tip .kicker{color:var(--yellow)}
+.tip h2{color:#fff}
+.tip .note{color:var(--yellow)}
+.tip .btn{margin-top:16px}
+
+.help{text-align:left}
+footer{padding:8px 0 40px;font-size:14px;color:var(--soft)}
+footer p{margin-top:8px}
+.ps{font-family:Caveat,"Bradley Hand",cursive;font-size:22px;color:var(--ink);margin-top:4px}
+
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%) translateY(160%);background:var(--ink);color:#fff;font-weight:700;font-size:15px;border-radius:14px;padding:12px 16px;max-width:calc(100% - 32px);box-shadow:0 10px 24px -10px rgba(0,0,0,.6);transition:transform .25s,visibility .25s;z-index:9;visibility:hidden}
+.toast.on{transform:translateX(-50%) translateY(0);visibility:visible}
+
+@media(min-width:720px){
+  header{padding:34px 0 40px}
+  .hero img{width:120px;height:120px}
+  .who{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <svg class="spark" style="top:18px;right:34%;width:34px" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4v10M20 26v10M4 20h10M26 20h10" stroke="#FFD43B" stroke-width="4" stroke-linecap="round"/></svg>
+  <svg class="spark" style="bottom:20px;right:8%;width:46px" viewBox="0 0 60 24" aria-hidden="true"><path d="M3 18c8-12 14-12 18 0s10 12 18 0 12-12 18 0" fill="none" stroke="#28C97A" stroke-width="4" stroke-linecap="round"/></svg>
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="../">Ms <mark>Sweeney</mark> Says</a>
+    </div>
+    <div class="hero">
+      <div>
+        <h1>You're <mark>booked!</mark></h1>
+      </div>
+      <img src="../assets/amanda.jpg" width="120" height="120" alt="Amanda Sweeney smiling">
+    </div>
+    <p class="thanks">Thank you for trusting me with this essay. I take that seriously. There's one thing left to do, and then it's my turn.</p>
+    <p class="sig">Can't wait to read it! ~ Ms Sweeney</p>
+    <p class="receipt">🧾 PayPal just emailed your receipt. That email is real. Keep it as your proof of purchase.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section class="next" id="share" aria-labelledby="h-share">
+  <p class="kicker">Next step · about 2 minutes</p>
+  <h2 id="h-share">Share the essay's Google Doc with me</h2>
+  <p class="lede">Whoever has the Doc does this part. Usually that's the student.</p>
+  <ol class="steps">
+    <li><span><b>Copy my email</b><span class="email">MsSweeneySays@gmail.com</span>
+      <button type="button" class="btn" data-copy="MsSweeneySays@gmail.com" data-done="Email copied ✓">Copy my email</button></span></li>
+    <li><span><b>Open the Doc and tap Share</b>
+      <ul class="how">
+        <li>Paste my email.</li>
+        <li>Change <b style="display:inline">Editor</b> to <b style="display:inline">Commenter</b>, so I can comment but never change a word.</li>
+        <li>Tap Send.</li>
+      </ul></span></li>
+    <li><span><b>Paste this at the very top of the Doc</b>
+      <div class="paste" id="header-text">For Ms Sweeney
+Student's first name:
+What we booked:
+Top schools:
+Intended major:
+Deadline:</div>
+      <button type="button" class="btn secondary" data-copy-from="header-text" data-done="Copied ✓ Now paste it at the top">Copy these lines</button></span></li>
+  </ol>
+  <p class="done-line">That's it. I'll let you know when the Doc arrives, and your 5 business days start then.</p>
+</section>
+
+<section aria-labelledby="h-who">
+  <p class="kicker">Who's reading this?</p>
+  <h2 id="h-who">Parent or student, here's your part</h2>
+  <div class="who">
+    <div class="card">
+      <h3>👋 I'm the parent</h3>
+      <p>Your student probably has the Doc. Send them this page, and they can share it in 2 minutes.</p>
+      <button type="button" class="btn" id="send-student">Send this page to my student</button>
+      <p class="fine">After that, you're done. The feedback goes to your student, in their own Doc, from someone who isn't their parent. You get to stay the parent.</p>
+    </div>
+    <div class="card">
+      <h3>✏️ I'm the student</h3>
+      <p>This part's yours. Share the Doc yourself using the 3 steps above. Your Doc, your words, your version history.</p>
+      <a class="tlink" href="#share">Back to the 3 steps ↑</a>
+      <p class="fine">Work in the original Doc, not a copy. Its version history shows every change you make, which is your record that the essay is yours.</p>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="h-next">
+  <p class="kicker">What happens next</p>
+  <h2 id="h-next">No guessing. Here's the plan.</h2>
+  <ol class="time">
+    <li><b>The Doc arrives</b>I'll let you know I have it. Your 5 business days start now.</li>
+    <li><b>I read it like an admissions reader would</b>Once, start to finish, looking for proof of who your student is. Then I go back with a pen.</li>
+    <li><b>Comments land in the Doc</b>Ranked, so your student knows what to fix first, with a time estimate on each one.
+      <div class="legend"><span>✅ working</span><span>🔧 fix</span><span>✏️ polish</span><span>❓ question</span></div></li>
+    <li><b>Your student revises in their own words</b>I never rewrite. If you booked a Revision Check, share the revised draft in the same Doc and tell me it's ready.</li>
+  </ol>
+</section>
+
+<section class="tip" aria-labelledby="h-tip">
+  <p class="kicker">A free tip while you wait</p>
+  <h2 id="h-tip">Once you share the Doc, stop editing it.</h2>
+  <p class="lede">My comments attach to exact sentences. If the draft keeps changing, my notes end up pointing at words that aren't there anymore. Had a new idea? Put it in your phone's notes app. You'll use it when you revise.</p>
+  <p class="lede">Want something useful to do? Read my free 10-point check. It's what a reader notices first, so the feedback will make sense faster. Read it, take notes, but leave the Doc alone.</p>
+  <a class="btn" href="../commonapp/">Read the free 10-point check →</a>
+  <p class="note">The best revisions start with fresh eyes. Give yours a break!</p>
+</section>
+
+<section class="help" aria-labelledby="h-help">
+  <p class="kicker">Questions?</p>
+  <h2 id="h-help">A real person answers: me</h2>
+  <p class="lede">Doc won't share? Booked the wrong read? Want to add a second essay? Message me on Instagram and I'll sort it out.</p>
+  <a class="btn secondary" style="margin-top:14px" href="https://ig.me/m/mssweeneysays" target="_blank" rel="noopener">Message me on Instagram →</a>
+  <p class="fine">Or email <a href="mailto:MsSweeneySays@gmail.com">MsSweeneySays@gmail.com</a>.</p>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p class="ps">P.S. Hamilton, my pomsky, is officially on guard duty for your Doc. 🐺</p>
+  <p><b>Ms Sweeney Says</b> · Amanda Sweeney · <a href="../">mssweeneysays.github.io</a> · <a href="https://www.instagram.com/mssweeneysays/" target="_blank" rel="noopener">@mssweeneysays</a></p>
+  <p>Feedback only. I don't write or rewrite essays, and no one can honestly guarantee an admission.</p>
+</footer>
+
+<script>
+(()=>{const toast=document.createElement("div");toast.className="toast";toast.setAttribute("role","status");document.body.appendChild(toast);
+let tm;const say=m=>{toast.textContent=m;toast.classList.add("on");clearTimeout(tm);tm=setTimeout(()=>toast.classList.remove("on"),4000)};
+async function copy(t){try{await navigator.clipboard.writeText(t);return true}catch(_){
+  const a=document.createElement("textarea");a.value=t;a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();
+  let ok=false;try{ok=document.execCommand("copy")}catch(_){}a.remove();return ok}}
+document.querySelectorAll("[data-copy],[data-copy-from]").forEach(b=>b.addEventListener("click",async()=>{
+  const t=b.dataset.copy||document.getElementById(b.dataset.copyFrom).innerText.trim();
+  if(await copy(t)){const old=b.textContent;b.textContent=b.dataset.done;b.classList.add("done");say(b.dataset.done);
+    setTimeout(()=>{b.textContent=old;b.classList.remove("done")},3000)}
+  else say("Press and hold the text to copy it.")}));
+// Parent -> student hand-off: the phone's share sheet (Messages, WhatsApp...), else a text message, else copy.
+const msg="I booked your essay read with Ms Sweeney! 🎉 Next step is yours (2 min): share your essay's Google Doc with MsSweeneySays@gmail.com as a Commenter. Steps here:";
+const url="https://mssweeneysays.github.io/booked/";
+document.getElementById("send-student").addEventListener("click",async()=>{
+  if(navigator.share){try{await navigator.share({text:msg,url});return}catch(err){if(err.name==="AbortError")return}}
+  if(/iPhone|iPad|Android/i.test(navigator.userAgent)){location.href="sms:?&body="+encodeURIComponent(msg+" "+url);return}
+  if(await copy(msg+" "+url))say("Copied! Paste it in a text to your student.");else say("Send your student this link: "+url)});
+})();
+</script>
+</body>
+</html>

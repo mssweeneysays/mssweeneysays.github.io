@@ -219,6 +219,11 @@ def main():
                              sub="Common App, supplement and scholarship essay reads",
                              note="Feedback only. Every word stays your student's.", chip=""),
                    ROOT / "og.png", (1200, 630)))
+    # "You're booked!" page: where every PayPal checkout link returns after payment (noindex, no own og image)
+    (ROOT / "booked").mkdir(exist_ok=True)
+    (ROOT / "booked" / "index.html").write_text(env.get_template("booked.html").render(
+        home=home, url=BASE + "booked/", base=BASE, build=BUILD))
+    print("  booked/")
     print(f"  library: {len(listed)} school(s){' (preview: drafts included)' if PREVIEW else ''}")
 
     (ROOT / "favicon.svg").write_text(ICON_SVG)
