@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSS Profile down? Who to email at 25 top schools</title>
+<meta name="description" content="The College Board hack took the CSS Profile offline. Direct financial aid contacts for the 25 most-applied-to schools that require it, plus what to say and what never to put in an email.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ms Sweeney Says">
+<meta property="og:title" content="CSS Profile down? Who to email at 25 top schools">
+<meta property="og:description" content="Direct financial aid contacts, what to say, and what never to put in an email.">
+<meta property="og:url" content="https://mssweeneysays.github.io/financial-aid-contacts/">
+<meta property="og:image" content="https://mssweeneysays.github.io/financial-aid-contacts/og.png?v=2026-12-03">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CSS Profile down? Here's who to email at 25 top schools.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: older sister, calm, no doom. Every section ends in something to do.
+   IDEA: a phone book you can trust, with a safety label on the cover.
+   LAYOUT: one column; cobalt header, status box, do/don't cards, search + zebra-striped contact list, email template, sources. */
+
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f1e6,#0c1f1c);--paper:light-dark(#fffdf7,#13302b);--ink:light-dark(#0e3b34,#eef3ef);--soft:light-dark(#4b6660,#a9c2bb);
+--cobalt:#2457f5;--link:light-dark(#2457f5,#8fb0ff);--yellow:#ffd43b;--jade:light-dark(#11a877,#36d39c);--coral:light-dark(#e2504d,#ff7d78);--line:light-dark(#e3dccb,#24443e);
+--stripe:light-dark(#eef3ff,#183a35)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:960px;margin:0 auto;padding:0 max(4vw,16px)}
+.narrow{max-width:720px}
+header{background:var(--cobalt);color:#fff;padding:28px 0 30px}
+.brand{font-weight:800;font-size:15px;margin:0 0 14px}
+.brand mark{background:var(--yellow);color:#0b2a26;padding:0 5px;border-radius:3px}
+h1{font-size:clamp(30px,6.5vw,44px);line-height:1.4;margin:0 0 14px;text-wrap:balance}
+h1 mark{background:var(--yellow);color:#0b2a26;padding:0 .14em;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.promise{font-size:17px;margin:0 0 20px;max-width:36em}
+.btn{font:700 15px Manrope,sans-serif;border:0;border-radius:999px;min-height:44px;padding:0 18px;cursor:pointer;background:var(--yellow);color:#0b2a26;box-shadow:0 3px 0 #0b2a26}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 #0b2a26}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+section{padding:32px 0 8px}
+h2{font-size:26px;line-height:1.15;margin:0 0 6px}
+.sub{color:var(--soft);margin:0 0 18px}
+.hand{font-family:Caveat,cursive;font-size:22px;line-height:1.1;color:var(--link)}
+.status{background:var(--paper);border:2px dashed var(--cobalt);border-radius:14px;padding:16px 18px}
+.status p{margin:0 0 8px}.status p:last-child{margin:0}
+.status .when{font-size:13px;font-weight:800;color:var(--soft);text-transform:uppercase;letter-spacing:.06em}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:640px){.pair{grid-template-columns:minmax(0,1fr)}}
+.card{border-radius:14px;padding:18px;color:#0b2a26}
+.card.do{background:#c9f2e1}.card.dont{background:#ffd9d6}
+.card .tag{font-weight:800;font-size:14px;margin:0}
+.card h3{font-size:21px;line-height:1.25;margin:4px 0 8px}
+.card ul{margin:0;padding-left:20px}
+.card li{margin-bottom:6px;font-size:15px}
+.find{display:flex;gap:10px;align-items:center;margin:0 0 12px}
+.find input{flex:1;font:600 16px Manrope,sans-serif;color:var(--ink);background:var(--paper);border:2px solid var(--line);border-radius:999px;min-height:46px;padding:0 18px}
+.find small{color:var(--soft);font-weight:700;white-space:nowrap}
+.list{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 10px 24px -18px rgba(0,0,0,.45)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+thead th{text-align:left;font-size:13px;color:var(--soft);padding:12px 12px;border-bottom:2px solid var(--line);background:var(--paper);position:sticky;top:0}
+tbody td{padding:12px 12px;vertical-align:top;border-bottom:1px solid var(--line)}
+tbody tr.z td{background:var(--stripe)}
+tbody tr:last-child td{border-bottom:0}
+td.rk{width:44px;font-weight:800;color:var(--soft);text-align:center}
+td.sc b{display:block;font-size:16px}
+td.sc small{display:block;color:var(--soft);font-size:13px}
+td.sc small a{color:var(--link);font-weight:700}
+.em{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.em a{color:var(--link);font-weight:700;white-space:nowrap;text-decoration:none}
+@media(max-width:720px){.em a{white-space:normal;overflow-wrap:anywhere}}
+.em a:hover{text-decoration:underline}
+.copy{font:800 12px Manrope,sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;min-height:32px;padding:0 10px;cursor:pointer}
+.form{display:inline-block;font-weight:800;font-size:13px;background:#ffd9d6;color:#0b2a26;border-radius:4px;padding:1px 6px}
+td.ph a{color:var(--ink);font-weight:700;white-space:nowrap;text-decoration:none}
+td.nt{color:var(--soft);font-size:14px}
+td.nt a{color:var(--link);font-weight:700}
+.none{padding:18px;color:var(--soft);display:none}
+@media(max-width:720px){
+ thead{display:none}
+ table,tbody,tr,td{display:block;width:100%}
+ tbody tr{padding:14px 16px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:34px minmax(0,1fr);column-gap:8px}
+ tbody tr:last-child{border-bottom:0}
+ tbody tr.z{background:var(--stripe)}
+ tbody tr.z td{background:transparent}
+ tbody td{padding:0 0 6px;border:0}
+ td.rk{grid-row:span 4;text-align:left;padding-top:2px}
+}
+.tpl{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px;white-space:pre-wrap;font-size:15px;margin:0 0 12px}
+.label{font-size:13px;color:var(--soft);margin-top:10px}
+.src{font-size:14px;color:var(--soft);padding-left:18px}
+.src li{margin-bottom:6px}
+.src a{color:inherit;overflow-wrap:anywhere}
+footer{padding:28px 0 48px;font-size:15px}
+footer a{color:var(--link);font-weight:700}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#0b2a26;color:#fff;padding:10px 16px;border-radius:999px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+/* Highlights must never overlap the line above or below. */
+:is(h1,h2,h3):has(mark){line-height:1.4!important}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap narrow">
+    <p class="brand">Ms <mark>Sweeney</mark> Says</p>
+    <h1>The CSS Profile is down. <mark>Here's who to email.</mark></h1>
+    <p class="promise">The College Board hack took the CSS Profile offline right at aid deadlines. Here are the direct financial aid contacts for the 25 most-applied-to schools that require it, plus what to say and what never to put in an email.</p>
+    <button class="btn" id="share" type="button">Share this page</button>
+  </div>
+</header>
+
+<main>
+<section class="wrap narrow">
+  <div class="status">
+    <p class="when">Status as of College Board's Dec 2, 2026 update</p>
+    <p>Hackers got into the College Board systems used to make new accounts and submit the CSS Profile. Some names and email addresses were exposed, and some passwords were reset. <b>The CSS Profile is offline, with no restore date yet.</b></p>
+    <p>College Board says it asked every CSS Profile school to be flexible. It has <b>not</b> said deadlines are extended. Each school decides, so ask your schools directly.</p>
+  </div>
+</section>
+
+<section class="wrap narrow">
+  <h2>Stay safe first</h2>
+  <p class="sub">Hackers now have names and emails. Expect fake "financial aid" messages.</p>
+  <div class="pair">
+    <div class="card do">
+      <p class="tag">Do</p>
+      <h3>Find the address yourself.</h3>
+      <ul>
+        <li>Use this list or the school's own .edu website.</li>
+        <li>Upload documents through the school's secure portal.</li>
+        <li>File your FAFSA on time. It's a separate federal form.</li>
+      </ul>
+    </div>
+    <div class="card dont">
+      <p class="tag">Don't</p>
+      <h3>Never email your SSN, tax returns or bank info.</h3>
+      <ul>
+        <li>Don't answer a surprise email or text that rushes you.</li>
+        <li>College Board says real reset emails send you to CollegeBoard.org.</li>
+        <li>It will never ask for your old password or your SSN.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>The 25 schools</h2>
+  <p class="sub">Ranked by how many students applied. Every contact was checked on the school's own website on Dec 3, 2026.</p>
+  <div class="find">
+    <input id="q" type="search" placeholder="Search a school" aria-label="Search a school" autocomplete="off">
+    <small id="shown">25 schools</small>
+  </div>
+  <div class="list">
+    <table>
+      <thead><tr><th>#</th><th>School</th><th>Financial aid email</th><th>Phone</th><th>Good to know</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <p class="none" id="none">No school matches that. Check the spelling, or try a shorter name.</p>
+  </div>
+</section>
+
+<section class="wrap narrow">
+  <h2>What to write</h2>
+  <p class="sub">Short and clear gets answered fastest. Fill in the brackets, then send.</p>
+  <pre class="tpl" id="tpl">Subject: CSS Profile unavailable – [Student Full Name], [Applicant ID]
+
+Hello,
+
+I'm applying for first-year admission under [Early Decision / Early Action / Regular Decision]. Your financial aid deadline is [date].
+
+The CSS Profile has been unavailable because of the College Board security incident, so I haven't been able to submit it. How can I meet your financial aid requirements on time?
+
+Student: [Full Name]
+Date of birth: [MM/DD/YYYY]
+Applicant ID: [if you have one]
+
+Thank you,
+[Name]</pre>
+  <button class="btn" id="copytpl" type="button">Copy this email</button>
+  <p class="label">Keep a record of every reply: the date, who wrote back, and what they said.</p>
+</section>
+
+<section class="wrap narrow">
+  <h2>Sources</h2>
+  <ol class="src">
+    <li><a href="https://newsroom.collegeboard.org/securityupdate">College Board security incident updates (Nov 27–Dec 2, 2026)</a></li>
+    <li><a href="https://www.collegetransitions.com/blog/most-applied-to-colleges/">College Transitions: 50 most applied-to colleges (Class of 2027 cycle)</a></li>
+    <li><a href="https://stanforddaily.com/2024/02/22/slight-increase-in-stanford-acceptance-rate-for-class-of-2027/">Stanford Daily: Class of 2027 applicant pool</a></li>
+    <li>Each school's own financial aid contact page, linked in the list above.</li>
+  </ol>
+</section>
+</main>
+
+<footer class="wrap narrow">
+  <p><b>Applying somewhere on this list?</b> Find your school's one-page cheat sheet: <a href="https://mssweeneysays.github.io/">mssweeneysays.github.io</a></p>
+  <p>Follow <b>@mssweeneysays</b> so you don't miss what's next. And that's what Ms Sweeney says.</p>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+// [rank, school, email or null, phone or null, note, contact page]
+const S=[
+[1,"New York University","financial.aid@nyu.edu","212-998-4444","Email or phone.","https://www.nyu.edu/footer/contact-us.html"],
+[2,"Northeastern University",null,"617-373-3190","No email. Northeastern turned off its general inboxes in 2023. Use its inquiry form or call.","https://studentfinance.northeastern.edu/contact-us/"],
+[3,"University of Michigan","financial.aid@umich.edu","734-763-6600","Live chat on weekdays, too.","https://finaid.umich.edu/contact-us"],
+[4,"University of Southern California",null,"213-740-4444","No email. USC only answers messages sent through its web form.","https://financialaid.usc.edu/help-contact/"],
+[5,"Boston University","finaid@bu.edu","617-353-2965","Include the student's full name and BU ID if you have one.","https://www.bu.edu/finaid/contact-us"],
+[6,"Cornell University","finaid@cornell.edu","607-255-5145","Won't take documents by email. Use its secure upload.","https://finaid.cornell.edu"],
+[7,"University of Wisconsin–Madison","finaid@finaid.wisc.edu","608-262-3060","The CSS Profile is new here this year, for incoming students.","https://financialaid.wisc.edu"],
+[8,"University of Pennsylvania","sfsmail@pobox.upenn.edu","215-898-1988","Send paperwork through Penn's secure document form, not email.","https://srfs.upenn.edu/contact"],
+[9,"Columbia University","ugrad-finaid@columbia.edu","212-854-3711","For Columbia College and Engineering. Documents go through IDOC.","https://cc-seas.financialaid.columbia.edu/contact/hours"],
+[10,"Harvard College","faoweb@fas.harvard.edu","617-495-1581","This inbox is for applicants. Confirm the phone number on Harvard's contact page.","https://college.harvard.edu/financial-aid/contact-us"],
+[11,"University of Virginia","sfs@virginia.edu","434-982-6000","Email or phone.","https://sfs.virginia.edu"],
+[12,"Stanford University","financialaid@stanford.edu","650-723-3058","Email or phone.","https://financialaid.stanford.edu/contact/index.html"],
+[13,"Georgia Tech","finaid@gatech.edu","404-894-4160","CSS Profile is only for Georgia Tech's own need-based aid. Include a GTID if you have one.","https://www.finaid.gatech.edu/contacting-our-office"],
+[14,"Yale University","undergrad.fa@yale.edu","203-432-2700","Yale's main channel is its online question form. Never email financial documents.","https://finaid.yale.edu/contactus"],
+[15,"Northwestern University","undergradaid@u.northwestern.edu","847-491-7400","Don't email tax forms or SSNs. Use secure upload.","https://undergradaid.northwestern.edu/help/contact.html"],
+[16,"Brown University","financial_aid@brown.edu","401-863-2721","Email or phone.","https://finaid.brown.edu/contact-us"],
+[17,"Duke University","finaid@duke.edu","919-684-6225","Duke prefers its online contact form.","https://financialaid.duke.edu/contact-us/"],
+[18,"Vanderbilt University","finaid@vanderbilt.edu","615-322-3591","Vanderbilt also has a contact form.","https://www.vanderbilt.edu/financialaid/"],
+[19,"Fordham University","financialaid@fordham.edu","718-817-3800","Fordham says email is fastest.","https://fordham.edu/undergraduate-financial-aid/contact-us"],
+[20,"Syracuse University","finmail@syr.edu","315-443-1513","Syracuse also has an email form. No SSNs.","https://financialaid.syr.edu/contact-us"],
+[21,"Johns Hopkins University","fin_aid@jhu.edu",null,"No phone listed. The aid office also takes questions through a web form.","https://sfs.jhu.edu/contact-student-financial-support/"],
+[22,"Boston College","studentservices@bc.edu","800-294-0294","Aid runs through BC's Student Services office.","https://bc.edu/bc-web/offices/student-services/financial-aid/contact.html"],
+[23,"Tufts University","studentservices@tufts.edu","617-627-2000","Student Services answers first, then hands you to an aid counselor.","https://students.tufts.edu/financial-services/about/contacts"],
+[24,"Emory University","finaid@emory.edu","404-727-6039","Email or phone.","https://studentaid.emory.edu/contact/"],
+[25,"Rice University","fina@rice.edu","713-348-4958","Email or phone.","https://financialaid.rice.edu"]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const rows=document.getElementById("rows");
+rows.innerHTML=S.map(([r,n,e,p,note,url])=>'<tr data-n="'+esc(n.toLowerCase())+'">'+
+ '<td class="rk">'+r+'</td>'+
+ '<td class="sc"><b>'+esc(n)+'</b><small><a href="'+esc(url)+'" target="_blank" rel="noopener">Official contact page</a></small></td>'+
+ '<td><div class="em">'+(e?'<a href="mailto:'+esc(e)+'">'+esc(e)+'</a><button class="copy" type="button" data-copy="'+esc(e)+'">Copy</button>':'<span class="form">Web form only</span>')+'</div></td>'+
+ '<td class="ph">'+(p?'<a href="tel:+1'+p.replace(/-/g,"")+'">'+p+'</a>':'<span class="nt">Not listed</span>')+'</td>'+
+ '<td class="nt">'+esc(note)+'</td></tr>').join("");
+const stripe=()=>{let k=0,shown=0;rows.querySelectorAll("tr").forEach(tr=>{if(tr.hidden)return;tr.classList.toggle("z",k++%2===1);shown++});
+ document.getElementById("shown").textContent=shown===1?"1 school":shown+" schools";document.getElementById("none").style.display=shown?"none":"block"};
+stripe();
+document.getElementById("q").addEventListener("input",e=>{const q=e.target.value.trim().toLowerCase();rows.querySelectorAll("tr").forEach(tr=>{tr.hidden=q&&!tr.dataset.n.includes(q)});stripe()});
+const toast=document.getElementById("toast");
+const say=m=>{toast.textContent=m;toast.classList.add("on");setTimeout(()=>toast.classList.remove("on"),2000)};
+const copy=async(t,m)=>{try{await navigator.clipboard.writeText(t);say(m)}catch(err){say("Press and hold to copy")}};
+rows.addEventListener("click",e=>{const b=e.target.closest("[data-copy]");if(b)copy(b.dataset.copy,"Email copied")});
+document.getElementById("copytpl").addEventListener("click",()=>copy(document.getElementById("tpl").textContent,"Email template copied"));
+document.getElementById("share").addEventListener("click",async()=>{
+ const url=location.href.split("#")[0];
+ try{if(navigator.share){await navigator.share({title:"CSS Profile down? Who to email at 25 top schools",url});return}}catch(err){if(err&&err.name==="AbortError")return}
+ copy(url,"Link copied");
+});
+}
+</script>
+</body>
+</html>
