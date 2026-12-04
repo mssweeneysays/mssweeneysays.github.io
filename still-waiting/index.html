@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Still Waiting? Is It Worth the Email? | Ms Sweeney Says</title>
+<meta name="description" content="Still waiting on a college decision? A 3-question test for whether an update email is worth sending, weak vs. strong examples, and a copy-ready template.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ms Sweeney Says">
+<meta property="og:title" content="Still waiting? Is it worth the email?">
+<meta property="og:description" content="A new thing plus a result. The 3-question test, weak vs. strong examples, and the update email template.">
+<meta property="og:url" content="https://mssweeneysays.github.io/still-waiting/">
+<meta property="og:image" content="https://mssweeneysays.github.io/still-waiting/og.png?v=2026-12-04">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Still waiting? Is it worth the email?">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: older sister, frank and warm. IDEA: the test a reader would use on your update.
+   LAYOUT: one phone column; cobalt header, 3-question test, weak vs. strong cards, skip list, template with copy, sources. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f1e6,#0c1f1c);--paper:light-dark(#fffdf7,#13302b);--ink:light-dark(#0e3b34,#eef3ef);--soft:light-dark(#4b6660,#a9c2bb);
+--cobalt:#2457f5;--yellow:#ffd43b;--jade:light-dark(#11a877,#36d39c);--coral:light-dark(#e2504d,#ff7d78);--line:light-dark(#e3dccb,#24443e)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:720px;margin:0 auto;padding:0 max(4vw,16px)}
+header{background:var(--cobalt);color:#fff;padding:28px 0 30px}
+.brand{font-weight:800;font-size:15px;margin:0 0 14px}
+.brand mark,h1 mark{background:var(--yellow);color:#0b2a26;padding:0 .14em;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+h1{font-size:clamp(32px,7vw,46px);line-height:1.4;margin:0 0 14px;text-wrap:balance}
+.promise{font-size:17px;margin:0 0 18px;max-width:34em}
+.btn{display:inline-flex;align-items:center;font:700 15px Manrope,sans-serif;border:0;border-radius:999px;min-height:44px;padding:0 18px;cursor:pointer;background:var(--yellow);color:#0b2a26;box-shadow:0 3px 0 #0b2a26;text-decoration:none}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 #0b2a26}
+button:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+section{padding:32px 0 8px}
+h2{font-size:26px;line-height:1.15;margin:0 0 6px}
+.sub{color:var(--soft);margin:0 0 18px}
+.hand{font-family:Caveat,cursive;font-size:22px;line-height:1.1;color:var(--cobalt)}
+@media(prefers-color-scheme:dark){.hand{color:#8fb0ff}}
+.test{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.test li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center;background:var(--paper);border:2px solid var(--ink);border-radius:14px;padding:12px 14px;font-weight:700;font-size:17px}
+.test b{font-size:26px;color:var(--cobalt);text-align:center}
+.verdict{margin:14px 0 0;font-weight:800;font-size:17px}
+.verdict span{background:#c9f2e1;color:#0b2a26;border-radius:6px;padding:1px 8px}
+.ex{display:grid;gap:12px}
+.row{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:0 10px 24px -18px rgba(0,0,0,.45)}
+.row h3{font-size:15px;margin:0 0 8px;letter-spacing:.03em;text-transform:uppercase;color:var(--soft)}
+.row p{margin:0 0 6px}
+.weak{color:var(--soft)}
+.weak::before{content:"Weak: hold it";display:block;font-size:12px;font-weight:800;color:var(--coral)}
+.strong{font-weight:700}
+.strong::before{content:"Strong: send it";display:block;font-size:12px;font-weight:800;color:var(--jade)}
+.note{font-size:14px;color:var(--soft);margin:10px 0 0}
+.skip{background:#ffd9d6;color:#0b2a26;border-radius:14px;padding:16px 18px}
+.skip ul{margin:0;padding-left:20px}
+.skip li{margin:0 0 6px}
+.mail{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.mail .top{background:light-dark(#f2f6fc,#1b3a35);padding:10px 16px;font-weight:700;font-size:15px}
+.mail .field{padding:10px 16px;border-bottom:1px solid var(--line);font-size:15px}
+.mail .field span{color:var(--soft);margin-right:8px}
+.mail pre{margin:0;padding:16px;white-space:pre-wrap;font:16px/1.6 Arial,Helvetica,sans-serif;color:var(--ink)}
+.mail .act{padding:0 16px 16px}
+.rules{padding-left:22px}
+.rules li{margin:0 0 8px}
+.src{font-size:14px;color:var(--soft);padding-left:18px}
+.src li{margin-bottom:6px}
+.src a{color:inherit;overflow-wrap:anywhere}
+footer{padding:28px 0 48px;font-size:15px}
+footer a{color:var(--cobalt);font-weight:700}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#0b2a26;color:#fff;padding:10px 16px;border-radius:999px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="brand">Ms <mark>Sweeney</mark> Says</p>
+    <h1>Still waiting? <mark>Is it worth the email?</mark></h1>
+    <p class="promise">Don't email admissions to "check in." Send an update only when you have a new thing <b>plus a result</b>. Here's the test, weak vs. strong examples, and the template.</p>
+    <a class="btn" href="#template">Skip to the template ↓</a>
+  </div>
+</header>
+<main class="wrap">
+  <section>
+    <h2>The 3-question test</h2>
+    <p class="sub">Ask these before you write a single word.</p>
+    <ol class="test">
+      <li><b>1</b>Is it new since you applied?</li>
+      <li><b>2</b>Can you say it with a number, a name or a level?</li>
+      <li><b>3</b>Does it connect to your application's story?</li>
+    </ol>
+    <p class="verdict">Yes to 1 and 2? Send it. Yes to all 3? <span>It lands.</span></p>
+  </section>
+
+  <section>
+    <h2>Weak vs. strong</h2>
+    <p class="sub">Same new thing. The result is what makes it worth a reader's time.</p>
+    <div class="ex">
+      <div class="row"><h3>Award or competition</h3><p class="weak">"I competed in DECA."</p><p class="strong">"I placed 3rd of 60 at the state DECA conference."</p></div>
+      <div class="row"><h3>Leadership</h3><p class="weak">"I joined student council."</p><p class="strong">"I was elected treasurer and ran a fundraiser that raised $1,200."</p></div>
+      <div class="row"><h3>Grades</h3><p class="weak">"My grades are good."</p><p class="strong">"Straight A's this semester, including AP Calculus BC."</p></div>
+      <div class="row"><h3>Test score</h3><p class="weak">"I retook the SAT."</p><p class="strong">"My SAT went up 90 points. I sent the new score."</p></div>
+      <div class="row"><h3>Job</h3><p class="weak">"I work at a cafe."</p><p class="strong">"I was promoted to shift lead after 3 months. I train new hires."</p></div>
+      <div class="row"><h3>Project or research</h3><p class="weak">"I'm building an app."</p><p class="strong">"My app launched. 300 students at my school use it."</p></div>
+      <div class="row"><h3>Service</h3><p class="weak">"I volunteer."</p><p class="strong">"I ran a food drive that collected 2,000 pounds for 3 shelters."</p></div>
+      <div class="row"><h3>Program or publication</h3><p class="weak">"I applied to a summer program."</p><p class="strong">"I was accepted to [program name]." Or: "My poem was published in [magazine]."</p></div>
+    </div>
+    <p class="note">These are made-up examples. Use your real result, in your own words.</p>
+  </section>
+
+  <section>
+    <h2>Not worth an email</h2>
+    <div class="skip">
+      <ul>
+        <li>"Any news on my decision?"</li>
+        <li>Joining something with no result yet</li>
+        <li>Participation certificates</li>
+        <li>Resending your essay</li>
+        <li>Extra rec letters the school didn't ask for</li>
+        <li>Weekly updates</li>
+        <li>Updates to the UCs. UC says it doesn't read them.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="template">
+    <h2>The update email</h2>
+    <p class="sub">Fill in the brackets. Keep it this short.</p>
+    <div class="mail">
+      <div class="top">New Message</div>
+      <div class="field"><span>To</span>[Your admissions counselor's email]</div>
+      <div class="field"><span>Subject</span>Application update: [Full name], [Applicant ID]</div>
+<pre id="tpl">Dear [Admissions counselor's name],
+
+I applied [Early Action / Regular Decision] for fall 2027 and wanted to share one update since I submitted.
+
+[The new thing, with the result.]
+
+It connects to [what I wrote about in my application, or what I hope to do at School].
+
+No need to reply. Thank you for reading.
+
+[Full name]
+[High school]
+Applicant ID: [Applicant ID]</pre>
+      <div class="act"><button class="btn" id="copy" type="button">Copy the email</button></div>
+    </div>
+    <h3 style="margin:24px 0 8px">Before you hit send</h3>
+    <ol class="rules">
+      <li><b>Check your portal first.</b> Many schools want updates uploaded there, not emailed.</li>
+      <li><b>One update, one time.</b> Not weekly.</li>
+      <li><b>You send it, not your parent.</b></li>
+      <li><b>Official grades and scores</b> come from your counselor or the testing agency.</li>
+    </ol>
+    <p class="hand">no real news? send nothing. waiting quietly is fine ✓</p>
+  </section>
+
+  <section>
+    <h2>Here's what the data says</h2>
+    <ul class="src">
+      <li>Harvard: new accomplishments and awards, uploaded in the Applicant Portal. <a href="https://college.harvard.edu/resources/faq/how-can-i-add-new-accomplishmentsawardsaccolades-my-submitted-application">college.harvard.edu</a></li>
+      <li>Georgetown: new honors or awards, new leadership positions, or big changes in life circumstances. <a href="https://uadmissions.georgetown.edu/apply/first-year-applicants/after-youve-applied/">uadmissions.georgetown.edu</a></li>
+      <li>Vanderbilt: new leadership positions or awards, through MyAppVU. <a href="https://admissions.vanderbilt.edu/vandybloggers/?p=12509">admissions.vanderbilt.edu</a></li>
+      <li>Michigan: don't send extra documents unless asked. <a href="https://teamdynamix.umich.edu/TDClient/154/Portal/KB/Article/9431/Amending-Admissions-Application-After-Submission">teamdynamix.umich.edu</a></li>
+      <li>UC: see our <a href="../uc-after-submit/">UC after-you-submit checklist</a>.</li>
+    </ul>
+  </section>
+</main>
+<footer class="wrap">
+  <p><b>Parents:</b> send this page to your student. The email should come from them.</p>
+  <p>Follow <b>@mssweeneysays</b> so you don't miss what's next. And that's what Ms Sweeney says.</p>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+{
+const btn=document.getElementById("copy"),toast=document.getElementById("toast");
+const show=m=>{toast.textContent=m;toast.classList.add("on");setTimeout(()=>toast.classList.remove("on"),1800)};
+btn.addEventListener("click",async()=>{
+  const text="Subject: Application update: [Full name], [Applicant ID]\n\n"+document.getElementById("tpl").textContent;
+  try{await navigator.clipboard.writeText(text);show("Copied. Now fill in the brackets.")}
+  catch(e){const r=document.createRange();r.selectNodeContents(document.getElementById("tpl"));const s=getSelection();s.removeAllRanges();s.addRange(r);show("Selected. Tap Copy.")}
+});
+}
+</script>
+</body>
+</html>
