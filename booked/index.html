@@ -12,7 +12,7 @@
 <meta property="og:title" content="You're booked with Ms Sweeney Says">
 <meta property="og:description" content="Next step: share the essay's Google Doc so the read can start.">
 <meta property="og:url" content="https://mssweeneysays.github.io/booked/">
-<meta property="og:image" content="https://mssweeneysays.github.io/og.png?v=202612031445">
+<meta property="og:image" content="https://mssweeneysays.github.io/og.png?v=202612071401">
 <meta name="theme-color" content="#2D6BFF">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
@@ -119,7 +119,15 @@ footer p{margin-top:8px}
   .hero img{width:120px;height:120px}
   .who{grid-template-columns:1fr 1fr}
 }
+/* Why Us Map buyers return to /booked/?for=map: show the Map hand-off, hide the Google Doc steps. */
+.bk-map{display:none!important}
+html.map .bk-map{display:block!important}
+html.map .bk-default{display:none!important}
+.mapgo{border:3px solid var(--ink);box-shadow:0 6px 0 var(--ink);margin-top:-14px;position:relative}
+.mapgo .kicker{color:var(--ink);background:var(--yellow);display:inline-block;border-radius:999px;padding:3px 10px}
+.mapgo ol{margin:14px 0 0;padding-left:22px;display:grid;gap:8px}
 </style>
+<script>if(/[?&]for=map(&|$)/.test(location.search))document.documentElement.classList.add("map")</script>
 </head>
 <body>
 
@@ -132,19 +140,33 @@ footer p{margin-top:8px}
     </div>
     <div class="hero">
       <div>
-        <h1>You're <mark>booked!</mark></h1>
+        <h1 class="bk-default">You're <mark>booked!</mark></h1>
+        <h1 class="bk-map">Your Map is <mark>ready!</mark></h1>
       </div>
       <img src="../assets/amanda.jpg" width="120" height="120" alt="Amanda Sweeney smiling">
     </div>
-    <p class="thanks">Thank you for trusting me with this essay. I can't wait to help your student show a reader who they really are, so they stand out in a stack of thousands. There's one thing left to do, and then it's my turn.</p>
-    <p class="sig">See you in the comments! ~ Ms Sweeney</p>
+    <p class="thanks bk-map">Thank you! Your Why Us Map is one tap away, just below. It walks you through the 7 things a school cares about, one at a time, and every word you write stays yours.</p>
+    <p class="thanks bk-default">Thank you for trusting me with this essay. I can't wait to help your student show a reader who they really are, so they stand out in a stack of thousands. There's one thing left to do, and then it's my turn.</p>
+    <p class="sig bk-default">See you in the comments! ~ Ms Sweeney</p>
     <p class="receipt">🧾 PayPal just emailed your receipt. That email is real. Keep it as your proof of purchase.</p>
   </div>
 </header>
 
 <main class="wrap">
 
-<section class="next" id="share" aria-labelledby="h-share">
+<section class="mapgo bk-map" aria-labelledby="h-map">
+  <p class="kicker">Your Why Us Map</p>
+  <h2 id="h-map">Open it and bookmark it</h2>
+  <a class="btn" style="margin-top:14px" href="../why-us-map/start-78c57e2a/">Open my Why Us Map →</a>
+  <ol>
+    <li><b>Bookmark the page.</b> Your work saves on the phone or computer you use.</li>
+    <li><b>Parent bought it?</b> Text the link to your student, so they work on their own phone.</li>
+    <li><b>Tonight, do thing 1.</b> About 15 minutes.</li>
+  </ol>
+  <p class="fine">Lost the link? Message me on Instagram with your receipt and I'll send it again.</p>
+</section>
+
+<section class="bk-default next" id="share" aria-labelledby="h-share">
   <p class="kicker">Next step · about 2 minutes</p>
   <h2 id="h-share">Share the essay's Google Doc with me</h2>
   <p class="lede">Whoever has the Doc does this part. Usually that's the student.</p>
@@ -169,7 +191,7 @@ Deadline:</div>
   <p class="done-line">That's it. I'll let you know when the Doc arrives, and your 5 business days start then.</p>
 </section>
 
-<section aria-labelledby="h-who">
+<section class="bk-default" aria-labelledby="h-who">
   <p class="kicker">Who's reading this?</p>
   <h2 id="h-who">Parent or student, here's your part</h2>
   <div class="who">
@@ -188,7 +210,7 @@ Deadline:</div>
   </div>
 </section>
 
-<section aria-labelledby="h-next">
+<section class="bk-default" aria-labelledby="h-next">
   <p class="kicker">What happens next</p>
   <h2 id="h-next">No guessing. Here's the plan.</h2>
   <ol class="time">
@@ -200,7 +222,7 @@ Deadline:</div>
   </ol>
 </section>
 
-<section class="tip" aria-labelledby="h-tip">
+<section class="bk-default tip" aria-labelledby="h-tip">
   <p class="kicker">A free tip while you wait</p>
   <h2 id="h-tip">Once you share the Doc, stop editing it.</h2>
   <p class="lede">My comments attach to exact sentences. If the draft keeps changing, my notes end up pointing at words that aren't there anymore. Had a new idea? Put it in your phone's notes app. You'll use it when you revise.</p>

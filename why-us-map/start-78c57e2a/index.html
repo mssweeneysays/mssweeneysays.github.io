@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Why Us Map · Ms Sweeney Says</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Your Why Us Map from Ms Sweeney Says.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ms Sweeney Says">
+<meta property="og:title" content="Your Why Us Map">
+<meta property="og:description" content="The 7 things a school cares about, step by step.">
+<meta property="og:image" content="https://mssweeneysays.github.io/for/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2D6BFF">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/manrope-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* THE PAID $27 WHY US MAP (unlisted; buyers reach it from /booked/?for=map after PayPal).
+   Part 1 mine what you already wrote (once) -> Part 2 the 7 things, per school -> Part 3 chains -> Part 4 check -> head start on 10 schools.
+   Everything saves to this device (localStorage). Nothing is sent anywhere. Videos: fill VIDEOS below when filmed; empty = hidden.
+   Source: claude/hidden-priorities-research-2026-12-07.md + the Hidden Priorities doc (checked Dec 7, 2026). */
+@font-face{font-family:"Manrope";font-weight:500;font-display:swap;src:url(../../assets/fonts/manrope-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-weight:700;font-display:swap;src:url(../../assets/fonts/manrope-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-weight:800;font-display:swap;src:url(../../assets/fonts/manrope-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Caveat";font-weight:700;font-display:swap;src:url(../../assets/fonts/caveat-latin-700-normal.woff2) format("woff2")}
+:root{--bg:#F6F2E8;--paper:#FFFDF8;--ink:#06251C;--soft:#4A5D56;--cobalt:#2D6BFF;--yellow:#FFD43B;--jade:#28C97A;--coral:#FF6B6B;--line:#E3DCCB;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+.wrap{max-width:680px;margin:0 auto;padding:0 16px}
+.draftbar{background:var(--coral);color:#fff;text-align:center;font-weight:700;font-size:14px;padding:8px 12px}
+header{background:var(--cobalt);color:#fff;padding:26px 0 26px}
+.brand{font-weight:800;font-size:15px;margin:0 0 14px}
+.brand mark,h1 mark{background:var(--yellow);color:var(--ink);padding:0 .14em;border-radius:5px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+h1{font-size:clamp(30px,7vw,42px);line-height:1.4;margin:0 0 10px;text-wrap:balance}
+.promise{font-size:17px;margin:0 0 14px;max-width:34em}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.toc a{display:inline-block;background:rgba(255,255,255,.16);color:#fff;text-decoration:none;font-weight:800;font-size:14px;border-radius:999px;padding:8px 12px}
+.btn{font:800 15px Manrope,sans-serif;display:inline-flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;background:var(--yellow);color:var(--ink);box-shadow:0 3px 0 var(--ink);border:2px solid var(--ink);border-radius:999px;min-height:44px;padding:0 18px;cursor:pointer}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.btn.wide{width:100%;border-radius:14px;padding:12px 16px;margin-top:14px}
+.btn.ghost{background:#fff}
+.btn.small{min-height:38px;font-size:14px;padding:0 12px}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+main section{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px 18px;margin-top:16px;scroll-margin-top:84px}
+h2{font-size:25px;line-height:1.2;margin:0 0 6px;text-wrap:balance}
+h3{font-size:18px;margin:0 0 6px}
+.sub{color:var(--soft);margin:0 0 14px}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--cobalt);margin:0 0 4px}
+.hand{font-family:Caveat,"Bradley Hand",cursive;font-size:24px;line-height:1.15;color:var(--cobalt);transform:rotate(-1.2deg);margin:12px 0 0}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;border-radius:6px;padding:2px 7px;vertical-align:2px;background:#EEF3FF;color:var(--cobalt)}
+.tag.review{background:#FFF1C2;color:#7A5B00}
+.fine{font-size:14px;font-weight:600;margin:12px 0 0;color:var(--soft)}
+label,.lab{display:block;font-weight:800;font-size:14px;margin:12px 0 4px}
+input[type=text],input[type=url],input[type=number],textarea,select{width:100%;font:500 16px Manrope,sans-serif;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 12px}
+textarea{min-height:76px;resize:vertical}
+input:focus,textarea:focus,select:focus{border-color:var(--cobalt);outline:none}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:600;font-size:15px;margin:10px 0 0;cursor:pointer}
+.chk input{width:22px;height:22px;flex:none;margin:1px 0 0;accent-color:var(--jade)}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(max-width:480px){.row2{grid-template-columns:1fr}}
+.labels{background:#EEF3FF;border-radius:14px;padding:12px 14px;font-size:15px}
+.labels p{margin:0 0 4px}
+.rules{margin:10px 0 0;padding-left:20px;display:grid;gap:6px;font-size:15.5px}
+.vid{display:inline-flex;align-items:center;gap:8px;margin-top:10px;font-weight:800;font-size:14px;color:var(--cobalt);text-decoration:none;background:#EEF3FF;border-radius:999px;padding:8px 14px}
+/* school bar */
+.sbar{position:sticky;top:0;z-index:5;background:var(--ink);color:#fff;padding:10px 0}
+.sbar .wrap{display:flex;gap:8px;align-items:center}
+.sbar select{flex:1;background:#fff;border-color:#fff;padding:8px 10px;font-weight:800}
+.sbar .btn{flex:none}
+.sbar .lbl{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--yellow);flex:none}
+/* moments */
+.moments{display:grid;gap:12px}
+.mom{background:#fff;border:1px solid var(--line);border-radius:14px;padding:4px 14px 14px}
+.mom .n{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:8px;background:var(--yellow);border:2px solid var(--ink);font-weight:800;font-size:14px;margin:10px 0 0}
+.where{background:#C9F2E1;border-radius:14px;padding:12px 14px;margin:0 0 14px;font-size:15.5px}
+.where ul{margin:6px 0 0;padding-left:20px}
+/* things */
+.thing{border-top:6px solid var(--cobalt)}
+.thing h2 .num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--yellow);border:2px solid var(--ink);font-size:17px;margin-right:8px;vertical-align:3px}
+.time{display:inline-block;font-size:13px;font-weight:800;background:#EEF3FF;color:var(--cobalt);border-radius:999px;padding:3px 10px;margin:0 0 10px}
+.guide{display:grid;gap:10px;margin:0 0 6px}
+.guide>div{border-radius:12px;padding:10px 12px;font-size:15.5px}
+.guide p{margin:2px 0 0}
+.guide ul{margin:4px 0 0;padding-left:20px}
+.g-where{background:#fff;border:1px solid var(--line)}
+.g-look{background:#E6F8EE}
+.g-trap{background:#FFF1E8;border-left:4px solid var(--coral)}
+.g-ex{background:#FFFBEA;border:1px dashed #E7B900}
+.g-ex small{display:block;color:var(--soft);font-weight:700;font-size:12.5px;margin-top:4px}
+.gl{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.search{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.search button{font:700 14px Manrope,sans-serif;background:#F6F2E8;border:1px solid var(--line);border-radius:8px;padding:6px 10px;cursor:pointer;color:var(--ink);text-align:left}
+.search button::after{content:" ⧉";color:var(--soft)}
+.work{background:#F9F6EE;border-radius:14px;padding:4px 14px 14px;margin-top:12px}
+.work .wk{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin:12px 0 0}
+.done-badge{float:right;font-size:12px;font-weight:800;color:#167A49;background:#E6F8EE;border-radius:999px;padding:3px 10px}
+/* chains */
+.chains{display:grid;gap:14px}
+.ch{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:6px 14px 14px}
+.ch .n{font-weight:800;margin:10px 0 0}
+.preview{margin:12px 0 0;background:var(--yellow);border:2px solid var(--ink);border-radius:12px;padding:10px 12px;font-weight:700}
+.preview.empty{background:#fff;border-style:dashed;color:var(--soft);font-weight:600}
+/* check */
+.checks{display:grid;gap:2px}
+.score{background:var(--ink);color:#fff;border:0!important}
+.score .kicker{color:var(--yellow)}
+.score .fine{color:#fff;opacity:.85}
+.tally{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.tally div{background:rgba(255,255,255,.1);border-radius:14px;padding:12px;text-align:center}
+.tally b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.tally span{font-size:13px;font-weight:700;opacity:.9}
+.score .btn{background:var(--yellow)}
+.score .btn.ghost{background:#fff}
+/* head start */
+.hs details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:10px}
+.hs summary{font-weight:800;cursor:pointer}
+.hs summary span{font-weight:600;color:var(--soft);font-size:14px}
+.hs .p{font-size:14.5px;color:var(--soft);margin:8px 0 0}
+.jobs{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
+.jobs li{background:#F9F6EE;border-radius:12px;padding:10px 12px;font-size:15px}
+.jobs li b{display:block}
+.jobs li i{display:block;font-style:normal;color:var(--soft);font-size:14px;margin-top:2px}
+.jobs li em{display:block;font-style:normal;font-weight:700;font-size:14px;margin-top:4px}
+.over{font-size:14px;margin:10px 0 0;padding:8px 10px;background:#FFF1E8;border-radius:10px}
+.note{font-size:14px;margin:8px 0 0;font-weight:700;color:#7A5B00}
+/* next */
+.offer{background:var(--yellow)!important;border:2px solid var(--ink)!important}
+.offer .kicker{color:var(--ink)}
+.offer .btn{background:var(--ink);color:#fff}
+.offer .btn.ghost{background:#fff;color:var(--ink)}
+footer{padding:26px 0 48px;font-size:15px}
+footer a{color:var(--cobalt);font-weight:800}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s;z-index:9;white-space:nowrap}
+.toast.on{opacity:1}
+:is(h1,h2,h3):has(mark){line-height:1.4!important}
+@media print{
+ .draftbar,.sbar,.toc,.btn,.search button::after,footer,.toast,.vid,.offer{display:none!important}
+ body{background:#fff;font-size:12pt}
+ header{background:#fff;color:var(--ink);padding:0}
+ main section{break-inside:avoid-page;border-color:#ccc}
+ textarea,input,select{border:1px solid #999}
+}
+</style>
+</head>
+<body>
+<div class="draftbar">DRAFT for Amanda's review · paid page, unlisted · don't share yet</div>
+<header>
+  <div class="wrap">
+    <p class="brand">Ms <mark>Sweeney</mark> Says</p>
+    <h1>Your Why Us <mark>Map</mark></h1>
+    <p class="promise">Here's exactly how I'd research a Why Us essay, in order. Do Part 1 once. Do Parts 2 to 4 for each school. Everything saves on this device as you type. Bookmark this page.</p>
+    <ul class="toc">
+      <li><a href="#start">Start here</a></li>
+      <li><a href="#mine">1 · Mine</a></li>
+      <li><a href="#t1">2 · The 7 things</a></li>
+      <li><a href="#chains">3 · Chains</a></li>
+      <li><a href="#check">4 · Check</a></li>
+      <li><a href="#headstart">10-school head start</a></li>
+    </ul>
+  </div>
+</header>
+
+<div class="sbar" aria-label="Which school you're working on">
+  <div class="wrap">
+    <span class="lbl">School</span>
+    <select id="school" aria-label="School you're working on"></select>
+    <button type="button" class="btn small" id="add-school">+ Add</button>
+  </div>
+</div>
+
+<main class="wrap">
+
+<section id="start">
+  <p class="kicker">Start here · 3 minutes</p>
+  <h2>The whole idea in 1 sentence</h2>
+  <p>A strong Why Us shows you can help the school do something it's <b>already working on</b>, using something <b>you've already done</b>.</p>
+  <p class="hand">Your life comes first. The school's plans only decide which true story to tell.</p>
+  <ul class="rules">
+    <li><b>Never invent an interest</b> to match a school. If nothing true fits a job, skip that job.</li>
+    <li><b>Use the school's own website</b>: its pages, its plan, its news office. Not blogs or forums.</li>
+    <li><b>Check it this week.</b> Schools change plans. 6 of the 10 schools I studied have a new or departing president.</li>
+    <li><b>One thing per sitting.</b> Thing 1 tonight is a great start.</li>
+  </ul>
+  <div class="labels" style="margin-top:14px">
+    <p><b>Labels you'll see</b></p>
+    <p>🏫 <b>School says</b>: from the school's own pages</p>
+    <p>💭 <b>My read</b>: what I think it means. Never put this in your essay as a fact.</p>
+    <p>⚠️ <b>Check it</b>: confirm on the school's site before you use it</p>
+  </div>
+  <label for="s-name">School you're starting with</label>
+  <input type="text" id="s-name" maxlength="60" placeholder="e.g. Cornell">
+  <div class="row2">
+    <div><label for="s-college">College, school or major inside it</label><input type="text" id="s-college" maxlength="80" placeholder="e.g. Agriculture and Life Sciences"></div>
+    <div><label for="s-due">Deadline (from the Common App)</label><input type="text" id="s-due" maxlength="30" placeholder="e.g. Jan 2"></div>
+  </div>
+  <p class="fine">Applying to one of the 10 schools in the <a href="#headstart">head start</a>? Tap "Use this school" there and it fills in for you.</p>
+  <span class="vidslot" data-v="intro"></span>
+</section>
+
+<section id="mine">
+  <p class="kicker">Part 1 · Do this once · 25 minutes</p>
+  <h2>Mine what you already wrote</h2>
+  <p class="sub">Your UC essays, Common App essay and activities list already hold your best Why Us moments. Pull the moment, not the whole essay. You'll use these for every school.</p>
+  <div class="where">
+    <b>Where to look</b>
+    <ul>
+      <li>Your UC PIQs and Common App essay: the one scene you'd tell a friend</li>
+      <li>The top 3 lines of your activities list</li>
+      <li>A scholarship essay, a job, or a project you kept thinking about</li>
+      <li>Something you do every week that no one makes you do</li>
+    </ul>
+  </div>
+  <div class="moments" id="moments"></div>
+  <p class="hand">The "what it shows" pick matters. Thing 2 tells you which ones the school is paying for.</p>
+  <span class="vidslot" data-v="mine"></span>
+</section>
+
+<div id="things"></div>
+
+<section id="chains">
+  <p class="kicker">Part 3 · For <span class="sn">this school</span> · 30 minutes</p>
+  <h2>Build 2 or 3 chains</h2>
+  <p class="sub">Each chain is 3 links: what you did → what the school is building → what you'd do there. Two or three chains are the skeleton of your Why Us. A school detail with no "I did" in front of it is name-dropping.</p>
+  <div class="chains" id="chainlist"></div>
+  <p class="fine">These are your plan, not your essay. Write the essay in your own words, in your own voice.</p>
+  <span class="vidslot" data-v="chains"></span>
+</section>
+
+<section id="check">
+  <p class="kicker">Part 4 · Before you write · 10 minutes</p>
+  <h2>The check I'd run on your plan</h2>
+  <p class="sub">Tick each one for <span class="sn">this school</span>. Come back and run it again on your finished draft.</p>
+  <div class="checks" id="checklist"></div>
+  <p class="hand">Write it yourself, in one Google Doc. Its version history is your proof the essay is yours.</p>
+</section>
+
+<section class="score" aria-live="polite">
+  <p class="kicker">Your map · <span class="sn">this school</span></p>
+  <h2 id="sum-h">Start with thing 1.</h2>
+  <div class="tally">
+    <div><b id="t-things">0/7</b><span>things done</span></div>
+    <div><b id="t-chains">0</b><span>chains</span></div>
+    <div><b id="t-checks">0/11</b><span>checks</span></div>
+  </div>
+  <button class="btn wide" type="button" id="copy-map">Copy my map ⧉</button>
+  <button class="btn wide ghost" type="button" id="print">Print or save as PDF</button>
+  <p class="fine">Paste it into your Google Doc above your draft, or into Notes. Your map saves on this device only.</p>
+</section>
+
+<section id="headstart" class="hs">
+  <p class="kicker">Head start · 10 schools · checked Dec 7, 2026</p>
+  <h2>The jobs I found at 10 schools</h2>
+  <p class="sub">My research on what each school is visibly working on. Use it to know where to look first, then open the school's own page and check it before it goes anywhere near your essay. Every job is 💭 my read of the school's own words.</p>
+  <div id="hslist"></div>
+  <p class="fine">Deadlines are Regular Decision for fall 2027. Always confirm the date and the prompt word for word in your Common App.</p>
+</section>
+
+<section class="offer">
+  <p class="kicker">Want a reader's eyes on it?</p>
+  <h2>Map done? Draft written? I'll read it.</h2>
+  <p>The Why Us Read: what's working, ranked fixes, and the 1 thing the school cares about that your draft misses. Comments in your Google Doc. I never rewrite.</p>
+  <a class="btn wide" href="https://www.paypal.com/ncp/payment/G2BSHYRRS49U6" target="_blank" rel="noopener">Book the Why Us Read · $99 →</a>
+  <a class="btn wide ghost" href="https://www.paypal.com/ncp/payment/VQQDWBLYADDTL" target="_blank" rel="noopener">Out of time? I do the research · from $249 →</a>
+  <p class="fine" style="color:var(--ink)">A parent or guardian books. Questions? DM me on Instagram <a href="https://ig.me/m/mssweeneysays" style="color:inherit">@mssweeneysays</a>.</p>
+</section>
+</main>
+
+<footer class="wrap">
+  <p><b>Lots of supplements left?</b> Sort every prompt free: <a href="../../supplements/">Supplement Map</a></p>
+  <p>Please keep this link to yourself. It's the page you paid for. And that's what Ms Sweeney says.</p>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+// Short videos from Amanda: paste a link to show a "Watch" button in that spot. Empty = hidden.
+const VIDEOS={intro:"",mine:"",t1:"",t2:"",t3:"",t4:"",t5:"",t6:"",t7:"",chains:""};
+
+const TAGS=["Using AI or tech with good judgment","Working across differences","Helping a real community","Starting or building something","Research or a question I chased","A career goal I'm testing","Something else"];
+
+// The 7 things. {S} = school name, {C} = college or major.
+const THINGS=[
+ {id:"t1",t:"The prompt and the school's own data",min:"15 minutes",
+  where:["Your Common App: the school's page, then Questions or Writing Supplement","The school's Common Data Set, section C7 (a table of what admissions weighs)"],
+  q:["{S} common data set 2025-2026"],
+  look:"Every question the prompt asks. Underline each one. Those are the parts you're graded on. Then find 2 rows in C7: \"Application Essay\" and \"Level of applicant's interest.\"",
+  trap:"Copying the prompt from a blog. Prompts change every year. Copy it from your Common App.",
+  ex:"UChicago's Why UChicago asks about learning, community and your future. That's 3 graded parts, and most drafts answer 1.",exl:"🏫 School says"},
+ {id:"t2",t:"What the school is paying for",min:"45 minutes",
+  where:["The president's welcome letter and the strategic plan (try \"by 2030\" pages)","The news office: stories about gifts, new centers and new degrees","Public schools: the budget or yearly financial report"],
+  q:["{S} strategic plan","{S} president letter 2026","{S} gift new center 2026","{S} new degree 2026"],
+  look:"Words that show up in the plan AND in the money stories. Those are the jobs. Write each one as \"The school is building ___.\" Money is the most honest signal.",
+  trap:"Rankings, financial aid, admit rates or money troubles. Good to know. Never essay material.",
+  ex:"Syracuse added new bachelor's degrees in AI and 7 new AI minors in July 2026. That's a job: AI in every field.",exl:"🏫 School says · 💭 my read of the job"},
+ {id:"t3",t:"What your college or program is building",min:"20 minutes",
+  where:["If you apply to a college inside the university (Cornell, Michigan, Penn, USC, Purdue and others): that college's own mission page and plan","If not: your major's department page and its news"],
+  q:["{C} mission","{C} strategic plan","{S} {C} news 2026"],
+  look:"The 3 words its pages repeat most. New programs, labs or centers in your field.",
+  trap:"Writing to the whole university when one college grades the essay.",
+  ex:"Michigan's 550-word essay is about one college, like LSA or Engineering. That college's plan matters more than the university's.",exl:"🏫 School says"},
+ {id:"t4",t:"Classes and what every student must do",min:"20 minutes",
+  where:["The core, first-year program or general education page","New graduation requirements (AI, writing, civic)","The course search for this school year"],
+  q:["{S} course search","{S} core curriculum","{S} first-year requirements"],
+  look:"1 or 2 real courses offered this year that connect to something you've done. A requirement every student takes that you're ready for.",
+  trap:"A professor's name with no real tie, or a course that isn't offered anymore. Look up every course before you name it.",
+  ex:"Purdue now requires an \"AI working competency\" to graduate, starting with fall 2026 first-years. If you used AI on a real project and judged where it fell short, that's your link.",exl:"🏫 School says"},
+ {id:"t5",t:"Clubs and groups the school promotes",min:"30 minutes",
+  where:["Admissions \"student life\" pages","The student organization directory","Centers the school funds: service, civic, startup, arts"],
+  q:["{S} student organizations","{S} center for civic engagement","{S} first-year get involved"],
+  look:"One group or program the school puts money or pages behind that matches something you already do. Check that first-years can join.",
+  trap:"A list of 5 clubs. Pick 1, tied to something you did.",
+  ex:"UChicago's Institute of Politics is nonpartisan, with fellows from across the spectrum. A student who brings people together fits it better than one who argues one side.",exl:"🏫 School says · 💭 my read"},
+ {id:"t6",t:"Who they want more of",min:"15 minutes",
+  where:["The \"Meet the Class of 2030\" or class profile page","The admissions blog and the dean's welcome"],
+  q:["{S} class of 2030 profile","{S} admissions blog"],
+  look:"What the school brags about in its new class: firsts, home states, interests, kinds of students.",
+  trap:"Using a label as the whole point. Show what you'd add, not just who you are.",
+  ex:"Northwestern runs Beacon Scholars, mentoring for first-gen and lower-income students. A first-gen student can show the community they've already built, told as what they give.",exl:"🏫 School says · 💭 my read"},
+ {id:"t7",t:"Where grads go",min:"20 minutes",
+  where:["The career center's \"first destination\" or outcomes report","Internship programs and alumni stories"],
+  q:["{S} first destination report","{S} career outcomes {C}","{S} internship program"],
+  look:"One outcome or program that matches your goal. This is the \"future\" part of your essay.",
+  trap:"Salaries or \"a great alumni network.\" Name what you'd actually do.",
+  ex:"UChicago puts Metcalf paid internships and \"Careers In\" programs up front on its admissions pages. The future part of the prompt is a real job there.",exl:"🏫 School says"}
+];
+
+const CHECKS=[
+ "Every part of the prompt is answered (look back at thing 1)",
+ "Each school detail has an \"I did\" in front of it",
+ "Every school detail came from the school's own site, checked this week",
+ "Every course I name is in this year's course search",
+ "A professor only if there's a real tie (I read their work, or it's my exact interest)",
+ "One academic home, not a list of 6 programs",
+ "No rankings, aid, admit rates, location or weather as reasons",
+ "None of the school's slogans or overused lines (see the head start)",
+ "It shows something my Common App essay doesn't",
+ "Swap test: with another school's name in it, it breaks",
+ "It's under the word limit"
+];
+
+// Head start: from the Hidden Priorities research, Dec 7, 2026.
+const HS=[
+ {n:"Columbia",d:"Jan 1",p:"Why Columbia (150 words), area of study, a difference of opinion, lived experience, adversity, a list",
+  j:[["Lead on how a university should respond to AI","New president Jennifer Mnookin (since July 2026) named AI as a key question in her Sept 2026 welcome letter","A real project where you used AI and judged its limits"],
+     ["Be part of New York City, not just located in it","The same letter asks what it should mean to be Columbia in New York","A plan to use the city: a job, internship or group tied to something you already do"],
+     ["Rebuild a connected student community","A March 2026 letter: new student spaces, a computer science learning center, more health services","How you build community where people disagree (fits the difference-of-opinion prompt)"]],
+  next:"Core Curriculum pages, Center for Career Education outcomes, student organization list",
+  o:"the Core as a name-drop, \"New York has everything,\" the Low Library steps",note:"New president as of July 2026. ⚠️ Re-check her priorities."},
+ {n:"Cornell",d:"Jan 2",p:"One essay for the college you apply to (Engineering has more). Your college grades it.",
+  j:[["Debate and decide well, together","The Sept 2026 \"Future of the American University\" report commits to real deliberation and discussion","Bringing people with different views to one table and getting something done"],
+     ["Human-centered AI in every field","The same report; a new vice provost for AI strategy in Jan 2026","AI used for a real problem in your field, with your judgment shown"],
+     ["Public impact (the land-grant job)","The $30 million Future of American Agriculture Initiative, 2026","Work that helped a real community, matched to your college"]],
+  next:"your college's own mission page, Engaged Cornell ⚠️ check, your college's career report. Free Cornell cheat sheet: mssweeneysays.github.io/why-cornell",
+  o:"quoting \"any person, any study,\" the gorges, the Big Red name"},
+ {n:"UChicago",c:"",d:"Jan 4",p:"Why UChicago (learning, community, future) plus one extended essay",
+  j:[["Prove the \"future\" part: careers and paid experience","Metcalf paid internships and \"Careers In\" programs lead the admissions pages","A clear future story you'll test through internships"],
+     ["Arts at the center of campus","The Logan Center for the Arts; arts majors up more than 130% since it opened","Making things alongside serious academic work"],
+     ["Civic life across viewpoints","The Institute of Politics is nonpartisan, with fellows from across the spectrum","An organizer who brings people together, not one side"]],
+  next:"the Core, the program page for your major, Metcalf and \"Careers In\""},
+ {n:"Northwestern",d:"Jan 4",p:"Your background and how you'd engage at Northwestern (300 words), plus optional short answers",
+  j:[["Engagement across differences","A named school priority; a $20 million gift created the Litowitz Center for Enlightened Disagreement, Sept 2025 ⚠️ check the name and amount on Northwestern's news page","The required essay asks exactly this. A real moment working with someone who sees it differently"],
+     ["More first-generation and lower-income students","The Forever Shine financial aid campaign (May 2026); Beacon Scholars mentoring","A first-gen student's community-building, told as what you give, not hardship"],
+     ["Global education","An $11.8 million gift to the Roberta Buffett Institute for Global Affairs, Nov 2025","Language, travel or global-issue work you already do"]],
+  next:"Northwestern's priorities pages, Center for Civic Engagement, Career Advancement outcomes",
+  o:"Lake Michigan views, Dillo Day, painting the Rock as the main reason",note:"New president and provost this year. ⚠️ Re-check before you use these."},
+ {n:"Penn",d:"Jan 5",p:"A thank-you note, exploring community at Penn, your undergraduate school (200 words each)",
+  j:[["Hands-on learning and career networks","\"Penn Experience\" is one of 9 Penn Forward initiatives","A job, project or field experience you'd build on at Penn"],
+     ["A leader in AI for health, business and engineering","The \"Penn AI\" initiative, including responsible use","AI applied to a real problem in your intended school"],
+     ["Research that reaches the real world","\"Penn Partners for Impact\": work with nonprofits, government and industry","A partnership you built with a local group or business"],
+     ["A new shared first-year curriculum","College Foundations pilot and the Arts & Sciences \"Horizons\" plan, 2026","How you like to learn across subjects (fits the school essay)"]],
+  next:"Netter Center community-based courses ⚠️ check, Civic House, career services first-destination report",
+  o:"Ben Franklin quotes, \"Penn Face,\" Wharton's ranking if you're not applying to Wharton",note:"The president steps down June 2027. Penn Forward is current for this cycle. ⚠️"},
+ {n:"Brown",d:"Jan 5",p:"The Open Curriculum, growing up, joy, a class you'd teach",
+  j:[["Defend the Open Curriculum and the liberal arts","A faculty group's Oct 2026 report on \"Reaffirming the Liberal Arts and Sciences\"","Proof you direct your own learning: a question you chased across subjects"],
+     ["Undergraduates as research partners","Undergraduate Teaching and Research Awards (UTRA) in the strategic plan","A question you've already investigated on your own"],
+     ["Thoughtful AI across fields","A university-wide AI initiative (2024) and a trustee session on AI, Feb 2026","Where you think AI helps and where it doesn't, in your field"]],
+  next:"Swearer Center ⚠️ check, the course catalog (CAB) for real courses, CareerLAB outcomes",
+  o:"\"I love that there are no requirements,\" Providence food, the Van Wickle Gates",note:"A new strategic plan is coming. ⚠️ Check for it."},
+ {n:"Syracuse",d:"Jan 5",p:"Why Syracuse matches your interests and goals (250 words)",
+  j:[["AI in every field","July 2026: new bachelor's degrees in AI, 7 new AI minors and a student bootcamp","Your field plus AI: a project, a question, a tool you'd study"],
+     ["Startups and tech skills","2 of the 5 priorities in the academic plan","Something you started: a business, club, app or fundraiser"],
+     ["The best university for veterans and military families","One of the 5 named priorities","If you're military-connected, a real strength to name, if you choose"],
+     ["Civil discussion for every student","The plan calls for civic-discussion material for all undergraduates","Leading a conversation across views in a club or class"]],
+  next:"your school or college's own plan (Arts and Sciences released one Jan 2026), Blackstone LaunchPad ⚠️ check, career outcomes",
+  o:"the Dome, the snow, \"Newhouse is #1\" if you're not applying to Newhouse"},
+ {n:"USC",d:"Jan 10",p:"Why USC, about your academic interests (250 words), plus 9 Quick Takes and an optional difference of opinion",
+  j:[["Computing and AI skills for every major","Frontiers of Computing, a $1 billion-plus effort across all 22 schools; a new School of Advanced Computing","How computing or AI changes your field, even film, art or business"],
+     ["Responsible AI across the whole university","A president's AI strategy committee (Oct 2025) and a first AI Summit","A view on using AI well, backed by something you did"],
+     ["A new AI degree","The first Bachelor of Science in AI class starts fall 2026","Only if you're applying to it"]],
+  next:"the page for your intended major, minors across schools, USC community programs ⚠️ check",
+  o:"\"Fight On,\" the Trojan Family, football, L.A. weather",note:"USC's essay is about academic interests. Lead with your field."},
+ {n:"Purdue",d:"Jan 15",p:"Why Purdue, your major and campus choice, your alternate major (250 words each)",
+  j:[["AI-ready graduates in every major","The first university to require an \"AI working competency\" to graduate, starting fall 2026 ⚠️ check details on Purdue's page","AI used in your intended field, plus your judgment about it"],
+     ["Strong job outcomes","The president framed the requirement around graduates' job options","A clear career goal tied to your major (fits the major prompt)"],
+     ["New engineering fields","A new School of Sustainability Engineering and Environmental Engineering, Jan 2026","Climate or environment work, if you've done it"]],
+  next:"your major's page, Purdue's career outcomes, the AI requirement page",
+  o:"\"giant leap,\" Neil Armstrong, \"Boiler Up\" as the reason",note:"Your alternate major should make sense next to your first choice. New president this year. ⚠️ Check current priorities."},
+ {n:"Michigan",d:"Feb 1",p:"Why your specific college or school (550 words), plus leadership and citizenship (300)",
+  j:[["Serve the public good","Vision 2034 / Look to Michigan","Service with a result you can measure (fits leadership and citizenship)"],
+     ["Democracy, civic and global engagement","A Vision 2034 commitment area","Civic work you've done. Never a political opinion."],
+     ["Research and AI","A commitment area; a partnership with OpenAI","A research question you've chased"],
+     ["Climate action","A commitment area","Environmental projects, if they're real"]],
+  next:"your college's plan and curriculum page (that matters most), Ginsberg Center ⚠️ check, your college's career report",
+  note:"The 550-word essay is graded on one college. Leadership has changed. ⚠️ Check current priorities."}
+];
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const KEY="msw-why-us-map-v1";
+const blankSchool=(n="",c="",d="")=>({id:Date.now().toString(36)+Math.random().toString(36).slice(2,5),name:n,college:c,due:d,f:{},chains:[{},{},{}],checks:[]});
+let st={m:Array.from({length:6},()=>({})),schools:[blankSchool()],cur:null};
+try{const v=JSON.parse(localStorage.getItem(KEY)||"null");if(v&&Array.isArray(v.m)&&Array.isArray(v.schools)&&v.schools.length)st=v}catch(e){}
+if(!st.cur||!st.schools.find(s=>s.id===st.cur))st.cur=st.schools[0].id;
+let saveT;const flush=()=>{clearTimeout(saveT);try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};const save=()=>{clearTimeout(saveT);saveT=setTimeout(flush,250)};
+addEventListener("pagehide",flush);document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")flush()});
+const S=()=>st.schools.find(s=>s.id===st.cur);
+const sname=()=>S().name.trim()||"this school";
+const toast=$("toast");let tt;const say=m=>{toast.textContent=m;toast.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove("on"),2400)};
+const copy=async t=>{try{await navigator.clipboard.writeText(t);return true}catch(e){return false}};
+
+// videos
+document.querySelectorAll(".vidslot").forEach(el=>{const u=VIDEOS[el.dataset.v];if(u)el.outerHTML='<a class="vid" href="'+esc(u)+'" target="_blank" rel="noopener">▶ Watch: a short video from me</a>'});
+
+// Part 1: moments
+const momLabel=i=>{const m=st.m[i]||{};return m.t&&m.t.trim()?(i+1)+": "+m.t.trim():""};
+function drawMoments(){
+ $("moments").innerHTML=st.m.map((m,i)=>'<div class="mom"><span class="n">'+(i+1)+'</span>'
+  +'<label for="m'+i+'t">The moment, in a few words</label><input type="text" id="m'+i+'t" data-m="'+i+'" data-k="t" maxlength="90" value="'+esc(m.t)+'" placeholder="'+(["e.g. testing soil on my grandma's farm","e.g. running the robotics team's budget","e.g. tutoring at the library on Saturdays","e.g. my debate club's unlikely friendship","e.g. teaching myself to code a game","Moment 6 (optional)"][i])+'">'
+  +'<div class="row2"><div><label for="m'+i+'f">Where it\'s from</label><input type="text" id="m'+i+'f" data-m="'+i+'" data-k="f" maxlength="60" value="'+esc(m.f)+'" placeholder="e.g. UC PIQ 4"></div>'
+  +'<div><label for="m'+i+'s">What it shows</label><select id="m'+i+'s" data-m="'+i+'" data-k="s"><option value="">Pick one…</option>'+TAGS.map(t=>'<option'+(m.s===t?' selected':'')+'>'+esc(t)+'</option>').join("")+'</select></div></div></div>').join("");
+}
+$("moments").addEventListener("input",e=>{const el=e.target.closest("[data-m]");if(!el)return;st.m[+el.dataset.m][el.dataset.k]=el.value;save();refreshMomentSelects();summary()});
+
+// Part 2: things
+const fill=s=>s.replace(/\{S\}/g,sname()==="this school"?"[school]":S().name.trim()).replace(/\{C\}/g,S().college.trim()||"[your college or major]");
+function drawThings(){
+ const f=S().f;
+ $("things").innerHTML=THINGS.map((t,i)=>{const v=f[t.id]||{};
+  return '<section class="thing" id="'+t.id+'"><p class="kicker">Part 2 · Thing '+(i+1)+' of 7 · <span class="sn">'+esc(sname())+'</span>'+(isDone(t.id)?'<span class="done-badge">✓ Done</span>':'')+'</p>'
+  +'<h2><span class="num">'+(i+1)+'</span>'+esc(t.t)+'</h2><span class="time">About '+t.min+'</span>'
+  +'<div class="guide">'
+  +'<div class="g-where"><span class="gl">Where to look</span><ul>'+t.where.map(w=>'<li>'+esc(w)+'</li>').join("")+'</ul>'
+  +'<p style="margin-top:8px;font-size:14px;font-weight:700">Search for (tap to copy):</p><div class="search">'+t.q.map(q=>'<button type="button" data-q="'+esc(fill(q))+'">'+esc(fill(q))+'</button>').join("")+'</div></div>'
+  +'<div class="g-look"><span class="gl">What you\'re looking for</span><p>'+esc(t.look)+'</p></div>'
+  +'<div class="g-trap"><span class="gl">Skip this trap</span><p>'+esc(t.trap)+'</p></div>'
+  +'<div class="g-ex"><span class="gl">Example</span><p>'+esc(t.ex)+'</p><small>'+esc(t.exl)+' · checked Dec 7, 2026</small></div>'
+  +'</div>'
+  +(VIDEOS[t.id]?'<a class="vid" href="'+esc(VIDEOS[t.id])+'" target="_blank" rel="noopener">▶ Watch: a short video from me</a>':'')
+  +'<div class="work"><p class="wk">Your notes</p>'
+  +(t.id==="t1"?
+    '<label for="'+t.id+'-prompt">The prompt, word for word</label><textarea id="'+t.id+'-prompt" data-t="'+t.id+'" data-k="prompt" maxlength="1500">'+esc(v.prompt)+'</textarea>'
+   +'<label for="'+t.id+'-parts">The parts it\'s graded on (one per line)</label><textarea id="'+t.id+'-parts" data-t="'+t.id+'" data-k="parts" maxlength="600" placeholder="e.g. what you\'d study&#10;the community you\'d join&#10;your future">'+esc(v.parts)+'</textarea>'
+   +'<div class="row2"><div><label for="'+t.id+'-essay">C7: Application Essay</label>'+sel(t.id,"essay",v.essay,["Very important","Important","Considered","Not considered","Couldn't find it"])+'</div>'
+   +'<div><label for="'+t.id+'-interest">C7: Level of interest</label>'+sel(t.id,"interest",v.interest,["Very important","Important","Considered","Not considered","Couldn't find it"])+'</div></div>'
+   +'<label for="'+t.id+'-words">Word limit</label><input type="number" id="'+t.id+'-words" data-t="'+t.id+'" data-k="words" min="0" max="2000" inputmode="numeric" value="'+esc(v.words)+'">'
+  :
+    '<label for="'+t.id+'-found">What I found (use the school\'s own words)</label><textarea id="'+t.id+'-found" data-t="'+t.id+'" data-k="found" maxlength="900" placeholder="'+(t.id==="t2"?"e.g. The school is building AI skills in every major: new AI degrees and 7 minors (July 2026)":"Short is fine. Write what it is and why it matters.")+'">'+esc(v.found)+'</textarea>'
+   +'<label for="'+t.id+'-link">Link to the page</label><input type="url" id="'+t.id+'-link" data-t="'+t.id+'" data-k="link" maxlength="400" value="'+esc(v.link)+'" placeholder="https://">'
+   +'<label for="'+t.id+'-mom">Which of my moments fits it?</label><select id="'+t.id+'-mom" class="momsel" data-t="'+t.id+'" data-k="mom"></select>')
+  +'<label class="chk"><input type="checkbox" data-t="'+t.id+'" data-k="own"'+(v.own?' checked':'')+'> I read this on the school\'s own site this week</label>'
+  +'</div></section>'}).join("");
+ refreshMomentSelects();
+}
+const sel=(tid,k,val,opts)=>'<select id="'+tid+'-'+k+'" data-t="'+tid+'" data-k="'+k+'"><option value="">Pick…</option>'+opts.map(o=>'<option'+(val===o?' selected':'')+'>'+esc(o)+'</option>').join("")+'</select>';
+const isDone=tid=>{const v=S().f[tid]||{};return !!v.own&&(tid==="t1"?!!(v.prompt&&v.prompt.trim()):!!(v.found&&v.found.trim()))};
+function refreshMomentSelects(){
+ const named=st.m.map((m,i)=>momLabel(i)?i:-1).filter(i=>i>=0);
+ document.querySelectorAll("select.momsel").forEach(s=>{const v=(S().f[s.dataset.t]||{}).mom;
+  s.innerHTML='<option value="">'+(named.length?"Pick a moment…":"Add moments in Part 1")+'</option>'+named.map(i=>'<option value="'+i+'"'+(String(v)===String(i)?' selected':'')+'>'+esc(momLabel(i))+'</option>').join("")+'<option value="none"'+(v==="none"?' selected':'')+'>None fits. Skip this one.</option>'});
+ drawChains();
+}
+$("things").addEventListener("input",e=>{const el=e.target.closest("[data-t]");if(!el)return;const f=S().f;f[el.dataset.t]=f[el.dataset.t]||{};
+ f[el.dataset.t][el.dataset.k]=el.type==="checkbox"?el.checked:el.value;save();
+ const sec=el.closest("section"),k=sec.querySelector(".kicker"),b=k.querySelector(".done-badge");
+ if(isDone(el.dataset.t)&&!b)k.insertAdjacentHTML("beforeend",'<span class="done-badge">✓ Done</span>');else if(!isDone(el.dataset.t)&&b)b.remove();
+ if(el.dataset.k==="found"||el.dataset.k==="mom")drawChains();summary()});
+$("things").addEventListener("click",async e=>{const b=e.target.closest("button[data-q]");if(!b)return;if(await copy(b.dataset.q))say("Copied. Paste it in your search bar.");else say("Press and hold to copy")});
+
+// Part 3: chains
+const findings=()=>THINGS.slice(1).map((t,i)=>{const v=S().f[t.id]||{};return v.found&&v.found.trim()?{id:t.id,l:(i+2)+" · "+v.found.trim().replace(/\s+/g," ").slice(0,70)+(v.found.trim().length>70?"…":"")}:null}).filter(Boolean);
+function drawChains(){
+ const named=st.m.map((m,i)=>momLabel(i)?i:-1).filter(i=>i>=0),fd=findings(),ch=S().chains;
+ $("chainlist").innerHTML=ch.map((c,i)=>'<div class="ch"><p class="n">Chain '+(i+1)+(i===2?' <span style="font-weight:600;color:var(--soft)">(optional)</span>':'')+'</p>'
+  +'<label for="c'+i+'a">1 · What I did</label><select id="c'+i+'a" data-c="'+i+'" data-k="a"><option value="">'+(named.length?"Pick a moment…":"Add moments in Part 1")+'</option>'+named.map(j=>'<option value="'+j+'"'+(String(c.a)===String(j)?' selected':'')+'>'+esc(momLabel(j))+'</option>').join("")+'</select>'
+  +'<label for="c'+i+'b">2 · What '+esc(sname())+' is building</label><select id="c'+i+'b" data-c="'+i+'" data-k="b"><option value="">'+(fd.length?"Pick something you found…":"Fill in things 2 to 7 first")+'</option>'+fd.map(x=>'<option value="'+x.id+'"'+(c.b===x.id?' selected':'')+'>'+esc(x.l)+'</option>').join("")+'</select>'
+  +'<label for="c'+i+'c">3 · What I\'d do there (a real class, group or project)</label><input type="text" id="c'+i+'c" data-c="'+i+'" data-k="c" maxlength="160" value="'+esc(c.c)+'" placeholder="e.g. join the farm research lab as a first-year">'
+  +'<p class="preview" id="pv'+i+'"></p>'
+  +'<label class="chk"><input type="checkbox" data-c="'+i+'" data-k="swap"'+(c.swap?' checked':'')+'> Swap test: this line breaks with another school\'s name in it</label></div>').join("");
+ ch.forEach((c,i)=>preview(i));summary();
+}
+function preview(i){const c=S().chains[i],p=$("pv"+i);if(!p)return;
+ const a=c.a!==undefined&&c.a!==""&&st.m[+c.a]&&st.m[+c.a].t?st.m[+c.a].t.trim():"";
+ const bf=c.b&&S().f[c.b]&&S().f[c.b].found?S().f[c.b].found.trim().replace(/\s+/g," "):"";
+ if(!a&&!bf&&!(c.c||"").trim()){p.className="preview empty";p.textContent="Your chain shows up here as you fill it in.";return}
+ p.className="preview";p.textContent="I did: "+(a||"___")+" → At "+sname()+": "+(bf?bf.slice(0,110)+(bf.length>110?"…":""):"___")+" → There I'd: "+((c.c||"").trim()||"___")}
+$("chainlist").addEventListener("input",e=>{const el=e.target.closest("[data-c]");if(!el)return;const c=S().chains[+el.dataset.c];
+ c[el.dataset.k]=el.type==="checkbox"?el.checked:el.value;save();preview(+el.dataset.c);summary()});
+
+// Part 4: checks
+function drawChecks(){const ck=S().checks;
+ $("checklist").innerHTML=CHECKS.map((c,i)=>'<label class="chk"><input type="checkbox" data-ck="'+i+'"'+(ck[i]?' checked':'')+'> '+esc(c)+'</label>').join("")}
+$("checklist").addEventListener("change",e=>{const el=e.target.closest("[data-ck]");if(!el)return;S().checks[+el.dataset.ck]=el.checked;save();summary()});
+
+// summary
+const chainOk=c=>c.a!==undefined&&c.a!==""&&!!c.b&&!!(c.c||"").trim();
+function summary(){
+ const d=THINGS.filter(t=>isDone(t.id)).length,c=S().chains.filter(chainOk).length,k=S().checks.filter(Boolean).length;
+ $("t-things").textContent=d+"/7";$("t-chains").textContent=c;$("t-checks").textContent=k+"/"+CHECKS.length;
+ $("sum-h").textContent=!d?"Start with thing 1.":d<7?d+" of 7 things done. Keep going.":c<2?"Research done. Now build 2 chains.":k<CHECKS.length?"Chains built. Run the check.":"Your plan is ready. Write it in your own words.";
+ document.querySelectorAll(".sn").forEach(x=>x.textContent=sname())}
+
+// school header + bar
+function drawSchool(){const s=S();$("s-name").value=s.name;$("s-college").value=s.college;$("s-due").value=s.due;
+ $("school").innerHTML=st.schools.map(x=>'<option value="'+x.id+'"'+(x.id===st.cur?' selected':'')+'>'+esc(x.name.trim()||"New school")+(x.due?" · "+esc(x.due):"")+'</option>').join("");
+ drawThings();drawChecks();summary()}
+["s-name","s-college","s-due"].forEach(id=>$(id).addEventListener("input",()=>{const s=S();s.name=$("s-name").value;s.college=$("s-college").value;s.due=$("s-due").value;save();
+ const o=$("school").querySelector('option[value="'+s.id+'"]');if(o)o.textContent=(s.name.trim()||"New school")+(s.due?" · "+s.due:"");summary()}));
+["s-name","s-college"].forEach(id=>$(id).addEventListener("change",()=>drawThings()));
+$("school").addEventListener("change",()=>{st.cur=$("school").value;save();drawSchool();say("Switched to "+sname())});
+$("add-school").addEventListener("click",()=>{const s=blankSchool();st.schools.push(s);st.cur=s.id;save();drawSchool();location.hash="start";$("s-name").focus();say("New school added. Your moments carry over.")});
+
+// head start
+$("hslist").innerHTML=HS.map((h,i)=>'<details><summary>'+esc(h.n)+' <span>· due '+esc(h.d)+'</span></summary>'
+ +'<p class="p"><b>Prompts:</b> '+esc(h.p)+'</p>'
+ +'<ul class="jobs">'+h.j.map(j=>'<li><b>💭 '+esc(j[0])+'</b><i>🏫 '+esc(j[1])+'</i><em>What you could show: '+esc(j[2])+'</em></li>').join("")+'</ul>'
+ +(h.next?'<p class="p"><b>Look next:</b> '+esc(h.next)+'</p>':'')
+ +(h.o?'<p class="over"><b>Overused, skip:</b> '+esc(h.o)+'</p>':'')
+ +(h.note?'<p class="note">'+esc(h.note)+'</p>':'')
+ +'<button type="button" class="btn small" style="margin-top:10px" data-hs="'+i+'">Use this school</button></details>').join("");
+$("hslist").addEventListener("click",e=>{const b=e.target.closest("button[data-hs]");if(!b)return;const h=HS[+b.dataset.hs];
+ let s=st.schools.find(x=>x.name.trim().toLowerCase()===h.n.toLowerCase());
+ if(!s){const c=S();if(!c.name.trim()&&!Object.keys(c.f).length){c.name=h.n;c.due=h.d;s=c}else{s=blankSchool(h.n,"",h.d);st.schools.push(s)}}
+ st.cur=s.id;save();drawSchool();location.hash="start";say(h.n+" is set. Add your college or major.")});
+
+// export
+const mapText=()=>{const s=S(),L=["MY WHY US MAP: "+sname()+(s.college.trim()?" ("+s.college.trim()+")":"")+(s.due?" · due "+s.due:""),""];
+ const t1=s.f.t1||{};if(t1.prompt)L.push("PROMPT: "+t1.prompt.trim());if(t1.parts)L.push("GRADED ON: "+t1.parts.trim().replace(/\n+/g," / "));
+ if(t1.essay||t1.interest)L.push("CDS C7: essay "+(t1.essay||"?")+" · interest "+(t1.interest||"?"));if(t1.words)L.push("WORD LIMIT: "+t1.words);
+ L.push("","WHAT I FOUND");
+ THINGS.slice(1).forEach((t,i)=>{const v=s.f[t.id]||{};if(!v.found)return;L.push((i+2)+". "+t.t+": "+v.found.trim()+(v.link?" ("+v.link.trim()+")":"")+(v.mom&&v.mom!=="none"&&momLabel(+v.mom)?" → fits moment "+momLabel(+v.mom):""))});
+ L.push("","MY CHAINS");
+ s.chains.forEach((c,i)=>{if(!chainOk(c))return;L.push((i+1)+". I did "+st.m[+c.a].t.trim()+" → at "+sname()+": "+s.f[c.b].found.trim().replace(/\s+/g," ")+" → there I'd "+c.c.trim())});
+ L.push("","Checks passed: "+s.checks.filter(Boolean).length+" of "+CHECKS.length,"Plan only. I write the essay in my own words.");return L.join("\n")};
+$("copy-map").addEventListener("click",async()=>{if(await copy(mapText()))say("Map copied. Paste it above your draft.");else say("Couldn't copy. Try Print instead.")});
+$("print").addEventListener("click",()=>window.print());
+
+drawMoments();drawSchool();
+}
+</script>
+</body>
+</html>
