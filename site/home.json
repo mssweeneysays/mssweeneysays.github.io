@@ -12,6 +12,7 @@
     "includes": [
       "<b>What to keep, and why.</b> The parts that are working, so they don't get cut in revision",
       "<b>The top 3 fixes</b>, ranked, with how long each one takes",
+      "<b>A clear label:</b> Ready to submit, Needs a fix or Needs a rethink, so you both know where it stands",
       "<b>Made-up examples</b> that show each move, so every word stays your student's",
       "<b>\"My favorite line\":</b> the line I'd jot next to your student's name and quote when readers talk through who gets in. Your student keeps it.",
       "<b>A record that it's their work.</b> My comments explain; your student writes. The Doc's history shows every change is theirs.",
@@ -21,14 +22,30 @@
   "groups": [
     {
       "title": "Supplement essays",
-      "why": "The supplements are where your student can win over one specific school. They're short, so every sentence has to match what that school's readers care about. I check that it does.",
+      "why": "Supplements are where your student wins over one specific school. Every college wants something it never says out loud, and the essay has to match it. Pick where your student is right now.",
       "items": [
         {
+          "id": "supp-work",
+          "name": "Work with me: one school's supplements",
+          "price": 249,
+          "pay_url": "https://www.paypal.com/ncp/payment/VQQDWBLYADDTL",
+          "scope": "Not written yet, or not sure it fits? I research what the school wants most this year, study your student's resume, activities list and Common App essay, and tell them exactly what to write about. Then I review every line in Google Doc comments, including what not to change.",
+          "items": [
+            "The school's hidden priorities, researched and linked",
+            "Matched to your student's own activities and story",
+            "Exactly what to write about, and what to leave out",
+            "Every line reviewed, plus what NOT to change"
+          ],
+          "value": "Each added school $149, in the same checkout",
+          "primary": true,
+          "tag": "Most support"
+        },
+        {
           "id": "supp-one",
-          "name": "One school's supplements",
+          "name": "Supplement read",
           "price": 99,
           "pay_url": "https://www.paypal.com/ncp/payment/G2BSHYRRS49U6",
-          "scope": "Every supplement essay for one school, up to 3 short responses."
+          "scope": "Already written? I read every supplement for one school, up to 3 short responses: what's working, the top 3 fixes, and a clear label: Ready to submit, Needs a fix or Needs a rethink. Reading only: no school research or matching to the rest of your student's application."
         },
         {
           "id": "supp-bundle",
@@ -39,7 +56,12 @@
           "scope": "The personal statement plus every supplement for 2 schools, read together so no story repeats and each school gets its own reason.",
           "bundle": true
         }
-      ]
+      ],
+      "start": {
+        "text": "Not written yet? See what one college actually wants first.",
+        "href": "hidden-priorities/",
+        "label": "Hidden Priorities, Unlocked · $27 per college →"
+      }
     },
     {
       "title": "Scholarship essays",

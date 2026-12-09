@@ -17,7 +17,7 @@ import html, json, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent
 BASE = "https://mssweeneysays.github.io/"
 PAY_249 = "https://www.paypal.com/ncp/payment/VQQDWBLYADDTL"   # Work with me, 1 to 5 colleges
-PAY_99 = "https://www.paypal.com/ncp/payment/G2BSHYRRS49U6"    # Quick check (Why Us Read)
+PAY_99 = "https://www.paypal.com/ncp/payment/G2BSHYRRS49U6"    # Supplement read (Why Us Read)
 EMAIL = "MsSweeneySays@gmail.com"
 IG = "https://www.instagram.com/mssweeneysays/"
 e = html.escape
@@ -353,14 +353,14 @@ def evergreen_body(c=None):
         f'<a class="btn" href="{PAY_249}" target="_blank" rel="noopener"><span>Work with me · $249</span><small>1 to 5 colleges in one checkout</small></a>'
         f'<p style="color:#fff;font-size:14px;margin:0">Bought the $27 unlock first? Email me when you book and I\'ll credit the $27 back.</p>'
         + tq("nina2") + tq("azuree") + '</div>'
-        '<table><tr><th></th><th>Unlock<br>$27</th><th>Quick check<br>$99</th><th class="win">Work with me<br>$249</th></tr>'
+        '<table><tr><th></th><th>Unlock<br>$27</th><th>Supplement read<br>$99</th><th class="win">Work with me<br>$249</th></tr>'
         '<tr><td>Your college\'s hidden priorities</td><td>✓</td><td>✕</td><td class="win">✓</td></tr>'
         '<tr><td>I study your student\'s whole file</td><td>✕</td><td>✕</td><td class="win">✓</td></tr>'
         '<tr><td>A plan for exactly what to write</td><td>✕</td><td>✕</td><td class="win">✓</td></tr>'
         '<tr><td>Feedback on the draft</td><td>✕</td><td>Top 3 fixes</td><td class="win">Every line</td></tr>'
         '<tr><td>What NOT to change</td><td>✕</td><td>✕</td><td class="win">✓</td></tr></table>'
         + tq("nina1") + '<p class="fine">Write it yourself: the fill-in page comes with your $27 unlock.</p>'
-        f'<p class="fine"><b>Quick check · $99:</b> already wrote it and just want a second set of eyes? I\'ll mark it Ready to submit, Needs a fix or Needs a rethink, and flag the 3 biggest fixes. It doesn\'t include the research or a plan. <a href="{PAY_99}" target="_blank" rel="noopener">Book a Quick check →</a></p></section>')
+        f'<p class="fine"><b>Supplement read · $99:</b> already wrote it? I read every supplement for this college (up to 3 short responses), rank the 3 biggest fixes and mark it Ready to submit, Needs a fix or Needs a rethink. Reading only: no college research and no matching to your student\'s activities. <a href="{PAY_99}" target="_blank" rel="noopener">Book a Supplement read →</a></p></section>')
     any_college = (f"Each college gets its own research before it goes on sale. Ready now: {', '.join(x['name'] for x in COLLEGES)}. "
                    f"Next up: {', '.join(NEXT_UP)}. Need a different one? Email {EMAIL}.")
     faqs = [("Does it work for any college?", any_college),
@@ -513,7 +513,7 @@ def unlocked(c):
              '<p style="color:#fff">I study your student\'s whole file, tell them exactly what to write, and review every line in Google Doc comments, including what NOT to change. '
              'You already paid $27 for this page: email me when you book and I\'ll credit it back.</p>'
              f'<a class="btn" href="{PAY_249}" target="_blank" rel="noopener"><span>Work with me · $249</span><small>1 to 5 colleges in one checkout</small></a></div>'
-             f'<p class="fine"><b>Already wrote it?</b> A Quick check ($99) marks it Ready to submit, Needs a fix or Needs a rethink, with the 3 biggest fixes. <a href="{PAY_99}" target="_blank" rel="noopener">Book a Quick check →</a></p>'
+             f'<p class="fine"><b>Already wrote it?</b> A Supplement read ($99) is reading only: the 3 biggest fixes and a label, Ready to submit, Needs a fix or Needs a rethink. <a href="{PAY_99}" target="_blank" rel="noopener">Book a Supplement read →</a></p>'
              f'<p class="fine">Lost this page? Email <a href="mailto:{EMAIL}">{EMAIL}</a> and I\'ll resend the link. Please keep it to your family.</p>'
              f'<p class="fine">Researched for the 2026-27 application year. Colleges change their pages, so open each link the week you submit.</p></section>')
     titles = json.dumps([p["title"] for p in c["priorities"]])

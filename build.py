@@ -139,6 +139,8 @@ def home_faq(h):
          "a": "Full refund before I start reading, or if I miss the 5 business days. No refund after the feedback is delivered."},
         {"q": "Can you guarantee my student gets in?",
          "a": "No, and no one honestly can. What I can do is show your student how a reader will see the essay, and what to fix first."},
+        {"q": "What's the difference between a $99 Supplement read and Work with me?",
+         "a": "The $99 Supplement read is reading only: I read what your student wrote, rank the 3 biggest fixes and label it Ready to submit, Needs a fix or Needs a rethink. Work with me ($249) starts before the writing: I research what the school wants most, match it to your student's activities and Common App essay, tell them exactly what to write about, then review every line."},
         {"q": "What if my student needs more than one essay read?",
          "a": "Use a bundle above, or message me on Instagram and I'll suggest the right mix."},
     ]
