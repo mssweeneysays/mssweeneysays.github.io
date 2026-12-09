@@ -25,7 +25,7 @@ e = html.escape
 COLLEGES = [
 dict(
   slug="cornell", name="Cornell", key="f9546a7f", deadline="Jan 2",
-  pay27="PAYPAL_CORNELL_27",
+  pay27="https://www.paypal.com/ncp/payment/PLB-FG8ACL82KWRZ",
   prompt_note=("Cornell asks for 1 essay, written for the college inside Cornell you're applying to "
                "(Engineering asks more than one short question). That college reads it against its own mission, "
                "not \"Cornell.\" So every priority below works best when you tie it to your college."),
