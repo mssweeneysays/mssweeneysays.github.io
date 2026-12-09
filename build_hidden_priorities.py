@@ -201,6 +201,10 @@ textarea{min-height:76px;resize:vertical}
 .check{display:flex;gap:8px;align-items:flex-start;margin:6px 0;font-weight:700}
 .check input{width:20px;height:20px;margin-top:3px;flex:none}
 .toc a{display:block;margin:4px 0}
+.cta{background:var(--paper);border:2px solid var(--ink);border-left:10px solid var(--jade);border-radius:16px;padding:16px 18px;margin:4px 0 8px}
+.cta .k{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--green);margin:0 0 4px}
+.cta h3{margin:0 0 6px}
+.cta .btn{margin:12px 0 4px}
 @media print{.banner,.btn,.copy,nav{display:none}}
 """
 
@@ -410,6 +414,21 @@ def college_sales(c):
             f'<p class="fine">{e(c["name"])} is due {e(c["deadline"])}. <a href="#options">Already have a draft? See your options ↓</a></p>' + BIO + '</section>')
     return h + '<main class="wrap">' + hero + evergreen_body(c) + '</main>' + footer() + parent_note_js(url) + "</body></html>\n"
 
+PRIORITY_CTA = [
+  ("Have a moment, but not sure it's big enough?",
+   "That's the call students get wrong most. I read your student's whole file and tell you if this moment is the one, and if not, which moment in their life is."),
+  ("Not sure your proof is strong enough?",
+   "Most students undersell themselves. I go through the activities list and find the number, the result or the detail they forgot they had."),
+  ("Stuck on \"what you'll do there\"?",
+   "I point your student to the real {name} program, class or group that fits their story, and check that it still exists this year."),
+  ("Now you have up to {n3} sentences. Which ones go in?",
+   "Choosing is the hard part. I tell your student which 2 or 3 matches to build the essay on, which to leave out, and how to tie them together."),
+]
+
+def cta(k, title, body):
+    return ('<aside class="cta"><p class="k">' + e(k) + '</p><h3>' + e(title) + '</h3><p style="margin:0">' + e(body) + '</p>'
+            f'<a class="btn second" href="{PAY_249}" target="_blank" rel="noopener"><span>Work with me · $249</span><small>Your $27 comes off: email me when you book</small></a></aside>')
+
 def unlocked(c):
     url = f"{BASE}hidden-priorities/{c['slug']}/unlocked-{c['key']}/"
     n = len(c["priorities"])
@@ -426,7 +445,10 @@ def unlocked(c):
              + "".join(f'<a href="#p{i+1}">Priority {i+1}: {e(p["title"])}</a>' for i, p in enumerate(c["priorities"])) +
              '<a href="#mine">Your sentences, all together</a><a href="#skip">What to leave out</a><a href="#next">Want help? Next steps</a></nav></section>')
     o.append(f'<section id="asks"><p class="kicker">Step 1</p><h2>What the essay really asks</h2><p>{e(c["prompt_note"])}</p>'
-             f'<div class="starter"><b>Do this first:</b> {e(c["homework"])}</div></section>')
+             f'<div class="starter"><b>Do this first:</b> {e(c["homework"])}</div>'
+             + cta("Next step, with me", f"Not sure which {c['name']} college fits, or what its essay really wants?",
+                   f"That's the first thing I settle with your student: which college inside {c['name']} to write for, what its prompt is really asking, and which priority to lead with.")
+             + '</section>')
     rows = []
     for i, p in enumerate(c["priorities"]):
         yes = "".join(f'<div class="good">✔ {e(x)}</div>' for x in p["act_yes"])
@@ -445,7 +467,10 @@ def unlocked(c):
              '<p>Left: what the college cares about. Right: where to look in your own life. Go row by row. The goal is the "oh wait, I DO have that" moment.</p>'
              + "".join(rows) +
              '<div class="card" style="background:var(--yellow);border:2px solid var(--ink)"><b>Your score:</b> 2 or 3 checks = you have your essay. Take each match to its card below. '
-             '1 check = build the whole essay on it. 0 checks = <a href="#next">that\'s what Work with me is for</a>.</div></section>')
+             '1 check = build the whole essay on it. 0 checks = <a href="#next">that\'s what Work with me is for</a>.</div>'
+             + cta("Next step, with me", "0 checks? Or so many you can't choose?",
+                   "Students can't see their own best matches. I read your student's resume, activities list and Common App essay, find the matches they missed, and tell them exactly which 2 or 3 to use.")
+             + '</section>')
     for i, p in enumerate(c["priorities"]):
         srcs = "".join(f'<div>🔗 <a href="{s}" target="_blank" rel="noopener">{e(t)}</a></div>' for t, s in p["sources"])
         def step(k, num, t, helper, starter, ex, key):
@@ -471,11 +496,16 @@ def unlocked(c):
             + '<div class="card" style="background:#EDEDED;border:0"><b>Check before you move on</b>'
             + "".join(f'<label class="check"><input type="checkbox" data-k="c{i}{j}"> {t}</label>' for j, t in enumerate(
                 ["Only I could have written this.", "It has at least 1 number.", f"It names something real at {c['name']}.", "Nothing is made up."]))
-            + '</div></div></section>')
+            + '</div></div>'
+            + cta("Next step, with me", *[x.format(name=c["name"], n3=3 * n) for x in PRIORITY_CTA[min(i, len(PRIORITY_CTA) - 1)]])
+            + '</section>')
     o.append('<section id="mine"><p class="kicker">Step 4</p><h2>Your sentences, all together</h2>'
              '<p>Everything you wrote above, in one place. Copy it into your draft, then write the essay in your own words around it.</p>'
              '<div class="card" id="all" style="white-space:pre-wrap;min-height:60px" aria-live="polite"></div>'
-             '<button class="copy" id="copyall" type="button">Copy all my sentences</button></section>')
+             '<button class="copy" id="copyall" type="button">Copy all my sentences</button>'
+             + cta("Next step, with me", "Turned these into a draft?",
+                   f"I review every line in Google Doc comments: what to change, and what NOT to change, so it still sounds like your student. Due {c['deadline']}.")
+             + '</section>')
     o.append('<section id="skip"><p class="kicker">What to leave out</p><h2>Lines readers have seen 100 times</h2>'
              + "".join(f'<div class="fix">❌ {e(x)}</div>' for x in c["skip"]) + '</section>')
     o.append(f'<section id="next"><p class="kicker">Want help?</p><h2>Want me to match this to your student?</h2>' + BIO +
