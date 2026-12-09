@@ -121,6 +121,7 @@ CSS = """
 @font-face{font-family:"Manrope";font-weight:700;font-display:swap;src:url(/assets/fonts/manrope-latin-700-normal.woff2) format("woff2")}
 @font-face{font-family:"Manrope";font-weight:800;font-display:swap;src:url(/assets/fonts/manrope-latin-800-normal.woff2) format("woff2")}
 @font-face{font-family:"Caveat";font-weight:700;font-display:swap;src:url(/assets/fonts/caveat-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Ms Sweeney Hand";font-weight:400;font-display:swap;src:url(/assets/fonts/ms-sweeney-hand.woff2) format("woff2")}
 :root{--bg:#F6F2E8;--paper:#FFFDF8;--ink:#06251C;--soft:#4A5D56;--cobalt:#2D6BFF;--yellow:#FFD43B;--jade:#28C97A;--green:#1E9E5E;--coral:#FF6B6B;--red:#B3261E;--line:#E3DCCB;color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
@@ -134,12 +135,24 @@ h3{font-size:20px;line-height:1.25;margin:0 0 8px}
 p{margin:0 0 12px}
 a{color:var(--cobalt)}
 .kicker{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--cobalt);margin:0 0 6px}
-.hand{font-family:Caveat,cursive;font-size:27px;line-height:1.15;color:var(--cobalt)}
+.hand{font-family:"Ms Sweeney Hand",Caveat,cursive;font-size:30px;line-height:1.2;color:var(--cobalt)}
 .hl{background:linear-gradient(transparent 55%,var(--yellow) 55%)}
 .btn{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:2px;background:var(--cobalt);color:#fff;text-decoration:none;font-weight:800;font-size:18px;border-radius:14px;padding:15px 18px;margin:10px 0;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
 .btn small{font-weight:600;font-size:13px;opacity:.9}
-.btn.dark{background:var(--ink)}
+.btn.second{background:var(--jade);color:var(--ink)}
 .btn.yellow{background:var(--yellow);color:var(--ink)}
+.bio{display:flex;gap:14px;align-items:center;margin:18px 0 0}
+.bio img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--yellow)}
+.photo{display:block;width:100%;height:auto;border-radius:16px;border:2px solid var(--ink);margin:14px 0 6px}
+.photo.half{max-width:250px;margin-left:auto;margin-right:auto}
+.cap{font-family:"Ms Sweeney Hand",Caveat,cursive;font-size:24px;color:var(--cobalt);text-align:center;margin:0 0 6px}
+.tq{margin:14px 0;background:#fff;border:1px solid var(--line);border-top:5px solid var(--yellow);border-radius:18px;padding:18px}
+.tq .who{display:flex;gap:12px;align-items:center}
+.tq .av{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;flex:none;border-radius:50%;color:var(--ink);font-size:15px;font-weight:800}
+.tq .who div{font-size:14px;line-height:1.4}
+.tq blockquote{margin:12px 0 8px;padding:12px 14px;border-radius:12px;background:#f0f1f4;color:#24252a;font-size:17px;line-height:1.55}
+.tq figcaption{font-size:12px;color:#666}
+.rec .tq{color:var(--ink)}
 .btn.ghost{background:var(--paper);color:var(--ink)}
 .btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px;margin:12px 0}
@@ -218,17 +231,45 @@ def head(title, desc, url, noindex=False):
 <body>
 """
 
-VENN = """<svg class="venn" viewBox="0 0 420 260" role="img" aria-label="Two circles: who you are, and what this college cares about. The overlap is your essay.">
-<defs><clipPath id="cl"><circle cx="160" cy="130" r="110"/></clipPath></defs>
-<circle cx="160" cy="130" r="110" fill="#DCE6FF" stroke="#2D6BFF" stroke-width="3"/>
-<circle cx="260" cy="130" r="110" fill="#D3F4E3" stroke="#1E9E5E" stroke-width="3"/>
-<circle cx="260" cy="130" r="110" fill="#FFD43B" clip-path="url(#cl)"/>
-<circle cx="160" cy="130" r="110" fill="none" stroke="#2D6BFF" stroke-width="3"/><circle cx="260" cy="130" r="110" fill="none" stroke="#1E9E5E" stroke-width="3"/>
-<g font-family="Manrope,system-ui,sans-serif" font-weight="800" fill="#06251C" text-anchor="middle">
-<text x="105" y="118" font-size="15">Who you are</text><text x="105" y="140" font-size="12" font-weight="600">activities, jobs,</text><text x="105" y="156" font-size="12" font-weight="600">your story</text>
-<text x="318" y="118" font-size="15">What this</text><text x="318" y="136" font-size="15">college wants</text><text x="318" y="156" font-size="12" font-weight="600">most this year</text>
-<text x="210" y="116" font-size="13">Hidden</text><text x="210" y="132" font-size="13">Priorities,</text><text x="210" y="148" font-size="13">Unlocked</text><text x="210" y="168" font-size="12">= your essay</text>
+VENN = """<svg class="venn" viewBox="0 0 520 300" role="img" aria-label="Two circles: who you are, and what this college wants most. The overlap, Hidden Priorities Unlocked, is your essay.">
+<defs><clipPath id="cl"><circle cx="190" cy="150" r="135"/></clipPath></defs>
+<circle cx="190" cy="150" r="135" fill="#DCE6FF"/><circle cx="330" cy="150" r="135" fill="#D3F4E3"/>
+<circle cx="330" cy="150" r="135" fill="#FFD43B" clip-path="url(#cl)"/>
+<circle cx="190" cy="150" r="135" fill="none" stroke="#2D6BFF" stroke-width="3"/><circle cx="330" cy="150" r="135" fill="none" stroke="#1E9E5E" stroke-width="3"/>
+<g font-family="Manrope,system-ui,sans-serif" fill="#06251C" text-anchor="middle">
+<text x="118" y="108" font-size="36">🎒</text>
+<text x="118" y="146" font-size="20" font-weight="800">Who</text><text x="118" y="170" font-size="20" font-weight="800">you are</text>
+<text x="118" y="196" font-size="15" font-weight="600">your story</text>
+<text x="402" y="108" font-size="36">🏛️</text>
+<text x="402" y="146" font-size="20" font-weight="800">What your</text><text x="402" y="170" font-size="20" font-weight="800">college</text>
+<text x="402" y="196" font-size="15" font-weight="600">wants most</text>
+<text x="260" y="104" font-size="32">🔑</text>
+<text x="260" y="140" font-size="17" font-weight="800">Hidden</text><text x="260" y="161" font-size="17" font-weight="800">Priorities</text>
+<text x="260" y="190" font-size="14" font-weight="700">= your essay</text>
 </g></svg>"""
+
+T = dict(
+  jeannette=("JC", "#B9A7FF", "Jeannette C., parent of a first-year applicant", "Express application essay review",
+    "As college applications deadline approached, Ms. Sweeney helped calm our nerves and provided much needed support. With our busy schedules it becomes difficult to sit and give our daughter feedback, but with the help of Ms. Sweeney the process became better."),
+  azuree=("AM", "#B9A7FF", "Azuree M., mom of twin UC applicants", "UC PIQ review",
+    "She was honest, quick, and pushed the girls to put back what only they would say. They redrafted 8 PIQs with her, and the difference is real. They sound like my twins now. 10/10."),
+  nina2=("NF", "#FF6B6B", "Nina F., parent of a UC transfer", "Transfer student essay review",
+    "I really liked that Ms Sweeney used the students words and never change their style. After my son received feedback, he was able to use that to further enhance his PIQs and we had a final review for polish and to make sure things were ready for submission."),
+  yinka=("YA", "#28C97A", "Yinka A., parent of a first-year UC applicant", "First-year and scholarship essay review",
+    "She provided very detailed feedback on the essay but also went above and beyond by providing additional information about the college, deadlines and other pertinent information that can be otherwise overlooked."),
+  nina1=("NF", "#FF6B6B", "Nina F., parent of a UC transfer", "Transfer student essay review",
+    "Most of the college counselors wanted to charge outrageous fees and I didn't feel comfortable with any of them. Ms Sweeney had a lot of reasonable options which were very direct and specific and manageable."),
+)
+
+def tq(k):
+    ini, col, who, svc, text = T[k]
+    return (f'<figure class="tq"><div class="who"><span class="av" style="background:{col}" aria-hidden="true">{ini}</span>'
+            f'<div><b>{e(who)}</b><br>{e(svc)}</div></div><blockquote>{e(text)}</blockquote>'
+            '<figcaption>From Instagram, shared with permission. Initials used for privacy.</figcaption></figure>')
+
+BIO = ('<div class="bio"><img src="/assets/hp/amanda-headshot.jpg" alt="Ms Sweeney" width="64" height="64">'
+       '<p style="margin:0;font-size:15px"><b>Researched by Ms Sweeney.</b> Former admissions reader at UChicago and AP English teacher. '
+       'I read what colleges publish so you don\'t have to.</p></div>')
 
 def parent_note_js(link):
     return ("<script>(function(){var b=document.querySelectorAll('[data-note]');b.forEach(function(x){x.addEventListener('click',function(){"
@@ -245,7 +286,7 @@ def evergreen_body(c=None):
     else:
         unlock_href, unlock_label, unlock_small, unlock_attr = "#colleges", "Unlock my college's priorities · $27", "Pick your college below", ""
     unlock = f'<a class="btn" href="{unlock_href}"{unlock_attr}><span>{unlock_label}</span><small>{unlock_small}</small></a>'
-    work = f'<a class="btn dark" href="{PAY_249}" target="_blank" rel="noopener"><span>Work with me · $249</span><small>Research + exactly what to write + my feedback</small></a>'
+    work = f'<a class="btn second" href="{PAY_249}" target="_blank" rel="noopener"><span>Work with me · $249</span><small>Research + exactly what to write + my feedback</small></a>'
     out = []
     spine = "" if not c else ('<section><p class="kicker">Why this works</p><h2>Every college has hidden priorities.</h2>'
         '<p>Feel like every supplement has hidden expectations? You\'re right. Every college has hidden priorities: the kinds of students it wants more of this year. '
@@ -255,7 +296,7 @@ def evergreen_body(c=None):
         '<div class="pain">😰 Every single supplement seems to have hidden expectations, beyond what it actually asks.</div>'
         '<div class="pain">😓 Every college sounds like the same school in a different font.</div>'
         '<div class="pain">😟 You\'ve rewritten it 6 times, and it still feels like it\'ll never be up to par.</div>'
-        '<p class="hand" style="margin-top:14px">Let me be the reader, so you can be the parent.</p></section>')
+        '<p class="hand" style="margin-top:14px">Let me be the reader, so you can be the parent.</p>' + tq("jeannette") + '</section>')
     out.append('<section><p class="kicker">The 3 usual fixes, and why they backfire</p>'
         '<div class="fix">❌ <b>"I\'ll reuse part of my Common App essay,"</b> or another college\'s Why Us with the name swapped.<br>'
         '<span class="fine">Readers see your whole application together, so a repeat wastes space. A swapped essay still sounds like it was written for somewhere else.</span></div>'
@@ -275,7 +316,7 @@ def evergreen_body(c=None):
         '<li><b>Remember what you forgot you had.</b> Questions that help you find the moments and proof in your own life.</li>'
         '<li><b>Write your first 3 sentences tonight.</b> A step-by-step card for each priority: the moment, the proof, what you\'ll do there.</li>'
         '<li><b>Skip what everyone else writes.</b> The lines readers at this college have seen 100 times.</li></ul>'
-        + unlock + '</section>')
+        + tq("yinka") + unlock + '</section>')
     if not c:
         cards = "".join(f'<a class="btn ghost" href="/hidden-priorities/{x["slug"]}/"><span>{x["name"]} · ready now</span><small>Due {x["deadline"]} · see 1 priority free</small></a>' for x in COLLEGES)
         out.append(f'<section id="colleges"><p class="kicker">Pick your college</p><h2>Which college?</h2>{cards}'
@@ -286,12 +327,13 @@ def evergreen_body(c=None):
         out.append(f'<section><p class="kicker">See one: {c["name"]}</p><div class="card"><b>{e(c["name"])} cares about: {e(p["title"].lower())}</b>'
             f'<p class="fine" style="margin:6px 0 0">Found: {e(p["says"])}</p></div>'
             '<div class="card" style="background:#FFF3B0;border:0"><b>A made-up student\'s line:</b> "When I tested soil on my grandma\'s farm, the corn on the east side came up yellow…"</div>'
-            '<p>I read applications as an admissions reader at UChicago and taught AP English. This is the research I could feel in the Why essays I fought for.</p>'
-            '<p class="fine">Azuree M., mom of twins: "…They sound like my twins now."</p></section>')
+            '<p>I read applications as an admissions reader at UChicago and taught AP English. This is the research I could feel in the Why essays I fought for.</p></section>')
     lenses = [("U", "Up top", "what leaders say"), ("N", "News + money", "what it announces and pays for"),
               ("L", "Language it repeats", "prompts, mission, required classes"), ("O", "Outcomes", "where grads go"),
               ("C", "Campus + community", "what students, parents and alumni see"), ("K", "Key numbers", "who it admits and how")]
     out.append('<section><p class="kicker">How I find them: the UNLOCK method</p><h2>Dozens of sources. 6 lenses. Your 3 to 5 priorities.</h2>'
+        '<img class="photo half" src="/assets/hp/amanda-highlighting.jpg" alt="Ms Sweeney highlighting admissions criteria on a printout" width="640" height="828" loading="lazy">'
+        '<p class="cap">Every line, highlighted. Every college.</p>'
         '<p>I read everything a college puts out, on its own site and across the internet, through 6 lenses:</p>'
         + "".join(f'<div class="letter"><b class="l">{a}</b><div><b>{b}:</b> {d}</div></div>' for a, b, d in lenses) +
         '<p>Then I bring only the most important, most useful priorities to the front, ranked, with the proof linked. '
@@ -306,14 +348,14 @@ def evergreen_body(c=None):
         '<li>I review every line in Google Doc comments: what to change, and what not to change.</li></ol>'
         f'<a class="btn" href="{PAY_249}" target="_blank" rel="noopener"><span>Work with me · $249</span><small>1 to 5 colleges in one checkout</small></a>'
         f'<p style="color:#fff;font-size:14px;margin:0">Bought the $27 unlock first? Email me when you book and I\'ll credit the $27 back.</p>'
-        '<p style="color:#fff;font-size:15px;margin:12px 0 0">"They sound like my twins now." <b>Azuree M.</b></p></div>'
+        + tq("nina2") + tq("azuree") + '</div>'
         '<table><tr><th></th><th>Unlock<br>$27</th><th>Quick check<br>$99</th><th class="win">Work with me<br>$249</th></tr>'
         '<tr><td>Your college\'s hidden priorities</td><td>✓</td><td>✕</td><td class="win">✓</td></tr>'
         '<tr><td>I study your student\'s whole file</td><td>✕</td><td>✕</td><td class="win">✓</td></tr>'
         '<tr><td>A plan for exactly what to write</td><td>✕</td><td>✕</td><td class="win">✓</td></tr>'
         '<tr><td>Feedback on the draft</td><td>✕</td><td>Top 3 fixes</td><td class="win">Every line</td></tr>'
         '<tr><td>What NOT to change</td><td>✕</td><td>✕</td><td class="win">✓</td></tr></table>'
-        '<p class="fine">Write it yourself: the fill-in page comes with your $27 unlock.</p>'
+        + tq("nina1") + '<p class="fine">Write it yourself: the fill-in page comes with your $27 unlock.</p>'
         f'<p class="fine"><b>Quick check · $99:</b> already wrote it and just want a second set of eyes? I\'ll mark it Ready to submit, Needs a fix or Needs a rethink, and flag the 3 biggest fixes. It doesn\'t include the research or a plan. <a href="{PAY_99}" target="_blank" rel="noopener">Book a Quick check →</a></p></section>')
     any_college = (f"Each college gets its own research before it goes on sale. Ready now: {', '.join(x['name'] for x in COLLEGES)}. "
                    f"Next up: {', '.join(NEXT_UP)}. Need a different one? Email {EMAIL}.")
@@ -324,7 +366,8 @@ def evergreen_body(c=None):
             ("More than one college?", "Unlock each college on its own page. Or choose Work with me, which covers 1 to 5 colleges in one checkout."),
             ("Is this the same as your free cheat sheet?", "No. The free cheat sheet shows the basics. This is the full research: every priority, ranked and linked, with a step-by-step card for each one.")]
     out.append('<section><p class="kicker">Questions</p>' + "".join(f'<details><summary>{e(q)}</summary><p style="margin:8px 0 0">{e(a)}</p></details>' for q, a in faqs) + '</section>')
-    out.append('<section><h2>Stop guessing what your college wants. Unlock it.</h2>' + unlock + work +
+    out.append('<section><img class="photo" src="/assets/hp/amanda-writing.jpg" alt="Ms Sweeney writing notes outside" width="720" height="720" loading="lazy">'
+        '<h2>Stop guessing what your college wants. Unlock it.</h2>' + unlock + work +
         '<button class="copy" data-note type="button">Student? Copy a note for your parents</button></section>')
     return "\n".join(out)
 
@@ -342,8 +385,8 @@ def evergreen():
             '<p>A Why Us essay only works when it matches what that one college cares about most. Pick the college. I find what it cares about, so you write to it instead of guessing.</p>'
             '<p>Feel like every supplement has hidden expectations? You\'re right. Every college has hidden priorities: the kinds of students it wants more of this year. Your job is to show you\'re one of them, using only the parts of your story that fit.</p>'
             '<a class="btn" href="#colleges"><span>Unlock my college\'s priorities · $27</span><small>Pick your college below</small></a>'
-            f'<a class="btn dark" href="{PAY_249}" target="_blank" rel="noopener"><span>Work with me · $249</span><small>Research + exactly what to write + my feedback</small></a>'
-            '<p class="fine"><a href="#options">Already have a draft? See your options ↓</a></p></section>')
+            f'<a class="btn second" href="{PAY_249}" target="_blank" rel="noopener"><span>Work with me · $249</span><small>Research + exactly what to write + my feedback</small></a>'
+            '<p class="fine"><a href="#options">Already have a draft? See your options ↓</a></p>' + BIO + '</section>')
     return h + '<main class="wrap">' + hero + evergreen_body(None) + '</main>' + footer() + parent_note_js(url) + "</body></html>\n"
 
 def college_sales(c):
@@ -363,8 +406,8 @@ def college_sales(c):
             f'<p style="margin-top:16px"><b>That\'s 1 of {n}.</b> Your full {e(c["name"])} research has the other {n-1}, each with a step-by-step card, plus what to leave out and your fill-in page.</p>'
             + locks +
             f'<a class="btn" href="{c["pay27"]}" target="_blank" rel="noopener"><span>Unlock all of {e(c["name"])}\'s priorities · $27</span><small>Instant: you go straight to your page after you pay</small></a>'
-            f'<a class="btn dark" href="{PAY_249}" target="_blank" rel="noopener"><span>Want me to match them to your student? Work with me · $249</span><small>Research + exactly what to write + my feedback</small></a>'
-            f'<p class="fine">{e(c["name"])} is due {e(c["deadline"])}. <a href="#options">Already have a draft? See your options ↓</a></p></section>')
+            f'<a class="btn second" href="{PAY_249}" target="_blank" rel="noopener"><span>Want me to match them to your student? Work with me · $249</span><small>Research + exactly what to write + my feedback</small></a>'
+            f'<p class="fine">{e(c["name"])} is due {e(c["deadline"])}. <a href="#options">Already have a draft? See your options ↓</a></p>' + BIO + '</section>')
     return h + '<main class="wrap">' + hero + evergreen_body(c) + '</main>' + footer() + parent_note_js(url) + "</body></html>\n"
 
 def unlocked(c):
@@ -435,7 +478,7 @@ def unlocked(c):
              '<button class="copy" id="copyall" type="button">Copy all my sentences</button></section>')
     o.append('<section id="skip"><p class="kicker">What to leave out</p><h2>Lines readers have seen 100 times</h2>'
              + "".join(f'<div class="fix">❌ {e(x)}</div>' for x in c["skip"]) + '</section>')
-    o.append(f'<section id="next"><p class="kicker">Want help?</p><h2>Want me to match this to your student?</h2>'
+    o.append(f'<section id="next"><p class="kicker">Want help?</p><h2>Want me to match this to your student?</h2>' + BIO +
              '<div class="rec"><span class="badge">MY RECOMMENDATION</span><h3 style="margin:10px 0 4px;color:#fff;font-size:22px">Work with me · $249</h3>'
              '<p style="color:#fff">I study your student\'s whole file, tell them exactly what to write, and review every line in Google Doc comments, including what NOT to change. '
              'You already paid $27 for this page: email me when you book and I\'ll credit it back.</p>'
