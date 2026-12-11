@@ -12,7 +12,7 @@ shipping OFF), paste the link into "pay27", run  python3 build_hidden_priorities
 Rules: every priority links to where the college said it. Made-up students only.
 No politics, no rankings, admit rates or money troubles in essay advice. "I," not "we".
 """
-import html, json, pathlib
+import html, urllib.parse, json, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent
 BASE = "https://mssweeneysays.github.io/"
@@ -710,6 +710,10 @@ summary{font-weight:800;cursor:pointer}
 footer{padding:28px 0 48px;font-size:14px;color:var(--soft)}
 /* paid page */
 .banner{background:var(--jade);color:var(--ink);text-align:center;font-weight:800;padding:10px 12px;font-size:15px}
+.savebar{background:var(--yellow);color:var(--ink);border-bottom:3px solid var(--ink);padding:14px 16px;text-align:center}
+.savebar p{margin:4px auto;max-width:640px}.savebar-t{font-weight:800;font-size:18px}.savebar-s{font-size:15px}
+.savebar-b{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:10px 0 6px}
+.savebtn{font:inherit;font-weight:800;font-size:16px;background:var(--cobalt);color:#fff;text-decoration:none;border:2px solid var(--ink);border-radius:12px;padding:10px 16px;box-shadow:3px 3px 0 var(--ink);cursor:pointer}
 .pcard{background:var(--paper);border:2px solid var(--ink);border-radius:18px;padding:18px;margin:18px 0}
 .pcard .src{font-size:14px}
 .fitbox{background:#E5F7EC;border-radius:12px;padding:12px 14px;margin:10px 0;font-size:15px}
@@ -731,7 +735,7 @@ textarea{min-height:76px;resize:vertical}
 .cta .k{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--green);margin:0 0 4px}
 .cta h3{margin:0 0 6px}
 .cta .btn{margin:12px 0 4px}
-@media print{.banner,.btn,.copy,nav{display:none}}
+@media print{.banner,.savebar,.btn,.copy,nav{display:none}}
 """
 
 def head(title, desc, url, noindex=False):
@@ -957,11 +961,26 @@ def cta(k, title, body):
     return ('<aside class="cta"><p class="k">' + e(k) + '</p><h3>' + e(title) + '</h3><p style="margin:0">' + e(body) + '</p>'
             f'<a class="btn second" href="{PAY_249}" target="_blank" rel="noopener"><span>Work with me · $249</span><small>Your $27 comes off: email me when you book</small></a></aside>')
 
+def save_bar(url, name):
+    """Top-of-page bar on every paid page: how to get back here later."""
+    mail = ("mailto:?subject=" + urllib.parse.quote(f"My {name} Hidden Priorities page")
+            + "&body=" + urllib.parse.quote("Here's my page: " + url))
+    return ('<div class="savebar"><p class="savebar-t">🔖 Save this page now so you can come back to it anytime.</p>'
+            '<p class="savebar-s">On a phone: tap Share, then <b>Add Bookmark</b> or <b>Add to Home Screen</b>. '
+            'On a computer: press <b>Ctrl+D</b> (<b>Cmd+D</b> on a Mac).</p>'
+            '<div class="savebar-b"><button type="button" class="savebtn" id="copylink">Copy my link</button>'
+            f'<a class="savebtn" href="{e(mail)}">Email it to myself</a></div>'
+            '<p class="savebar-s">I\'ll also email you this link. Your notes save on this device only.</p></div>'
+            "<script>(function(){var b=document.getElementById('copylink');if(!b)return;b.addEventListener('click',function(){"
+            f"var u='{url}';function ok(){{b.textContent='Copied ✓';}}"
+            "if(navigator.clipboard){navigator.clipboard.writeText(u).then(ok,function(){prompt('Copy your link:',u);});}"
+            "else{prompt('Copy your link:',u);}});})();</script>")
+
 def unlocked(c):
     url = f"{BASE}hidden-priorities/{c['slug']}/unlocked-{c['key']}/"
     n = len(c["priorities"])
     h = head(f"Your {c['name']} hidden priorities · Ms Sweeney Says", f"{c['name']}'s hidden priorities, unlocked.", url, noindex=True)
-    o = ['<div class="banner">🔖 This page is yours. Bookmark it now. Your notes save on this device.</div><main class="wrap">']
+    o = [save_bar(url, c["name"]) + '<main class="wrap">']
     o.append(f'<section><p class="kicker">Hidden Priorities, Unlocked · {e(c["name"])}</p>'
              f'<h1>{e(c["name"])}\'s {n} hidden priorities, <span class="hl">unlocked.</span></h1>'
              f'<p>Here\'s what {e(c["name"])} cares about most this year, in plain words, with the proof linked. Use it in 3 steps:</p>'
