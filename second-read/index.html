@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Was it your essay? Free Common App checklist</title>
+<meta name="claude:search" content="A free self-check for students and parents after early decision or early action results. It walks through every written part of the Common App with tick boxes that strike through, a running count and a result box. It ends with The Second Read, a paid review of the Common App by a former admissions reader, with parent quotes and photos. Cream and cobalt, with yellow highlighter accents.">
+<meta name="description" content="Got a no or a deferral in the early round? Use this free checklist to see whether your Common App is doing its job before Regular Decision.">
+<link rel="canonical" href="https://mssweeneysays.github.io/second-read/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Was your Common App essay the reason you got a no?">
+<meta property="og:description" content="A free checklist for every written part of the Common App, from a former UChicago admissions reader.">
+<meta property="og:url" content="https://mssweeneysays.github.io/second-read/">
+<meta property="og:image" content="https://mssweeneysays.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#2D6BFF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Manrope:wght@500;700;800&display=swap">
+<style>
+@font-face{font-family:"Ms Sweeney Hand";font-weight:400;font-display:swap;src:url(/assets/fonts/ms-sweeney-hand.woff2) format("woff2")}
+:root{--bg:#F6F2E8;--paper:#FFFDF8;--ink:#06251C;--soft:#4A5D56;--cobalt:#2D6BFF;--yellow:#FFD43B;--jade:#28C97A;--green:#1E9E5E;--coral:#FF6B6B;--line:#E3DCCB;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+main{max-width:720px;margin:0 auto;padding:0 18px}
+h1{font-size:clamp(32px,7.4vw,48px);line-height:1.12;margin:8px 0 14px;font-weight:800}
+h2{font-size:clamp(24px,5.6vw,32px);line-height:1.15;margin:0 0 12px;font-weight:800}
+h3{font-size:19px;line-height:1.25;margin:0 0 4px}
+a{color:var(--cobalt)}
+.hl{background:linear-gradient(transparent 50%,var(--yellow) 50%);padding:0 4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hand{font-family:"Ms Sweeney Hand",Caveat,cursive;font-size:30px;line-height:1.2;color:var(--cobalt);margin:0}
+.top{background:var(--cobalt);color:#fff;padding:12px 18px;font-weight:800;text-align:center;font-size:15px}
+header{padding:30px 0 6px}
+.lede{font-size:19px;margin:0 0 16px}
+.btn{display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px;background:var(--cobalt);color:#fff;text-decoration:none;font-weight:800;font-size:18px;border-radius:14px;padding:14px 18px;margin:10px 0;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.btn small{font-weight:600;font-size:13px;opacity:.92}
+.btn.alt{background:var(--paper);color:var(--ink)}
+.btn.y{background:var(--yellow);color:var(--ink);border-color:#fff;box-shadow:none}
+.btn:focus-visible,label.ck input:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px}
+.bio{display:flex;gap:14px;align-items:center;margin:14px 0 6px}
+.bio img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--yellow)}
+.bio p{margin:0;font-size:15px}
+.card{background:var(--paper);border:2px solid var(--ink);border-radius:16px;padding:18px;margin:18px 0;box-shadow:4px 4px 0 var(--ink)}
+.c7{display:grid;grid-template-columns:minmax(0,1fr) auto;border:2px solid var(--ink);border-radius:12px;overflow:hidden;font-size:15px;margin:12px 0}
+.c7 div{padding:8px 12px;border-bottom:1px solid var(--line);background:#fff}
+.c7 .h{background:var(--ink);color:#fff;font-weight:800}
+.c7 .v{font-weight:800;text-align:right}
+.c7 .y{background:#FFF6D1}
+.fine{font-size:14px;color:var(--soft)}
+.step{display:flex;gap:10px;align-items:flex-start;margin:6px 0 10px}
+.n{flex:none;display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--yellow);border:2px solid var(--ink);align-items:center;justify-content:center;font-weight:800}
+.why{background:#DCE6FF;border-radius:12px;padding:10px 14px;margin:8px 0 12px;font-size:15px}
+label.ck{display:flex;gap:12px;align-items:flex-start;padding:10px 4px;border-top:1px solid var(--line);cursor:pointer;font-weight:600}
+label.ck input{flex:none;width:24px;height:24px;margin:2px 0 0;accent-color:var(--green)}
+label.ck input:checked+span{text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:var(--green)}
+.prog{position:sticky;top:0;z-index:5;background:var(--ink);color:#fff;padding:10px 18px}
+.prog div{max-width:720px;margin:0 auto;display:flex;gap:12px;align-items:center;font-weight:800;font-size:15px}
+.bar{flex:1;height:12px;background:rgba(255,255,255,.2);border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--jade);transition:width .2s}
+.result{background:var(--cobalt);color:#fff;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);border-radius:16px;padding:18px;margin:22px 0}
+.result b{display:block;font-size:22px;line-height:1.2;margin-bottom:6px}
+.result p{margin:0}
+.result a{color:var(--yellow);font-weight:800}
+.tq{color:var(--ink);margin:14px 0;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px}
+.tq .who{display:flex;gap:10px;align-items:center}
+.tq .av{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;flex:none;border-radius:50%;color:var(--ink);font-size:15px;font-weight:800}
+.tq .who div{font-size:14px;line-height:1.4}
+.tq blockquote{margin:12px 0 8px;padding:12px 14px;border-radius:12px;background:#f0f1f4;color:#24252a;font-size:16px;line-height:1.55}
+.tq figcaption{font-size:12px;color:#666}
+.offer{background:var(--ink);color:#fff;border-radius:18px;padding:22px 18px;margin:28px 0}
+.offer h2,.offer h3{color:#fff}
+.offer .k{color:var(--yellow);font-weight:800;margin:0 0 4px}
+.photo{display:block;width:100%;height:auto;border-radius:16px;border:2px solid #fff;margin:14px 0}
+.price{font-size:44px;font-weight:800;margin:6px 0}
+.price small{font-size:16px;font-weight:600;opacity:.85}
+.offer ul{padding-left:20px;margin:10px 0}
+.offer li{margin:6px 0}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:14px 0}
+.split div{border-radius:14px;padding:14px;font-size:15px}
+.split .in{background:var(--jade);color:var(--ink)}
+.split .out{background:rgba(255,255,255,.1)}
+.split b{display:block;font-size:17px;margin-bottom:4px}
+.dates{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
+.dates div{background:rgba(255,255,255,.1);border-radius:12px;padding:10px 12px;font-size:15px}
+.dates b{display:block;font-size:20px;color:var(--yellow)}
+.offer .fine{color:#C9D6D1}
+.offer .fine a{color:var(--yellow)}
+.addons{background:var(--paper);color:var(--ink);border-radius:14px;padding:16px;margin:16px 0}
+.addons h3{color:var(--ink)}
+.addons .row{border-top:1px solid var(--line);padding:10px 0}
+.addons .row:first-of-type{border-top:0}
+.creds{display:grid;gap:8px;margin:12px 0}
+.creds div{background:var(--paper);border-left:6px solid var(--yellow);border-radius:8px;padding:10px 12px;font-size:15px}
+footer{padding:28px 0 48px;font-size:14px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="top">Got a no or a deferral this week? Start here before your Regular Decision deadlines.</div>
+
+<main>
+<header>
+  <p class="hand">Ms Sweeney says…</p>
+  <h1>Was your Common App essay <span class="hl">the reason you got a no?</span></h1>
+  <p class="lede">Maybe. At some colleges the essay counts as much as your grades. But it's almost never the only reason, and you shouldn't have to guess.</p>
+  <a class="btn" href="#second-read"><span>Get a reader's answer: The Second Read</span><small>A former admissions reader checks your whole Common App</small></a>
+  <a class="btn alt" href="#list"><span>Check it yourself with the free checklist</span><small>About 15 minutes. Nothing you tick leaves your screen.</small></a>
+  <div class="bio"><img src="/assets/hp/amanda-headshot.jpg" alt="Ms Sweeney" width="64" height="64"><p><b>Ms Sweeney.</b> Former UChicago admissions reader and AP English Literature teacher.</p></div>
+</header>
+
+<section class="card">
+  <h2>Why the essay matters more than you think</h2>
+  <p>Every college publishes a Common Data Set. Table C7 shows how much each part of an application counts. Here's how a selective college's C7 can read:</p>
+  <div class="c7" role="table" aria-label="Example of a Common Data Set C7 table">
+    <div class="h" role="cell">Factor</div><div class="h v" role="cell">Rating</div>
+    <div role="cell">Rigor of secondary school record</div><div class="v" role="cell">Very Important</div>
+    <div role="cell">Academic GPA</div><div class="v" role="cell">Very Important</div>
+    <div class="y" role="cell"><b>Application essay</b></div><div class="v y" role="cell">Very Important</div>
+    <div role="cell">Recommendations</div><div class="v" role="cell">Very Important</div>
+  </div>
+  <p>So the essay sits right next to your grades. But a no in December comes from the whole file. The rest of your writing has to back up the same story. That's what this checks.</p>
+  <p class="fine">Sample rows for illustration. Ratings vary by college, so look up the C7 table for each school on your list.</p>
+</section>
+
+<div class="prog" aria-live="polite"><div><span id="count">0 of 0 checked</span><span class="bar"><i id="fill"></i></span></div></div>
+
+<section id="list">
+
+  <div class="card">
+    <div class="step"><span class="n">1</span><div><h3>Start with your story</h3><p class="fine">Before you read anything, write these down on paper.</p></div></div>
+    <div class="why">If a reader remembers 1 thing about me, it's ______. The 3 traits I most want them to see are ______, ______ and ______.</div>
+    <label class="ck"><input type="checkbox"><span>I wrote my 1 sentence and my 3 traits before rereading anything.</span></label>
+  </div>
+
+  <div class="card">
+    <div class="step"><span class="n">2</span><div><h3>Personal essay (650 words)</h3><p class="fine">Its job: show who you are in a way the rest of the file can't.</p></div></div>
+    <label class="ck"><input type="checkbox"><span>Only I could have written it. Swap in a friend's name and it stops working.</span></label>
+    <label class="ck"><input type="checkbox"><span>It shows at least 2 of my 3 traits through moments, not just tells them.</span></label>
+    <label class="ck"><input type="checkbox"><span>It reveals something my activities and grades don't already say.</span></label>
+    <label class="ck"><input type="checkbox"><span>The ending is about who I am now, not just what happened.</span></label>
+    <label class="ck"><input type="checkbox"><span>It names no single college and has nothing written for my early school.</span></label>
+    <label class="ck"><input type="checkbox"><span>I was proud of it when I hit submit. If not, it needs work, not a fresh start.</span></label>
+  </div>
+
+  <div class="card">
+    <div class="step"><span class="n">3</span><div><h3>Activities list (10 entries, 150 characters each)</h3><p class="fine">Its job: prove depth and impact fast.</p></div></div>
+    <label class="ck"><input type="checkbox"><span>My most important, most time-heavy activities come first.</span></label>
+    <label class="ck"><input type="checkbox"><span>Each description starts with an action verb and includes a number (hours, people, money, results).</span></label>
+    <label class="ck"><input type="checkbox"><span>The position box carries my title, so the description can carry the impact.</span></label>
+    <label class="ck"><input type="checkbox"><span>Nothing here repeats my essay word for word.</span></label>
+  </div>
+
+  <div class="card">
+    <div class="step"><span class="n">4</span><div><h3>Honors and additional information</h3><p class="fine">Their job: show level, and give context only you can explain.</p></div></div>
+    <label class="ck"><input type="checkbox"><span>My strongest honors come first, with the level marked correctly.</span></label>
+    <label class="ck"><input type="checkbox"><span>Additional information explains real context (a disruption, family duties, a school limit) or is left blank.</span></label>
+    <label class="ck"><input type="checkbox"><span>Additional information isn't a second essay.</span></label>
+  </div>
+
+  <div class="card">
+    <div class="step"><span class="n">5</span><div><h3>"Why us" supplements</h3><p class="fine">Their job: prove fit with evidence. These are the easiest to get wrong in a rush.</p></div></div>
+    <label class="ck"><input type="checkbox"><span>I rebuilt each one for its college instead of editing my early school's version.</span></label>
+    <label class="ck"><input type="checkbox"><span>No leftover names, programs or professors from another college.</span></label>
+    <label class="ck"><input type="checkbox"><span>Every detail I name ties back to something I've done or want to do.</span></label>
+    <label class="ck"><input type="checkbox"><span>It answers this college's exact prompt and stays inside its word limit.</span></label>
+  </div>
+
+  <div class="card">
+    <div class="step"><span class="n">6</span><div><h3>Community, identity and short answers</h3><p class="fine">Their job: add a new side of you.</p></div></div>
+    <label class="ck"><input type="checkbox"><span>Each one adds a story or trait my personal essay doesn't cover.</span></label>
+    <label class="ck"><input type="checkbox"><span>Short answers still sound like me, not like a résumé.</span></label>
+    <label class="ck"><input type="checkbox"><span>If I reused a response, I changed it to fit the new prompt.</span></label>
+  </div>
+
+  <div class="card">
+    <div class="step"><span class="n">7</span><div><h3>Does it all tell one story?</h3><p class="fine">The test a reader applies without saying so.</p></div></div>
+    <label class="ck"><input type="checkbox"><span>Reading in order (essay, activities, supplements), I can spot my 3 traits in each part.</span></label>
+    <label class="ck"><input type="checkbox"><span>Nothing contradicts anything else, like my intended major or main interest.</span></label>
+    <label class="ck"><input type="checkbox"><span>Someone who doesn't know me could describe me in 1 sentence after reading.</span></label>
+    <label class="ck"><input type="checkbox"><span>I read the whole application aloud once to catch typos and repeats.</span></label>
+  </div>
+
+  <div class="card">
+    <div class="step"><span class="n">8</span><div><h3>Only if you were deferred</h3><p class="fine">Its job: keep the door open with new information.</p></div></div>
+    <label class="ck"><input type="checkbox"><span>I checked what this college asks deferred students to send, and what it says not to send.</span></label>
+    <label class="ck"><input type="checkbox"><span>My letter of continued interest shares real updates since I applied, not my essay again.</span></label>
+  </div>
+
+  <div class="result" id="result" aria-live="polite"><b>Your result</b><p>Tick what's true. Your result shows up here.</p></div>
+</section>
+
+<section class="offer" id="second-read">
+  <p class="k">Peace of mind before Regular Decision</p>
+  <h2>The Second Read</h2>
+  <img class="photo" src="/assets/hp/amanda-highlighting.jpg" alt="Ms Sweeney highlighting an application printout" width="640" height="828" loading="lazy">
+  <p>Colleges gave your Common App its first read. I'll give it the second one before it goes out again. I read it the way an admissions reader does, tell you which parts are doing their job and which aren't, and show you exactly what to change.</p>
+  <p class="price">$299 <small>your whole Common App</small></p>
+  <div class="split">
+    <div class="in"><b>Included: the Common App</b>The part every college gets: your personal statement, activities list, honors and additional information.</div>
+    <div class="out"><b>Not included: supplements</b>Each college's own extra questions, like "Why us." They need research on that college, so they're add-ons below.</div>
+  </div>
+  <ul>
+    <li><b>A straight answer on your essay:</b> keep it, tighten it or replace it, and why.</li>
+    <li><b>A 1-page job map:</b> every section marked Ready, Tighten or Rethink.</li>
+    <li><b>Comments right in your Google Doc.</b></li>
+    <li><b>A consistency check:</b> do your essay and activities tell one story, with no repeats or gaps?</li>
+  </ul>
+  <div class="dates">
+    <div><b>5 days</b>from when I get your drafts</div>
+    <div><b>Dec 22</b>send drafts by this date for Jan 1 deadlines</div>
+    <div><b>Limited</b>spots over winter break</div>
+  </div>
+  <a class="btn y" href="https://www.paypal.com/ncp/payment/PLB-984BE2WKLU7Q"><span>Book The Second Read · $299</span></a>
+
+  <div class="addons">
+    <h3>Add your supplements</h3>
+    <div class="row"><b>Supplement read · $99 per college.</b> Already wrote them? I read every supplement for that college and rank the 3 biggest fixes. Reading only, no college research. <a href="https://www.paypal.com/ncp/payment/G2BSHYRRS49U6" target="_blank" rel="noopener">Book a Supplement read</a></div>
+    <div class="row"><b>Work with me · $249 for 1 to 5 colleges.</b> I research each college, tell you exactly what to write, then give feedback. The more colleges you add, the less each one costs. <a href="https://www.paypal.com/ncp/payment/VQQDWBLYADDTL" target="_blank" rel="noopener">Work with me</a></div>
+  </div>
+
+<figure class="tq"><div class="who"><span class="av" style="background:#B9A7FF" aria-hidden="true">AM</span><div><b>Azuree M., mom of twin UC applicants</b><br>UC PIQ review</div></div><blockquote>She was honest, quick, and pushed the girls to put back what only they would say. They redrafted 8 PIQs with her, and the difference is real. They sound like my twins now. 10/10.</blockquote><figcaption>From Instagram, shared with permission. Initials used for privacy.</figcaption></figure>
+<figure class="tq"><div class="who"><span class="av" style="background:#28C97A" aria-hidden="true">YA</span><div><b>Yinka A., parent of a first-year UC applicant</b><br>First-year and scholarship essay review</div></div><blockquote>She provided very detailed feedback on the essay but also went above and beyond by providing additional information about the college, deadlines and other pertinent information that can be otherwise overlooked.</blockquote><figcaption>From Instagram, shared with permission. Initials used for privacy.</figcaption></figure>
+
+  <p class="fine">A parent or guardian books and pays. Full refund any time before I start reading, or if I miss the 5 days. No refund once feedback is delivered. Not sure it's a fit? DM me SECOND READ on Instagram at @mssweeneysays for a free 15-minute call.</p>
+</section>
+
+<section>
+  <h2>Who's reading</h2>
+  <img class="photo" style="border-color:var(--ink)" src="/assets/hp/amanda-teaching.jpg" alt="Ms Sweeney teaching in front of a room" width="900" height="674" loading="lazy">
+  <div class="creds">
+    <div><b>Former UChicago admissions reader.</b> I know what universities are looking for.</div>
+    <div><b>AP English Literature teacher.</b> I know how to answer every prompt.</div>
+    <div><b>Over a decade in Fortune 100 marketing.</b> I know how to position a student.</div>
+  </div>
+  <p>No other admissions coach can say all 3.</p>
+<figure class="tq"><div class="who"><span class="av" style="background:#B9A7FF" aria-hidden="true">JC</span><div><b>Jeannette C., parent of a first-year applicant</b><br>Express application essay review</div></div><blockquote>As college applications deadline approached, Ms. Sweeney helped calm our nerves and provided much needed support. With our busy schedules it becomes difficult to sit and give our daughter feedback, but with the help of Ms. Sweeney the process became better.</blockquote><figcaption>From Instagram, shared with permission. Initials used for privacy.</figcaption></figure>
+<figure class="tq"><div class="who"><span class="av" style="background:#FF6B6B" aria-hidden="true">NF</span><div><b>Nina F., parent of a UC transfer</b><br>Transfer student essay review</div></div><blockquote>Most of the college counselors wanted to charge outrageous fees and I didn&#x27;t feel comfortable with any of them. Ms Sweeney had a lot of reasonable options which were very direct and specific and manageable.</blockquote><figcaption>From Instagram, shared with permission. Initials used for privacy.</figcaption></figure>
+  <a class="btn" href="#second-read"><span>Book The Second Read · $299</span></a>
+</section>
+
+<footer>© Ms Sweeney Says. This checklist is general guidance, not a prediction of any admission decision.</footer>
+</main>
+
+<script>
+{
+  const boxes=[...document.querySelectorAll('#list input[type=checkbox]')];
+  const count=document.getElementById('count'),fill=document.getElementById('fill'),res=document.getElementById('result');
+  const key='msw-second-read-check';
+  try{const s=JSON.parse(localStorage.getItem(key)||'[]');boxes.forEach((b,i)=>{b.checked=!!s[i]})}catch(e){}
+  const set=(t,p,link)=>{res.innerHTML='';const b=document.createElement('b');b.textContent=t;const q=document.createElement('p');q.textContent=p+' ';if(link){const a=document.createElement('a');a.href='#second-read';a.textContent='See The Second Read';q.appendChild(a)}res.append(b,q)};
+  const draw=()=>{
+    const done=boxes.filter(b=>b.checked).length,total=boxes.length,open=total-done;
+    count.textContent=done+' of '+total+' checked';
+    fill.style.width=(done/total*100)+'%';
+    if(done===0)set('Your result',"Tick what's true. Your result shows up here.",false);
+    else if(open===0)set('Every box is ticked','Your application tells one clear story. Read it aloud once more, then submit. Want a reader to confirm it?',true);
+    else if(open<=3)set(open+' boxes still open','Those are your fixes for this week. If you can\'t tell how to fix them, that\'s what a second read is for.',true);
+    else set(open+' boxes still open',"That's normal after an early round, and it's fixable before your deadlines. This is exactly what The Second Read covers.",true);
+    try{localStorage.setItem(key,JSON.stringify(boxes.map(b=>b.checked)))}catch(e){}
+  };
+  boxes.forEach(b=>b.addEventListener('change',draw));
+  draw();
+}
+</script>
+</body>
+</html>
