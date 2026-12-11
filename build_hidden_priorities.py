@@ -31,6 +31,11 @@ dict(
                "not \"Cornell.\" So every priority below works best when you tie it to your college."),
   homework=("Open your college's own mission page and highlight the 3 words it repeats most. "
             "Those words tell you which priority below to lead with."),
+  free_good=("When I fixed the Wi-Fi and phones for 3 older neighbors, I noticed they all called me about the same 2 problems. "
+             "So I wrote a 1-page guide in big print and taught them to fix both on their own. "
+             "At Cornell, I'll join research that turns what real people need into tools they can actually use."),
+  free_vague=("When I volunteered, I noticed my community needs help. So I became passionate about giving back. "
+              "At Cornell, I'll take advantage of amazing research opportunities."),
   skip=["Quoting \"any person, any study.\" Every applicant does.",
         "The gorges, Ithaca's beauty, or the Big Red name.",
         "Naming a professor or program with no link to something you've done.",
