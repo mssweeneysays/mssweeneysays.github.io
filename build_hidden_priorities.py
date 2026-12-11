@@ -970,7 +970,7 @@ def save_bar(url, name):
             'On a computer: press <b>Ctrl+D</b> (<b>Cmd+D</b> on a Mac).</p>'
             '<div class="savebar-b"><button type="button" class="savebtn" id="copylink">Copy my link</button>'
             f'<a class="savebtn" href="{e(mail)}">Email it to myself</a></div>'
-            '<p class="savebar-s">I\'ll also email you this link. Your notes save on this device only.</p></div>'
+            '<p class="savebar-s">I\'ll email you this link within 15 minutes. If it\'s not there, check spam or Promotions. Your notes save on this device only.</p></div>'
             "<script>(function(){var b=document.getElementById('copylink');if(!b)return;b.addEventListener('click',function(){"
             f"var u='{url}';function ok(){{b.textContent='Copied ✓';}}"
             "if(navigator.clipboard){navigator.clipboard.writeText(u).then(ok,function(){prompt('Copy your link:',u);});}"
