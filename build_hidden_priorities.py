@@ -8,6 +8,12 @@
 Add a college: research it with the hidden-priorities skill, add a dict to COLLEGES, make its
 $27 PayPal link (return URL = its unlocked page, required note "Student's first name",
 shipping OFF), paste the link into "pay27", run  python3 build_hidden_priorities.py
+  PayPal link checklist (Amanda, Dec 11):
+  - Item name exactly "Hidden Priorities, Unlocked: <School>" (the delivery email script matches on it;
+    then add the school's unlocked URL to SCHOOLS in hidden-priorities-delivery.gs).
+  - Description must include: "After you pay, you'll land on your page right away. I'll also email you
+    the link within 15 minutes. If it's not there, check spam or Promotions."
+  - The paid page's top save bar already carries the same 15-minute email line (save_bar()).
 
 Rules: every priority links to where the college said it. Made-up students only.
 No politics, no rankings, admit rates or money troubles in essay advice. "I," not "we".
