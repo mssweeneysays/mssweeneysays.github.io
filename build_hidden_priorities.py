@@ -216,7 +216,7 @@ dict(
              "UChicago has amazing climate research.")),
   ]),dict(
   slug="columbia", name="Columbia", key="e8178166", deadline="Jan 1",
-  pay27="#paypal-link-needed",
+  pay27="https://www.paypal.com/ncp/payment/PLB-JC4C6KUH9NGX",
   prompt_note=("Columbia asks 6 short questions, most at 150 words. The Why Columbia question asks: "
                "\"Why are you interested in attending Columbia University?\" and tells you to consider "
                "\"the aspect(s) that you find unique and compelling about Columbia.\" 150 words is about 6 sentences, so every one has to be about Columbia, not any big school. "
@@ -320,7 +320,7 @@ dict(
              "Columbia will help me network and get a great job.")),
   ]),dict(
   slug="princeton", name="Princeton", key="f6fc1ed6", deadline="Jan 1",
-  pay27="#paypal-link-needed",
+  pay27="https://www.paypal.com/ncp/payment/PLB-W2HBZGFM6SWF",
   prompt_note=("Princeton has no Why Princeton essay. Instead, it asks an academic question (250 words) about what you'd study and how Princeton's programs fit, "
                "a 250-word question that starts \"Princeton has a longstanding commitment to understanding our responsibility to society,\" "
                "a 400-500 word \"Your Voice\" essay, and 3 short answers. It also asks for a graded paper. "
@@ -427,7 +427,7 @@ dict(
   ]),
 dict(
   slug="duke", name="Duke", key="3c497638", deadline="Jan 4",
-  pay27="#paypal-link-needed",
+  pay27="https://www.paypal.com/ncp/payment/PLB-K9WG3ANCWFDW",
   prompt_note=("Duke asks 1 required essay of 250 words: \"What is your impression of Duke as a university and community, and why do you believe it is a good match\" "
                "for your goals, values and interests. Notice it says university AND community. Most drafts only talk about classes. "
                "Duke also offers optional 250-word essays, including a difference of opinion with someone you care about."),
@@ -529,7 +529,7 @@ dict(
   ]),
 dict(
   slug="penn", name="Penn", key="556c0169", deadline="Jan 5",
-  pay27="#paypal-link-needed",
+  pay27="https://www.paypal.com/ncp/payment/PLB-5U7WTNLJKH9S",
   prompt_note=("Penn asks 3 short essays, 50 to 200 words each: a thank-you note, \"How will you explore community at Penn?\" "
                "and a question for your undergraduate school (the College, Wharton, Engineering or Nursing). "
                "The community question also says: \"Consider how Penn will help shape your perspective, and how your experiences and perspective will help shape Penn.\" "
