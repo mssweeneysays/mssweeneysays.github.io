@@ -24,6 +24,7 @@ ROOT = pathlib.Path(__file__).resolve().parent
 BASE = "https://mssweeneysays.github.io/"
 PAY_249 = "https://www.paypal.com/ncp/payment/VQQDWBLYADDTL"   # Work with me, 1 to 5 colleges
 PAY_99 = "https://www.paypal.com/ncp/payment/G2BSHYRRS49U6"    # Supplement read (Why Us Read)
+PAY_CUSTOM = "https://www.paypal.com/ncp/payment/PLB-Y5SWL5EP4TQL"  # Custom School, $27, note "Which college do you need?", hand-delivered within 24h
 EMAIL = "MsSweeneySays@gmail.com"
 IG = "https://www.instagram.com/mssweeneysays/"
 e = html.escape
@@ -859,9 +860,11 @@ def evergreen_body(c=None):
         + tq("yinka") + unlock + '</section>')
     if not c:
         cards = "".join(f'<a class="btn ghost" href="/hidden-priorities/{x["slug"]}/"><span>{x["name"]} · ready now</span><small>Due {x["deadline"]} · see 1 priority free</small></a>' for x in COLLEGES)
-        out.append(f'<section id="colleges"><p class="kicker">Pick your college</p><h2>Which college?</h2>{cards}'
-            f'<p class="fine">Next up: {", ".join(NEXT_UP)}. Need a different college? '
-            f'<a href="{IG}" target="_blank" rel="noopener">DM me on Instagram</a> or email <a href="mailto:{EMAIL}">{EMAIL}</a> with the college.</p></section>')
+        custom = (f'<a class="btn yellow" href="{PAY_CUSTOM}" target="_blank" rel="noopener"><span>Need a different college? · $27</span>'
+            '<small>Type the college at checkout. I\'ll get it done within 24 hours of payment.</small></a>')
+        out.append(f'<section id="colleges"><p class="kicker">Pick your college</p><h2>Which college?</h2>{cards}{custom}'
+            f'<p class="fine">Next up: {", ".join(NEXT_UP)}. Questions first? '
+            f'<a href="{IG}" target="_blank" rel="noopener">DM me on Instagram</a> or email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p></section>')
     else:
         p = c["priorities"][0]
         out.append(f'<section><p class="kicker">See one: {c["name"]}</p><div class="card"><b>{e(c["name"])} cares about: {e(p["title"].lower())}</b>'
@@ -898,7 +901,7 @@ def evergreen_body(c=None):
         + tq("nina1") + '<p class="fine">Write it yourself: the fill-in page comes with your $27 unlock.</p>'
         f'<p class="fine"><b>Supplement read · $99:</b> already wrote it? I read every supplement for this college (up to 3 short responses), rank the 3 biggest fixes and mark it Ready to submit, Needs a fix or Needs a rethink. Reading only: no college research and no matching to your student\'s activities. <a href="{PAY_99}" target="_blank" rel="noopener">Book a Supplement read →</a></p></section>')
     any_college = (f"Each college gets its own research before it goes on sale. Ready now: {', '.join(x['name'] for x in COLLEGES)}. "
-                   f"Next up: {', '.join(NEXT_UP)}. Need a different one? Email {EMAIL}.")
+                   f"Next up: {', '.join(NEXT_UP)}. Need a different one? Order it for $27 under \"Which college?\" on the main Hidden Priorities page, type the college at checkout, and I'll get it done within 24 hours of payment.")
     faqs = [("Does it work for any college?", any_college),
             ("How fast does it come?", "Right away. After you pay, PayPal sends you straight to your college's page. Bookmark it. I also email you the link, and if you ever lose it, email me and I'll resend it."),
             ("Will you write the essay?", "No. The student writes it. I never do. With Work with me, I tell them exactly what to write about and review every line."),
