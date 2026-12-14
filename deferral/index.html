@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Deferred? The 4-Part Letter to Send | Ms Sweeney Says</title>
 <meta name="description" content="Deferred from early decision or early action? Check your school's rules first, then write the 4-part letter of continued interest. Template, examples and what not to do.">
-<meta name="robots" content="noindex">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ms Sweeney Says">
 <meta property="og:title" content="Deferred? Send these 4 things.">
@@ -30,7 +29,6 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
 .wrap{max-width:720px;margin:0 auto;padding:0 max(4vw,16px)}
-.draft{background:var(--yellow);color:#0b2a26;font-weight:800;font-size:14px;text-align:center;padding:8px 12px}
 header{background:var(--cobalt);color:#fff;padding:28px 0 30px}
 .brand{font-weight:800;font-size:15px;margin:0 0 14px}
 .brand mark,h1 mark{background:var(--yellow);color:#0b2a26;padding:0 .14em;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
@@ -79,7 +77,9 @@ table{width:100%;border-collapse:collapse;background:var(--paper);border-radius:
 th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line)}
 th{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--soft)}
 td.n{font-weight:800;white-space:nowrap}
-.take{background:var(--paper);border-left:6px solid var(--yellow);border-radius:0 14px 14px 0;padding:14px 18px}
+.take{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;align-items:start;background:var(--paper);border-left:6px solid var(--yellow);border-radius:0 14px 14px 0;padding:14px 18px}
+.face{width:84px;height:84px;border-radius:50%;object-fit:cover;border:3px solid var(--cobalt);display:block}
+.take .label{font-size:14px;color:var(--soft);font-weight:500}
 .take p{margin:0 0 8px}.take p:last-child{margin:0}
 .tag{display:inline-block;background:var(--yellow);color:#0b2a26;font-size:12px;font-weight:800;border-radius:6px;padding:1px 8px;vertical-align:middle}
 .offer{background:light-dark(#e3ebff,#172c52);border-radius:14px;padding:16px 18px}
@@ -94,7 +94,6 @@ footer a{color:var(--cobalt);font-weight:700}
 </style>
 </head>
 <body>
-<div class="draft" id="draftbar">Draft for Amanda: not linked anywhere yet</div>
 <header>
   <div class="wrap">
     <p class="brand">Ms <mark>Sweeney</mark> Says</p>
@@ -216,10 +215,14 @@ Applicant ID: [Applicant ID]</pre>
   </section>
 
   <section>
-    <h2>Ms Sweeney's take <span class="tag">Draft for Amanda</span></h2>
+    <h2>Ms Sweeney's take</h2>
     <div class="take">
+      <img class="face" src="../assets/amanda.jpg" width="84" height="84" alt="Ms Sweeney smiling, in a green top against a blue background">
+      <div>
       <p>A deferral letter isn't a love letter. It's an update to your file. The committee already read the first version. Give them something they didn't have.</p>
       <p>And whatever happens with this school, the deferral doesn't get the last word on you. Your other applications deserve your best work this month.</p>
+      <p class="label">My take, as a former UChicago admissions reader. Not any one school's rule.</p>
+      </div>
     </div>
   </section>
 
