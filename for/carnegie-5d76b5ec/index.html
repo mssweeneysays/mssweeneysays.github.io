@@ -39,13 +39,14 @@ h1{font-size:clamp(32px,6vw,50px);font-weight:800}
 h2{font-size:clamp(25px,4vw,32px);font-weight:800}
 h3{font-size:19px;font-weight:800}
 p{margin:0 0 .8em}
-.hl{background:linear-gradient(transparent 58%,var(--hl) 58%,var(--hl) 94%,transparent 94%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 2px}
+.hl{background:var(--hl);color:#0B3A2E;padding:0 .18em;border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+:is(h1,h2,h3):has(.hl){line-height:1.4}
 .hand{font-family:"Ms Sweeney Hand",Caveat,cursive;font-size:24px;line-height:1.2;color:var(--cob)}
 .hero{background:#2D6BFF;color:#fff;padding:26px 0 30px;box-shadow:0 10px 24px -14px rgba(45,107,255,.8)}
 .hero .hand{color:#fff}
 .logo{font-weight:800;font-size:17px;margin:0 0 22px;letter-spacing:.2px}
 .logo{color:#fff}.logo span{background:#FFD43B;color:#0B3A2E;padding:0 4px;border-radius:3px;display:inline-block;transform:rotate(-2deg)}
-.hero h1 .hl{background:linear-gradient(transparent 60%,#FFD43B 60%,#FFD43B 94%,transparent 94%);-webkit-box-decoration-break:clone;box-decoration-break:clone;color:#0B3A2E;padding:0 4px}
+
 .meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
 .pill{display:inline-block;font-size:14px;font-weight:700;padding:5px 12px;border-radius:20px;background:rgba(255,255,255,.18);color:#fff;white-space:nowrap}
 nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
