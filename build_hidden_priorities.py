@@ -36,6 +36,16 @@ dict(
   prompt_note=("Cornell asks for 1 essay, written for the college inside Cornell you're applying to "
                "(Engineering asks more than one short question). That college reads it against its own mission, "
                "not \"Cornell.\" So every priority below works best when you tie it to your college."),
+  # C7 ratings, checked against the school's CDS table (section C7). Adds the "why your essay matters" section.
+  c7=dict(year="2025-26", url="https://irp.cornell.edu/wp-content/uploads/2026/06/CDS-Cornell-2025-2026-v2.xlsx",
+          very=["Application essay", "Rigor of high school classes", "Recommendations", "Extracurricular activities",
+                "Talent and ability", "Character and personal qualities"],
+          important=["Academic GPA", "Class rank"],
+          considered=["Test scores", "Interview", "First-generation status", "Alumni relation (legacy)", "Where you live",
+                      "State residency", "Volunteer work", "Work experience"],
+          not_considered=["Level of interest", "Religious affiliation"],
+          why=("The essay every Cornell applicant used to write is gone this year. So what you write for your own college "
+               "inside Cornell is the only Cornell-specific writing they'll read.")),
   homework=("Open your college's own mission page and highlight the 3 words it repeats most. "
             "Those words tell you which priority below to lead with."),
   free_good=("When I fixed the Wi-Fi and phones for 3 older neighbors, I noticed they all called me about the same 2 problems. "
@@ -932,6 +942,34 @@ def evergreen():
             '<p class="fine"><a href="#options">Already have a draft? See your options ↓</a></p>' + BIO + '</section>')
     return h + '<main class="wrap">' + hero + evergreen_body(None) + '</main>' + footer() + parent_note_js(url) + "</body></html>\n"
 
+C7_CSS = """<style>
+.tiers{margin:14px 0}
+.tier{border-radius:14px;padding:12px 14px;margin:8px 0;border:1px solid var(--line);background:var(--paper)}
+.tier h3{font-size:16px;margin:0 0 8px}
+.tier ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.tier li{background:#fff;border-radius:8px;padding:4px 10px;font-size:15px;font-weight:600}
+.tier.very{background:#FFE98A;border:2px solid var(--ink)}
+.tier.very li.star{flex-basis:100%;background:var(--ink);color:#fff;font-size:19px;font-weight:800;padding:8px 12px}
+.tier.imp{background:#BFF0D5}.tier.con{background:#E0D8FF}
+.tier.not li{color:var(--soft);text-decoration:line-through}
+</style>"""
+
+def c7_section(c):
+    """How much the essay counts: the school's own CDS C7 ratings, in the highlighter colors from Amanda's printouts."""
+    r = c.get("c7")
+    if not r: return ""
+    def tier(cls, label, items, star=None):
+        chips = "".join(f'<li{" class=star" if i == star else ""}>{"✍️ " if i == star else ""}{e(i)}</li>' for i in items)
+        return f'<div class="tier {cls}"><h3>{label}</h3><ul>{chips}</ul></div>'
+    n = e(c["name"])
+    return (f'<section id="essay">{C7_CSS}<p class="kicker">Why your essay matters</p>'
+            f'<h2>{n} rates your essay <span class="hl">"very important."</span></h2>'
+            f'<p>That\'s {n}\'s top rating. Your GPA is 1 level down.</p>'
+            '<div class="tiers">' + tier("very", "Very important", r["very"], "Application essay") + tier("imp", "Important", r["important"])
+            + tier("con", "Considered", r["considered"]) + tier("not", "Not considered", r["not_considered"]) + '</div>'
+            f'<p class="fine">From the data: <a href="{r["url"]}" target="_blank" rel="noopener">{n} Common Data Set {r["year"]}, section C7 🔗</a></p>'
+            f'<p><b>What it means for you:</b> {e(r["why"])} Start with the free priority at the top of this page.</p></section>')
+
 def college_sales(c):
     url = f"{BASE}hidden-priorities/{c['slug']}/"
     n = len(c["priorities"]); p = c["priorities"][0]
@@ -953,7 +991,7 @@ def college_sales(c):
             f'<a class="btn" href="{c["pay27"]}" target="_blank" rel="noopener"><span>Unlock all of {e(c["name"])}\'s priorities · $27</span><small>Instant: you go straight to your page after you pay</small></a>'
             f'<a class="btn second" href="{PAY_249}" target="_blank" rel="noopener"><span>Want me to match them to your student? Work with me · $249</span><small>Research + exactly what to write + my feedback</small></a>'
             f'<p class="fine">{e(c["name"])} is due {e(c["deadline"])}. <a href="#options">Already have a draft? See your options ↓</a></p>' + BIO + '</section>')
-    return h + '<main class="wrap">' + hero + evergreen_body(c) + '</main>' + footer() + parent_note_js(url) + "</body></html>\n"
+    return h + '<main class="wrap">' + hero + c7_section(c) + evergreen_body(c) + '</main>' + footer() + parent_note_js(url) + "</body></html>\n"
 
 PRIORITY_CTA = [
   ("Have a moment, but not sure it's big enough?",
