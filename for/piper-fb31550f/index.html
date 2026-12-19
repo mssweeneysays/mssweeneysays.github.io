@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Piper's Brown roadmap · Ms Sweeney Says</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ms Sweeney Says">
+<meta property="og:title" content="Piper's Brown roadmap · Ms Sweeney Says">
+<meta property="og:description" content="Your private Brown roadmap from Ms Sweeney.">
+<meta property="og:url" content="https://mssweeneysays.github.io/for/piper-fb31550f/">
+<meta property="og:image" content="https://mssweeneysays.github.io/for/og.png?v=20261122b">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ms Sweeney Says logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2D6BFF">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<style>
+@font-face{font-family:Manrope;font-weight:500;font-display:swap;src:url(../../assets/fonts/manrope-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:600;font-display:swap;src:url(../../assets/fonts/manrope-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(../../assets/fonts/manrope-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:800;font-display:swap;src:url(../../assets/fonts/manrope-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Ms Sweeney Hand";font-display:swap;src:url(../../assets/fonts/ms-sweeney-hand.woff2) format("woff2")}
+:root{color-scheme:light;--bg:#F6F2E8;--card:#fffdf8;--ink:#0B3A2E;--soft:#4d6b61;--cob:#2D6BFF;--yel:#FFD43B;--cor:#e2514f;--jade:#28C97A;--line:#e3dccb}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.15;text-wrap:balance;margin:0 0 .45em}h2{font-size:clamp(25px,4vw,32px);font-weight:800}h3{font-size:19px;font-weight:800}
+.hl{background:var(--yel);color:#0B3A2E;padding:0 .18em;border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+:is(h1,h2,h3,div,p):has(.hl){line-height:1.5}
+.note{font-family:"Ms Sweeney Hand",Caveat,cursive;color:var(--cob);font-size:24px;line-height:1.25}
+a{color:var(--cob)}
+.wrap{max-width:900px;margin:0 auto;padding:0 max(4vw,16px)}section{padding:36px 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:#2D6BFF;color:#fff;padding:26px 0 30px;box-shadow:0 10px 24px -14px rgba(45,107,255,.8)}
+header .brand{font-weight:800;font-size:17px;margin:0 0 22px;color:#fff}
+header .brand span{background:#FFD43B;color:#0B3A2E;padding:0 4px;border-radius:3px;display:inline-block;transform:rotate(-2deg)}
+header h1{font-size:clamp(32px,6vw,50px);font-weight:800}
+header .note{color:#fff}
+.toggle{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.toggle button{border-color:#fff;font:800 16px Manrope,system-ui,sans-serif;min-height:48px;padding:0 20px;border-radius:999px;border:2px solid #F6F2E8;background:transparent;color:#F6F2E8;cursor:pointer}
+.toggle button[aria-pressed=true]{background:var(--yel);border-color:#0B3A2E;color:#0B3A2E}
+.toggle button:focus-visible{outline:3px solid #FFD43B;outline-offset:3px}
+.modeline{margin-top:12px;font-size:15px;opacity:.9}
+</style>
+<header>
+ <div class="wrap">
+  <div class="brand">Ms <span>Sweeney</span> Says</div>
+  <h1>Piper's Brown roadmap</h1>
+  <p>Brown wants students who chase their own question, stay humble about it, and use it to help real people. You already do all three.</p>
+  <p>Here's exactly what goes in each Brown essay. Pick your plan below.</p>
+  <div class="toggle" role="group" aria-label="Choose your plan">
+   <button id="m-brown" aria-pressed="true">Regular Brown</button>
+   <button id="m-plme" aria-pressed="false">Brown + PLME</button>
+  </div>
+  <div class="modeline" id="modeline"></div>
+  <div class="note">→ start with your Open Curriculum essay. It works in both plans.</div>
+ </div>
+</header>
+
+<style>
+.take{display:grid;grid-template-columns:84px 1fr;gap:16px;align-items:center}.take img{width:84px;height:84px;border-radius:50%;object-fit:cover;border:4px solid #2D6BFF}@media(max-width:520px){.take{grid-template-columns:minmax(0,1fr)}}
+.fit{background:var(--card);border-left:6px solid var(--cob);padding:18px 20px;border-radius:12px;font-size:19px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;background:var(--card);border:1px solid var(--line)}
+.chip b{color:var(--jade)}.chip i{font-style:normal;color:var(--cob)}
+</style>
+<section>
+ <div class="wrap">
+  <h2>Your fit in one line</h2>
+  <div class="take"><img src="../../assets/amanda.jpg" alt="Ms Sweeney"><div class="fit">For Brown, you're the one who uses what you love (music, stories, the stage) to care for people who are hurting, and then asks <span class="hl">why it works, and for whom</span>.</div></div>
+  <div class="chips">
+   <span class="chip">Grades and rigor: <b>Strong fit</b></span>
+   <span class="chip">Your own question: <b>Strong fit</b></span>
+   <span class="chip">Community: <b>Strong fit</b></span>
+   <span class="chip">Brown's priorities: <b>Strong fit</b></span>
+   <span class="chip">Essays: <i>Room to build</i></span>
+   <span class="chip plme-only">PLME, the non-science half: <i>Room to build</i></span>
+  </div>
+  <p class="note" style="margin-top:12px">"Room to build" just means: this is where your next hours pay off most.</p>
+ </div>
+</section>
+
+<style>
+.pri{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.pc{background:var(--card);border-radius:14px;padding:16px 18px;border:1px solid var(--line)}
+.pc .n{font-weight:800;color:var(--cob);font-size:14px}
+.pc p{margin:.3em 0;font-size:15px}.pc .proof{font-size:14px;color:var(--soft)}
+</style>
+<section style="background:#efe9dc">
+ <div class="wrap">
+  <h2>What Brown cares about right now</h2>
+  <p>I read what Brown's leaders and faculty are saying this year, not just the admissions page. These are the things that keep showing up.</p>
+  <div class="pri" id="pri"></div>
+ </div>
+</section>
+
+<style>
+.ess{display:grid;gap:16px}
+.ec{background:var(--card);border-radius:16px;padding:20px;border:1px solid var(--line)}
+.ec .top{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;justify-content:space-between}
+.tag{font-size:13px;font-weight:800;border-radius:999px;padding:3px 10px;background:var(--yel);color:#0B3A2E}
+.tag.sw{background:var(--cor);color:#fff}.tag.pl{background:var(--cob);color:#fff}
+.ec .q{color:var(--soft);font-size:15px;margin:.3em 0 .8em}
+.ec dl{margin:0;display:grid;gap:10px}.ec dt{font-weight:800;font-size:14px;color:var(--cob)}.ec dd{margin:0}
+.ec .try{margin-top:12px;padding:12px 14px;border-radius:10px;background:#fff7d1}
+</style>
+<section>
+ <div class="wrap">
+  <h2>Your Brown essays, one by one</h2>
+  <p id="esscount"></p>
+  <div class="ess" id="ess"></div>
+  <p class="note">Copy each question from inside your Common App before you write. That's the official wording.</p>
+ </div>
+</section>
+
+<style>
+.con{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.cc{background:#2D6BFF;color:#F6F2E8;border-radius:14px;padding:18px}
+.cc b{color:var(--yel)}.cc p{margin:.4em 0;font-size:15px}
+</style>
+<section style="background:#efe9dc">
+ <div class="wrap">
+  <h2>Your 3 strongest connections to Brown</h2>
+  <p>Each one is something you did, something real at Brown, and what you'd do there. That chain is what makes a "why Brown" feel true instead of researched.</p>
+  <div class="con" id="con"></div>
+ </div>
+</section>
+
+<style>
+.grp{margin-top:22px}.grp h3{color:var(--cob)}
+.item{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0}
+.item input{width:24px;height:24px;flex:none;margin-top:2px;accent-color:#28C97A}
+.item label{cursor:pointer}.item small{display:block;color:var(--soft);font-size:14px}
+.item.done label{opacity:.6;text-decoration:line-through}
+.skip{margin-top:18px;padding:14px 16px;border-radius:12px;border:2px dashed var(--line)}
+</style>
+<section>
+ <div class="wrap">
+  <h2>Your next steps</h2>
+  <p>In order. Tick them off as you go (it saves on this phone).</p>
+  <div id="steps"></div>
+  <div class="skip"><h3>Not worth your time for Brown</h3>
+   <p>Emailing professors just to "show interest" (PLME says it doesn't track interest). A campus visit before Jan 5. Listing lots of professors or programs.</p></div>
+ </div>
+</section>
+
+<style>
+.dates{display:grid;gap:8px}
+.d{display:flex;gap:14px;align-items:center;background:var(--card);border-radius:12px;padding:12px 16px;border:1px solid var(--line)}
+.d b{flex:none;width:76px;font-size:18px;color:var(--cob)}
+</style>
+<section style="background:#efe9dc">
+ <div class="wrap">
+  <h2>Dates that matter</h2>
+  <div class="dates" id="dates"></div>
+  <p>Brown deadlines are 11:59 PM <b>your</b> time. No extensions.</p>
+ </div>
+</section>
+
+<style>
+footer{padding:30px 0 50px;font-size:14px;color:var(--soft)}footer li{margin:4px 0}
+</style>
+<footer>
+ <div class="wrap">
+  <h3 style="color:var(--ink)">Sources</h3>
+  <ul id="src"></ul>
+  <p>Your next step: start with step 1 tonight. Twenty minutes. Then send me your personal statement so I can check nothing repeats.</p>
+  <p class="note">You've got this. ~ Ms Sweeney</p>
+  <p style="font-size:14px">This page is private and isn't indexed by search engines.</p>
+ </div>
+</footer>
+
+<script>
+{
+const PRI=[
+ {n:"1",t:"Ask your own question",p:"Brown's faculty say a core skill is learning \"how to ask a compelling question.\" Students here even design their own fields of study.",proof:"Faculty working group summary, Oct 16, 2026",u:"https://www.brown.edu/sites/default/files/Reaffirming-the-Liberal-Arts-and-Sciences-Faculty-Working-Group-Summary-10-16-26.pdf"},
+ {n:"2",t:"Curiosity with humility",p:"\"Humility\" is right inside your Open Curriculum question. Showing what you don't know yet is a strength here.",proof:"President's 2025 Convocation remarks",u:"https://president.brown.edu/president/remarks-browns-262nd-opening-convocation"},
+ {n:"3",t:"Growing through hard things",p:"Brown's faculty talk about growth through struggle and resilience. They want the hard thing and what you built after it.",proof:"Faculty working group summary, Oct 2026",u:"https://www.brown.edu/sites/default/files/Reaffirming-the-Liberal-Arts-and-Sciences-Faculty-Working-Group-Summary-10-16-26.pdf"},
+ {n:"4",t:"Learning that helps real people",p:"Brown wants study tied to service, not service as a side hobby.",proof:"Swearer Center, Engaged Scholarship",u:"https://swearer.brown.edu/"},
+ {n:"5",t:"Doctors who are more than science",p:"PLME says it builds \"compassionate, thoughtful, and well-rounded physicians\" through the liberal arts.",proof:"PLME home page",u:"https://plme.med.brown.edu/",plme:1}
+];
+const SHARED_OC={k:"oc",title:"Open Curriculum",lim:"150–250 words",tag:"Same in both plans",cls:"",
+ q:"Brown quotes its president (curiosity, creativity, humility, collaboration, openness, wanting to make the world better, resilience), then asks how you'll use these to shape your approach to the Open Curriculum.",
+ story:"Your grandfather at the piano. He hurt less while you played, and sometimes conducted with his hands. That's where your question started: why does music ease pain for some people more than others?",
+ brown:"Brown medical students already ran a music-during-treatment study at The Miriam Hospital, with adults. Name that one study as the thing you'd build on: children, and who benefits most. Maybe music versus a great audiobook (your Book Club instinct).",
+ hum:"Add the humble part: a 2024 study didn't back up your idea. Say so, and say that's exactly why you want to test it. That's the \"humility\" Brown asked for.",
+ skip:"\"No requirements.\" A list of professors. Long science words.",
+ tryq:"In one sentence: what's the question you'd chase at Brown that a regular pre-med major wouldn't?"};
+const SHARED_GU_BROWN={k:"gu",title:"Growing up",lim:"150–250 words",tag:"Regular Brown",cls:"",
+ q:"How an aspect of your growing up has inspired or challenged you, and what unique contributions this might let you make to the Brown community.",
+ story:"Caring for your grandmother after her amputation. The moment in the car (\"This is a stump\") when you saw nobody had prepared her for what came after surgery.",
+ brown:"End on what you do now: you notice what's missing for a person, then you build it. That's how Piper's Book Club and the improv comeback happened. That's your contribution to Brown.",
+ skip:"Ending on the sad part. Hour totals.",
+ tryq:"What did you do the next week that you'd never have thought to do before?"};
+const GU_PLME={k:"gu",title:"Growing up",lim:"150–250 words",tag:"Switch for PLME",cls:"sw",
+ q:"How an aspect of your growing up has inspired or challenged you, and what unique contributions this might let you make to the Brown community.",
+ story:"Growing up inside a school that's more than 130 years old, and helping it change one word in how it talks about its students. Tell it through what you did: listened, met with leaders, kept going.",
+ brown:"Your contribution: you listen for who isn't being seen, then turn it into a real change. (Your grandmother's story moves to \"Why medicine\" in this plan, so nothing repeats.)",
+ skip:"Opinions or arguments. Keep it to what you heard and what you did.",
+ tryq:"Who first told you they didn't feel included, and what did you do that same week?"};
+const JOY_BROWN={k:"joy",title:"Joy",lim:"100–150 words",tag:"Regular Brown",cls:"",
+ q:"Something that brings you joy. Big or small, mundane or spectacular.",
+ story:"Books, everywhere. The laundry hamper while your mom folded clothes. Tucked between cereal boxes in the cart. The bath. A party, with a book in your bag.",
+ brown:"Keep it light and funny. This is the essay where Brown meets the kid, not the résumé.",
+ skip:"Any numbers. Any mention of awards.",
+ tryq:"What book is in your bag right now, and where did you last read it?"};
+const JOY_PLME={k:"joy",title:"Joy",lim:"100–150 words",tag:"Switch for PLME",cls:"sw",
+ q:"Something that brings you joy. Big or small, mundane or spectacular.",
+ story:"Something with zero medicine in it. Ideas: the second before a shot comes at you in the water polo goal, or singing in a language you just learned the sounds of.",
+ brown:"In the PLME plan, 4 of your essays touch medicine. This one shows the rest of you. (Books move to your class essay.)",
+ skip:"Hospitals, patients, research.",
+ tryq:"When do you forget to check the time?"};
+const TEACH_BROWN={k:"teach",title:"Teach a class",lim:"100–150 words",tag:"Regular Brown",cls:"",
+ q:"If you could teach a class on any one thing, academic or otherwise, what would it be?",
+ story:"Improv: \"Yes, and\" for people who are scared to speak. You rebuilt a whole department, 30 to 50+ students, and you train new performers.",
+ brown:"Name the class, then describe day 1. Add one thing you'd learn from your students (that's the humility again).",
+ skip:"A course description that sounds like a catalog.",
+ tryq:"What's the first game you'd play with a room of nervous strangers?"};
+const TEACH_PLME={k:"teach",title:"Teach a class",lim:"100–150 words",tag:"Switch for PLME",cls:"sw",
+ q:"If you could teach a class on any one thing, academic or otherwise, what would it be?",
+ story:"Books that keep you company when life is hard. It grows out of your reading life (hamper, cereal boxes, party bag) and Piper's Book Club.",
+ brown:"Name the class and the first book on the syllabus, and why. (Improv moves to your \"great doctor\" essay in this plan.)",
+ skip:"Turning it into a medical essay.",
+ tryq:"What's the one book you'd hand someone on their worst day?"};
+const P1={k:"p1",title:"Why medicine?",lim:"250 words",tag:"PLME only",cls:"pl",
+ q:"Why medicine?",
+ story:"Age 9: your last nap with your grandmother as she got morphine, and wishing a shot could take the cancer away. Then your other grandmother's amputation taught you care doesn't end when surgery ends. Then CHLA.",
+ brown:"Show how your idea of medicine grew: from \"cure it\" to \"care for the whole person, before and after.\"",
+ skip:"Your music research (that's in the Open Curriculum essay). \"I've always wanted to be a doctor.\"",
+ tryq:"What did you see at CHLA that connected back to your grandmother?"};
+const P2={k:"p2",title:"Why PLME?",lim:"250 words",tag:"PLME only",cls:"pl",
+ q:"Why PLME?",
+ story:"Your question needs music, brain science and how hospitals pay for care, studied beside medicine. PLME gives you 8 years to study that other half for real.",
+ brown:"PLME says it wants \"active, interdisciplinary learners\" with \"a strong focus on humanism.\" Name what you'd study besides science, and why a doctor needs it.",
+ skip:"\"Guaranteed,\" \"no MCAT stress,\" \"saves time.\" Repeating your research question word for word.",
+ tryq:"Which non-science class would make you a better doctor, and how?"};
+const P3={k:"p3",title:"Beyond medicine: a great doctor",lim:"250 words",tag:"PLME only",cls:"pl",
+ q:"Tell us something about yourself, beyond your interest in medicine, that you think will make you a great doctor.",
+ story:"Improv. \"Yes, and\" is listening: taking what someone gives you and building on it. You read a room, keep scared people going, and teach 50 performers.",
+ brown:"Keep it 90% improv. Only the last line or two turns to patients.",
+ skip:"Medical words. Hospital scenes.",
+ tryq:"Tell me about a scene that only worked because you listened instead of planning your line."};
+const PLANS={
+ brown:[SHARED_OC,SHARED_GU_BROWN,JOY_BROWN,TEACH_BROWN],
+ plme:[SHARED_OC,GU_PLME,JOY_PLME,TEACH_PLME,P1,P2,P3]
+};
+const CON=[
+ {a:"You saw your grandfather hurt less while you played, and turned it into a research question.",b:"Brown med students ran a music study during cancer treatment at The Miriam Hospital.",c:"Ask the next question: do children respond differently, and can we tell who'll benefit?"},
+ {a:"You built Piper's Book Club and brought improv back from closed.",b:"Brown lets students design courses together (Group Independent Study Projects) and ties service to study.",c:"Notice what's missing at Brown, and build it with other students."},
+ {a:"You care for your grandmother and saw what happens when no one prepares a patient.",b:"PLME's focus on humanism and the whole patient.",c:"Train to treat the person, not only the procedure."}
+];
+const STEPS=[
+ {g:"Before you write",t:"Read the Brown music study summary and write 2 sentences about it in your own words.",m:"~20 min · by Dec 22",w:"So you can talk about it like someone who read it, not someone who found it.",both:1},
+ {g:"In your essays",t:"Draft Open Curriculum: grandfather moment → your question → Brown's study → the result that challenged you.",m:"~2 hrs · by Dec 23",both:1},
+ {g:"In your essays",t:"One Brown name per essay, max. A course, program or study beats a professor's name.",m:"~15 min · by Dec 23",both:1},
+ {g:"In your essays",t:"Draft Growing up.",m:"~1.5 hrs · by Dec 26",both:1},
+ {g:"In your essays",t:"Draft Joy and Teach a class. Small, specific, a little funny.",m:"~1 hr · by Dec 26",both:1},
+ {g:"In your essays",t:"Draft Why medicine and Why PLME.",m:"~2 hrs · by Dec 26",plme:1},
+ {g:"In your essays",t:"Draft the great-doctor essay (improv).",m:"~1 hr · by Dec 27",plme:1},
+ {g:"In your essays",t:"Send me every draft plus your personal statement, so I can make sure nothing repeats.",m:"~5 min · by Dec 28",both:1},
+ {g:"Elsewhere in your application",t:"Activities: put Piper's Book Club and Improv near the top. Use one number for each thing everywhere (ask me if two lists disagree).",m:"~30 min · by Dec 28",both:1},
+ {g:"Elsewhere in your application",t:"Make the major you list match your Open Curriculum essay.",m:"~5 min · by Dec 28",both:1},
+ {g:"Elsewhere in your application",t:"Record the 90-second video introduction. PLME very strongly encourages it. Be yourself; it's not judged on production.",m:"~1 hr · by Jan 3",plme:1},
+ {g:"Elsewhere in your application",t:"Optional: a 90-second video introduction.",m:"~1 hr · by Jan 3",brownOnly:1},
+ {g:"Before the deadline",t:"Submit by Jan 3, two days early, so a glitch can't hurt you.",m:"by Jan 3",both:1}
+];
+const DATES=[{d:"Dec 28",t:"Drafts and personal statement to Ms Sweeney"},{d:"Jan 3",t:"Your target: submit everything"},{d:"Jan 5",t:"Brown Regular Decision deadline (and PLME)"},{d:"Jan 5",t:"Video introduction: treat Jan 5 as the deadline",plme:1},{d:"Late Mar",t:"Decisions"}];
+const SRC=[
+ ["Brown: How to Apply (deadlines, Questions section)","https://admission.brown.edu/apply/how-apply"],
+ ["President Paxson, 2025 Convocation remarks (the quote in your prompt)","https://president.brown.edu/president/remarks-browns-262nd-opening-convocation"],
+ ["Faculty working group summary, Oct 16, 2026","https://www.brown.edu/sites/default/files/Reaffirming-the-Liberal-Arts-and-Sciences-Faculty-Working-Group-Summary-10-16-26.pdf"],
+ ["Brown Medicine: music study during infusions at The Miriam Hospital","https://medical.brown.edu/news/2025-02-12/music-therapy-study"],
+ ["Group Independent Study Projects","https://crc.brown.edu/curricular-options/independent-studies/types-independent-study/group-independent-study-projects"],
+ ["Swearer Center","https://swearer.brown.edu/"],
+ ["PLME home page","https://plme.med.brown.edu/"],
+ ["PLME FAQ (video introduction, no interest tracking)","https://plme.med.brown.edu/plme-faq"]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+let mode="brown",done={};
+try{mode=localStorage.getItem("msss-piper-fb31550f-mode")||"brown";done=JSON.parse(localStorage.getItem("msss-piper-fb31550f-done")||"{}")}catch(e){}
+$("src").innerHTML=SRC.map(([t,u])=>`<li><a href="${u}">${esc(t)}</a></li>`).join("");
+$("con").innerHTML=CON.map(c=>`<div class="cc"><p><b>You did:</b> ${esc(c.a)}</p><p><b>At Brown:</b> ${esc(c.b)}</p><p><b>You'd:</b> ${esc(c.c)}</p></div>`).join("");
+function render(){
+ const pl=mode==="plme";
+ $("m-brown").setAttribute("aria-pressed",!pl);$("m-plme").setAttribute("aria-pressed",pl);
+ $("modeline").textContent=pl?"Brown + PLME: 7 essays (4 for everyone + 3 for PLME). 3 of the 4 switch so nothing repeats.":"Regular Brown: 4 essays, 500–800 words total.";
+ document.querySelectorAll(".plme-only").forEach(e=>e.hidden=!pl);
+ $("pri").innerHTML=PRI.filter(p=>pl||!p.plme).map(p=>`<div class="pc"><div class="n">${p.n}</div><h3>${esc(p.t)}</h3><p>${esc(p.p)}</p><div class="proof">Proof: <a href="${p.u}">${esc(p.proof)}</a></div></div>`).join("");
+ const L=PLANS[mode];
+ $("esscount").textContent=pl?"7 essays. Write the Open Curriculum essay first; it's the same in both plans.":"4 essays. Write the Open Curriculum essay first; it's the same in both plans.";
+ $("ess").innerHTML=L.map(e=>`<article class="ec"><div class="top"><h3>${esc(e.title)} · ${esc(e.lim)}</h3><span class="tag ${e.cls}">${esc(e.tag)}</span></div><div class="q">${esc(e.q)}</div><dl><dt>Your story</dt><dd>${esc(e.story)}</dd><dt>The Brown link</dt><dd>${esc(e.brown)}</dd>${e.hum?`<dt>The humble part</dt><dd>${esc(e.hum)}</dd>`:""}<dt>Leave out</dt><dd>${esc(e.skip)}</dd></dl><div class="try"><b>Try this first:</b> ${esc(e.tryq)}</div></article>`).join("");
+ const S=STEPS.map((s,i)=>({...s,i})).filter(s=>s.both||(pl&&s.plme)||(!pl&&s.brownOnly));
+ const groups=[...new Set(S.map(s=>s.g))];
+ $("steps").innerHTML=groups.map(g=>`<div class="grp"><h3>${esc(g)}</h3>${S.filter(s=>s.g===g).map(s=>`<div class="item ${done["s"+s.i]?"done":""}"><input type="checkbox" id="s${s.i}" ${done["s"+s.i]?"checked":""}><label for="s${s.i}">${esc(s.t)}<small>${esc(s.m)}${s.w?" · "+esc(s.w):""}</small></label></div>`).join("")}</div>`).join("");
+ $("dates").innerHTML=DATES.filter(d=>pl||!d.plme).map(d=>`<div class="d"><b>${esc(d.d)}</b><span>${esc(d.t)}</span></div>`).join("");
+}
+function setMode(m){mode=m;try{localStorage.setItem("msss-piper-fb31550f-mode",m)}catch(e){}render()}
+$("m-brown").addEventListener("click",()=>setMode("brown"));
+$("m-plme").addEventListener("click",()=>setMode("plme"));
+$("steps").addEventListener("change",e=>{if(e.target.type!=="checkbox")return;done[e.target.id]=e.target.checked;e.target.closest(".item").classList.toggle("done",e.target.checked);try{localStorage.setItem("msss-piper-fb31550f-done",JSON.stringify(done))}catch(x){}});
+render();
+}
+</script>
+</body>
+</html>
