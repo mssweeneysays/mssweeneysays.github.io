@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /for/
+
+Sitemap: https://mssweeneysays.github.io/sitemap.xml
