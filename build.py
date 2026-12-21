@@ -239,7 +239,27 @@ def main():
                (icon_html(ICON_SVG), ROOT / "favicon-32.png", (32, 32))]
     render_images(images)
     (ROOT / ".nojekyll").write_text("")
+    write_sitemap()
     print("done")
+
+
+def write_sitemap():
+    """List every public page (skips /for/, /booked/ and noindex pages) in sitemap.xml."""
+    import subprocess, datetime
+    urls = []
+    for f in sorted(ROOT.rglob("index.html")):
+        rel = f.parent.relative_to(ROOT).as_posix()
+        if rel.split("/")[0] in ("for", "booked", "templates", ".git"):
+            continue
+        if re.search(r'<meta name="robots"[^>]*noindex', f.read_text(errors="ignore")):
+            continue
+        d = subprocess.run(["git", "log", "-1", "--format=%cs", "--", str(f)], capture_output=True,
+                           text=True, cwd=ROOT).stdout.strip() or datetime.date.today().isoformat()
+        urls.append((BASE + ("" if rel == "." else rel + "/"), d))
+    body = "".join(f"  <url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls)
+    (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + "</urlset>\n")
+    print(f"  sitemap: {len(urls)} public page(s)")
 
 
 if __name__ == "__main__":
