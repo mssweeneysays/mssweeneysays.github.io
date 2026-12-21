@@ -40,6 +40,8 @@ REQUIRED = ["slug", "status", "name", "short", "updated", "preview", "library", 
 
 env = Environment(loader=FileSystemLoader(ROOT / "templates"), undefined=StrictUndefined,
                   autoescape=True, trim_blocks=False, lstrip_blocks=False)
+import datetime as _dt
+env.filters["human_date"] = lambda d: (lambda x: x.strftime("%b ") + str(x.day) + x.strftime(", %Y"))(_dt.date.fromisoformat(str(d)))
 
 
 def load_schools():
@@ -152,7 +154,8 @@ def home_schema(h, faq):
         {"@type": "Person", "@id": BASE + "#amanda", "name": "Amanda Sweeney", "alternateName": "Ms Sweeney",
          "jobTitle": "College essay coach; former UChicago admissions reader and AP English teacher",
          "image": BASE + "assets/amanda.jpg", "email": "mailto:" + h["email"], "url": BASE,
-         "sameAs": ["https://www.instagram.com/mssweeneysays/"]},
+         "sameAs": ["https://www.instagram.com/mssweeneysays/", "https://www.tiktok.com/@mssweeneysays",
+                    "https://www.youtube.com/channel/UCTzqjrx59KTrswPyQrg0cYw", "https://www.facebook.com/1438973769293559"]},
         {"@type": "ProfessionalService", "@id": BASE + "#service", "name": "Ms Sweeney Says", "url": BASE,
          "founder": {"@id": BASE + "#amanda"},
          "description": "Written feedback on Common App, supplement and scholarship essays. Feedback only; essays are never rewritten.",

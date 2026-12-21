@@ -36,6 +36,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preload" href="../assets/fonts/manrope-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/sheet.css?v={{ build }}">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"{{ s.name }} admissions, decoded from its {{ s.cds_year }} Common Data Set","dateModified":"{{ s.updated }}","author":{"@type":"Person","@id":"https://mssweeneysays.github.io/#amanda","name":"Amanda Sweeney","url":"https://mssweeneysays.github.io/"},"publisher":{"@id":"https://mssweeneysays.github.io/#service"}}</script>
 </head>
 <body>
 <div class="wrap">
@@ -239,8 +240,8 @@
 </section>
 
 <footer>
-  <span class="me">Made by Ms Sweeney, former UChicago admissions reader.</span>
-  <span>{{ s.footer_source }}</span>
+  <span class="me">By Amanda Sweeney (Ms Sweeney), former UChicago admissions reader and AP English teacher.</span>
+  <span>{{ s.footer_source }} Numbers last checked <time datetime="{{ s.updated }}">{{ s.updated|human_date }}</time>.</span>
   <a class="lib-link" href="../cheat-sheets/">Applying somewhere else? Find your school →</a>
   <a href="https://www.instagram.com/mssweeneysays/" target="_blank" rel="noopener">Follow @mssweeneysays for your next school →</a>
   <button class="share tap" type="button" data-share data-url="{{ url }}" data-title="{{ s.name }} Decoded" data-text="{{ s.preview.share_text }}" data-msg="share-msg-foot">{{ share_icon|safe }}Share this page</button>
