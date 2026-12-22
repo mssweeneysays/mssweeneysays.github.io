@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Common App plan · Ms Sweeney Says</title>
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ms Sweeney Says">
+<meta property="og:title" content="Your Common App plan · Ms Sweeney Says">
+<meta property="og:description" content="Your private Common App page from Ms Sweeney.">
+<meta property="og:url" content="https://mssweeneysays.github.io/for/maren-0ca26ede/">
+<meta property="og:image" content="https://mssweeneysays.github.io/for/og.png?v=20261122b">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ms Sweeney Says logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2D6BFF">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/manrope-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="stylesheet" href="../../assets/sheet.css">
+<style>
+  .parent-box{background:#fff;border:2px solid var(--ink)}
+  .parent-box ol{margin:12px 0 0;padding-left:20px;display:grid;gap:8px;font-weight:600}
+  .means{background:#FFF7D1;border-radius:14px;padding:12px;font-weight:700;margin-top:14px}
+  .means b{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#7A5B00;margin-bottom:2px}
+  .time{font-weight:800;color:var(--cobalt);white-space:nowrap}
+  .src a{word-break:break-word}
+  .src ol{margin:6px 0 0;padding-left:18px;display:grid;gap:4px}
+  .tbl{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-top:8px}
+  .match{width:100%;border-collapse:collapse;font-size:15px;margin-top:6px}
+  .match th,.match td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+  .match th{font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+  .match td:first-child{font-weight:700}
+  .wide{min-width:520px}
+  .list{margin:12px 0 0;padding-left:20px;display:grid;gap:8px}
+  .label-card{background:#fff;border:2px solid var(--cobalt)}
+  .ladder2{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+  .ladder2 div{border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--paper);font-size:14px;font-weight:700;text-align:center}
+  .ladder2 div b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+  .ladder2 .now{background:var(--yellow);border-color:var(--ink)}
+  .ok{color:#0F7A44;font-weight:800}.part{color:#7A5B00;font-weight:800}.notyet{color:#B4232A;font-weight:800}
+  .words{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+  .words span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-weight:800}
+  .words.after span{background:#D4F4E3;border-color:#28C97A}
+  .move{border:1px solid var(--line);border-radius:16px;padding:14px;background:#fff;margin-top:12px}
+  .move h3{margin:0 0 6px;font-size:18px}
+  .move .rv{color:var(--muted);font-size:15px;margin:0 0 8px}
+  .ex{background:#ECE7FF;border-radius:12px;padding:10px 12px;margin:10px 0;font-size:15px}
+  .ex b{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
+  .frame{font-weight:700;margin:8px 0 6px}
+  .field{width:100%;box-sizing:border-box;font:inherit;font-size:16px;border:1.5px solid var(--line);border-radius:10px;padding:9px 10px;background:#fff;color:var(--ink)}
+  .field:focus{outline:2px solid var(--cobalt);border-color:var(--cobalt)}
+  textarea.field{min-height:84px;resize:vertical}
+  .saved{font-size:13px;color:var(--muted);font-weight:700;min-height:1.2em;margin-top:4px}
+  .step-n{display:inline-grid;place-items:center;min-width:26px;height:26px;border-radius:8px;background:var(--ink);color:#fff;font-size:14px;font-weight:800;margin-right:6px}
+  .todo span.step-n{color:#fff!important;font-size:14px!important}
+  .todo span.when{display:block;font-size:13px;font-weight:800;color:var(--cobalt)!important;letter-spacing:.02em;margin-top:2px}
+  .todo span.why{display:block;margin-top:6px;font-size:14px;color:var(--muted)}
+  .fav{background:#FFF7D1;border:2px dashed #E0B400;border-radius:16px;padding:14px}
+  .fav .hand{font-family:'Caveat',cursive;font-size:24px;color:#B4232A;line-height:1.1}
+  .twin{background:#ECE7FF;border-radius:14px;padding:12px;font-weight:600;margin-top:14px}
+  .twin b{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
+  .beats{counter-reset:b;list-style:none;padding:0;margin:12px 0 0;display:grid;gap:8px}
+  .beats li{counter-increment:b;border:1px solid var(--line);border-radius:12px;padding:10px 12px 10px 44px;position:relative;background:#fff}
+  .beats li:before{content:counter(b);position:absolute;left:12px;top:10px;width:22px;height:22px;border-radius:6px;background:var(--cobalt);color:#fff;font-weight:800;font-size:13px;display:grid;place-items:center}
+  .beats li span{display:block;color:var(--muted);font-size:14px}
+  .stories{display:grid;gap:10px;margin-top:12px}
+  .stories div{border:1px solid var(--line);border-radius:14px;padding:12px;background:var(--paper)}
+  .stories b{display:block}
+  .stories .fit{font-size:13px;font-weight:800;color:var(--cobalt)}
+  .act{display:block;font-family:ui-monospace,Menlo,monospace;font-size:14px;line-height:1.5;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0 0;white-space:normal;overflow-wrap:anywhere}
+  .counter{font-size:13px;font-weight:800;color:var(--muted)}
+  .counter.over{color:#B4232A}
+  .jm{display:inline-block;border-radius:8px;padding:2px 10px;font-size:13px;font-weight:800;white-space:nowrap}
+  .jm.r{background:#D4F4E3;color:#0F5E36}.jm.t{background:var(--yellow);color:var(--ink)}.jm.x{background:#FFD9D9;color:#8E1B22}
+  .stories .fit{display:block;margin-top:4px}
+  .jobs{display:grid;gap:10px;margin-top:12px}
+  .jobs div{border:1px solid var(--line);border-radius:14px;padding:12px;background:#fff}
+  .jobs b{margin-right:8px}.jobs p{margin:6px 0 0;font-size:15px}
+</style>
+</head>
+<body><main class="wrap">
+<header class="hero"><div class="eyebrow">Your Common App plan · made for Maren</div>
+<h1>The captain people <span class="hl">look for</span></h1>
+<p class="sub">You already have the story. These 3 moves put you at the center of it, so a reader gets to know you and not just your team.</p>
+<div class="deadline"><div class="dl-box"><b>Jan 5</b><span>NYU, your first deadline</span></div><div class="dl-box dl-days"><b id="days">14</b><span>days left</span></div></div></header>
+<section class="parent-box"><div class="kicker">For your parent · 3 lines</div><h2>The short version</h2><ol>
+<li><b>What's strong:</b> Maren is honest about a hard season, and she shows us the captain she became. No restart needed.</li>
+<li><b>The moves that matter:</b> show 1 moment that changed her mind, cut some setup, and end on a picture. About 1 hour total.</li>
+<li><b>What's next:</b> Maren revises in the same Google Doc and emails me "ready" by Mon Dec 28. I do her Revision Check by Wed Dec 30.</li></ol></section>
+<section class="label-card"><div class="kicker">Your essay card</div><h2>Where your essay is <span class="hl">and where it's going</span></h2>
+<div class="ladder2"><div class="now"><b>Now</b>Strong start</div><div><b>After Top fixes 1–3</b>Almost there</div><div><b>After polish</b>Ready to submit</div></div>
+<div class="tbl"><table class="match"><thead><tr><th>What a reader checks</th><th>Now</th></tr></thead><tbody>
+<tr><td>Opening</td><td><span class="ok">✓ Yes</span> You start in a tense moment. I wanted to know what happened next.</td></tr>
+<tr><td>Something changes</td><td><span class="ok">✓ Yes</span> You go from writing people off to building them up.</td></tr>
+<tr><td>Sounds like you</td><td><span class="part">Partly</span> Your scenes do. Your lessons sound more formal.</td></tr>
+<tr><td>Scenes + meaning</td><td><span class="part">Partly</span> A big change happens in 1 sentence. (Top fix 1)</td></tr>
+<tr><td>An idea a reader didn't expect</td><td><span class="part">Partly</span> You tell us you changed your mind. Let us see it happen. (Top fix 1)</td></tr>
+<tr><td>Ending</td><td><span class="notyet">Not yet</span> Your last scene is great. Then a sentence explains it. (Top fix 3)</td></tr>
+<tr><td>Word count</td><td><span class="part">649</span> The limit is 650. Cut first, then add. Aim for 640.</td></tr>
+</tbody></table></div></section>
+<section><div class="kicker">What a reader remembers</div><h2>The 3 words <span class="hl">next to your name</span></h2><p class="frame">Now</p><div class="words"><span>fair</span><span>observant</span><span>calm</span></div><p class="frame">After your fixes</p><div class="words after"><span>honest</span><span>self-aware</span><span>trusted</span></div><div class="means"><b>Why it matters</b>Right now, about 6 of every 10 words come before we see how you lead. Moving you closer to the center changes what sticks.</div></section>
+<section><div class="kicker">⬆️ Your Top 3 essay moves</div><h2>3 moves, <span class="hl">most important first</span></h2><p class="lede">Each one matches a ⬆️ comment in your Google Doc. Your typing saves on this phone only.</p>
+<div class="move"><h3>1 · Show the moment you changed your mind <span class="time">(~25 min)</span></h3><p class="rv">Where: the sentence about becoming friends. You went from dreading someone to being her friend. That is the heart of your essay, so let a reader watch it happen.</p>
+<div class="ex"><b>Made-up example (a different student)</b>"Theo burned the onions every shift, so I stopped talking to him. Then he asked me to show him my way. I had never once offered."</div><p class="frame">Your turn: "I first saw her differently when ___. I had thought ___. That day, I ___."</p>
+<textarea class="field mine" data-k="m1" aria-label="Your turn: Show the moment you changed your mind"></textarea><div class="saved" aria-live="polite"></div></div>
+<div class="move"><h3>2 · Make room for you <span class="time">(~15 min)</span></h3><p class="rv">Where: paragraphs 2 to 5. My comment lists 6 sentences you can cut. That frees 79 words for move 1.</p>
+<div class="ex"><b>Made-up example (a different student)</b>"The bus was late. Everyone was annoyed. The driver never said sorry." becomes "The bus was late all winter, and nobody said sorry."</div><p class="frame">Your turn: "All season, ___, and I ___."</p>
+<textarea class="field mine" data-k="m2" aria-label="Your turn: Make room for you"></textarea><div class="saved" aria-live="polite"></div></div>
+<div class="move"><h3>3 · End on a picture <span class="time">(~10 min)</span></h3><p class="rv">Where: your last sentence. The scene before it already makes the point. Trust your reader to get it.</p>
+<div class="ex"><b>Made-up example (a different student)</b>"The new stage manager held up the missing prop and yelled my name. I was already holding the door."</div><p class="frame">Your turn: end on 1 thing we can see. "She ___. I ___."</p>
+<textarea class="field mine" data-k="m3" aria-label="Your turn: End on a picture"></textarea><div class="saved" aria-live="polite"></div></div>
+</section>
+<section><div class="kicker">🎁 Bonus</div><h2>My favorite line <span class="hl">in your essay</span></h2><div class="fav"><p class="hand">← she looked for you first</p><p>It's marked 🎁 in your Google Doc. It's the line I'd jot next to your name when making the case for you. Keep it exactly where it is.</p></div></section>
+<section><div class="kicker">🎁 Bonus · USC snapshot</div><h2>How your writing looks <span class="hl">to USC today</span></h2><p class="lede">Why USC? Of your 4 colleges, it has the most riding on essays. USC's own admissions data rates the application essay "very important." That's the highest rating on the scale.</p>
+<div class="jobs"><div><b>Your reason</b><span class="jm r">Working</span><p>It's personal, and you name a real USC lab that fits it.</p></div>
+<div><b>Why USC</b><span class="jm t">Shows up late</span><p>Your essay is 198 words. The first 82 don't mention USC.</p></div>
+<div><b>Your major</b><span class="jm t">Not named yet</span><p>The question invites you to talk about your first- and second-choice majors. You name a graduate program, but not what you'd study first.</p></div>
+<div><b>Your best idea</b><span class="jm t">Only 1 sentence</span><p>You want to build technology that prevents injuries. USC is putting a lot of money into bringing computing to every field. This idea deserves more room.</p></div>
+<div><b>Your disagreement essay</b><span class="jm t">Needs the conversation</span><p>We learn what you each believe. We don't hear much of what you said to each other, or how it changed you.</p></div></div>
+<div class="means"><b>What this means</b>The ideas are strong. Plan on a new draft of your "why USC" essay, not just small edits.</div></section>
+<section><div class="kicker">The rest of your Common App</div><h2>3 quick upgrades <span class="hl">outside the essay</span></h2>
+<div class="move"><h3>1 · Start with a verb, add a number <span class="time">(~20 min)</span></h3><p class="rv">For captain: how many teammates? What did you start or change? You get 150 characters.</p><div class="ex"><b>Made-up example (a different student)</b><span class="act">Repaired 40 donated bikes; taught 12 kids to fix their own; built a free Saturday stand at our library</span></div><p class="frame">Try one of yours here (counts as you type):</p><input class="field mine cnt" data-k="act" maxlength="200" aria-label="Practice activity description"><div class="counter" id="cnt">0 / 150</div></div>
+<div class="move"><h3>2 · Show a new side of you <span class="time">(~10 min)</span></h3><p class="rv">Your Common App essay covers basketball and leadership. Your other essays can show us someone new, like the scientist.</p><p class="frame">Your turn: "Something a reader still doesn't know about me is ___."</p><textarea class="field mine" data-k="side" aria-label="Your turn: Show a new side of you"></textarea><div class="saved" aria-live="polite"></div></div>
+<div class="move"><h3>3 · Find USC's short questions <span class="time">(~5 min)</span></h3><p class="rv">USC also asks a set of very short questions. I didn't see them in your Docs, so look for them in your Common App now.</p></div></section>
+<section><div class="kicker">Your list</div><h2>Dates, <span class="hl">soonest first</span></h2><ul class="timeline"><li class="now"><span class="d">Jan 5</span><span><b>NYU</b></span></li><li><span class="d">Jan 10</span><span><b>USC</b></span></li><li><span class="d">Jan 15</span><span><b>USD</b> and <b>LMU</b></span></li></ul><div class="means"><b>Your move</b>Open each college in your Common App and check the date and time zone it shows you. Submit 2 days early. Websites slow down on the last night.</div></section>
+<section id="todo"><div class="kicker">Tonight's first step</div><h2>Your checklist, <span class="hl">in order</span></h2><p class="todo-hint">Tap each one when it's done ✓ (saved on your phone only)</p><ul class="todo">
+<li><label><input type="checkbox"><div><b><span class="step-n">1</span>Read my comments in your Google Doc <span class="time">(~15 min)</span></b><span class="when">Tonight</span><span>Start with ⬆️ Top fix #1.</span></div></label></li>
+<li><label><input type="checkbox"><div><b><span class="step-n">2</span>Top fix 1: write the moment <span class="time">(~25 min)</span></b><span class="when">Tonight or tomorrow</span><span>Messy is fine!</span></div></label></li>
+<li><label><input type="checkbox"><div><b><span class="step-n">3</span>Top fixes 2 and 3, then get to 640 words <span class="time">(~25 min)</span></b><span class="when">By Sat Dec 26</span></div></label></li>
+<li><label><input type="checkbox"><div><b><span class="step-n">4</span>Answer my ❓ questions and do the ✏️ polish <span class="time">(~15 min)</span></b><span class="when">By Sun Dec 27</span></div></label></li>
+<li><label><input type="checkbox"><div><b><span class="step-n">5</span>Read it out loud, then email me "ready" <span class="time">(~10 min)</span></b><span class="when">By Mon Dec 28</span></div></label></li>
+<li><label><input type="checkbox"><div><b><span class="step-n">6</span>Read my Revision Check and make last changes <span class="time">(~20 min)</span></b><span class="when">After Wed Dec 30</span></div></label></li>
+<li><label><input type="checkbox"><div><b><span class="step-n">7</span>Submit NYU <span class="time">(~30 min)</span></b><span class="when">By Sun Jan 3</span></div></label></li>
+<li><label><input type="checkbox"><div><b><span class="step-n">8</span>Submit USC <span class="time">(~30 min)</span></b><span class="when">By Fri Jan 8</span></div></label></li>
+</ul><p class="progress" id="progress" aria-live="polite">0 of 8 done</p></section>
+<section class="take"><div class="kicker">From Ms Sweeney</div><div class="take-head"><img src="../../assets/amanda.jpg" alt="Amanda Sweeney" width="84" height="84"><p><b>Amanda Sweeney</b>Former AP English teacher and college admissions reader</p></div>
+<blockquote>You never have to tell a reader you're a good captain. You already showed us. Now show us the moment you became one.</blockquote><p class="sig">— Ms Sweeney</p></section>
+<section><div class="kicker">Sources</div><h2 style="font-size:20px">Where this comes from</h2><div class="src">Checked Dec 21–22, 2026. Your own Common App has the final word on dates and questions.<ol>
+<li><a href="https://oir.usc.edu/wp-content/uploads/sites/3/2026/10/CDS_2025-26_FINAL.pdf">USC: Common Data Set 2025–26</a> (section C7, how USC rates each part of an application)</li>
+<li><a href="https://dornsife.usc.edu/admission/apply/">USC Dornsife: first-year deadlines</a></li>
+<li><a href="https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants.html">NYU: how to apply</a></li>
+<li><a href="https://www.sandiego.edu/uga/">University of San Diego: deadlines</a></li>
+<li><a href="https://admission.lmu.edu/learnmore/prospectivestudents/firstyearapplicants/">LMU: first-year applicants</a></li>
+<li><a href="https://www.commonapp.org/">Common App</a> (essay 250–650 words)</li></ol></div></section>
+<footer><span class="me">Made for Maren by Ms Sweeney · Ms Sweeney Says</span></footer></main>
+<script>
+(function(){
+  var d = document.getElementById('days');
+  var due = new Date('2027-01-05T08:00:00Z');
+  var n = Math.ceil((due - new Date()) / 86400000);
+  d.textContent = n > 0 ? n : 0;
+  var KEY = 'msd-maren-0ca26ede', saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch(e) {}
+  function save(){ try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch(e) {} }
+  var boxes = document.querySelectorAll('#todo input');
+  function update(){
+    var c = 0; boxes.forEach(function(b){ if (b.checked) c++; });
+    document.getElementById('progress').textContent = c === boxes.length ? 'All done. A reader is going to remember you. 🎉' : c + ' of ' + boxes.length + ' done';
+  }
+  boxes.forEach(function(b, i){
+    b.checked = !!saved['t' + i];
+    b.addEventListener('change', function(){ saved['t' + i] = b.checked; save(); update(); });
+  });
+  update();
+  var cnt = document.getElementById('cnt');
+  function count(el){ var l = el.value.length; cnt.textContent = l + ' / 150'; cnt.className = 'counter' + (l > 150 ? ' over' : ''); }
+  document.querySelectorAll('.mine').forEach(function(el){
+    var k = el.getAttribute('data-k');
+    if (saved[k]) el.value = saved[k];
+    if (el.classList.contains('cnt')) count(el);
+    var note = el.nextElementSibling;
+    el.addEventListener('input', function(){
+      saved[k] = el.value; save();
+      if (el.classList.contains('cnt')) count(el);
+      else if (note && note.className === 'saved') note.textContent = 'Saved on this phone';
+    });
+  });
+})();
+</script>
+</body></html>
