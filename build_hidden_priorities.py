@@ -22,7 +22,7 @@ import html, urllib.parse, json, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent
 BASE = "https://mssweeneysays.github.io/"
-PAY_249 = "https://www.paypal.com/ncp/payment/VQQDWBLYADDTL"   # Work with me, 1 to 5 colleges
+PAY_249 = "https://www.paypal.com/ncp/payment/VQQDWBLYADDTL"   # Work with me: $249 first college, $149 each added, up to 5
 PAY_99 = "https://www.paypal.com/ncp/payment/G2BSHYRRS49U6"    # Supplement read (Why Us Read)
 PAY_CUSTOM = "https://www.paypal.com/ncp/payment/PLB-Y5SWL5EP4TQL"  # Custom School, $27, note "Which college do you need?", hand-delivered within 24h
 EMAIL = "MsSweeneySays@gmail.com"
@@ -899,7 +899,7 @@ def evergreen_body(c=None):
         '<li>I tell them exactly what to write: which moments from their life to use, and which to leave out.</li>'
         '<li>They write it in their own words. (Already have a draft? I tell you what to keep and what to swap.)</li>'
         '<li>I review every line in Google Doc comments: what to change, and what not to change.</li></ol>'
-        f'<a class="btn" href="{PAY_249}" target="_blank" rel="noopener"><span>Work with me · $249</span><small>1 to 5 colleges in one checkout</small></a>'
+        f'<a class="btn" href="{PAY_249}" target="_blank" rel="noopener"><span>Work with me · $249</span><small>First college, every essay included. $149 for each added one</small></a>'
         f'<p style="color:#fff;font-size:14px;margin:0">Bought the $27 unlock first? Email me when you book and I\'ll credit the $27 back.</p>'
         + tq("nina2") + tq("azuree") + '</div>'
         '<table><tr><th></th><th>Unlock<br>$27</th><th>Supplement read<br>$99</th><th class="win">Work with me<br>$249</th></tr>'
@@ -916,7 +916,7 @@ def evergreen_body(c=None):
             ("How fast does it come?", "Right away. After you pay, PayPal sends you straight to your college's page. Bookmark it. I also email you the link, and if you ever lose it, email me and I'll resend it."),
             ("Will you write the essay?", "No. The student writes it. I never do. With Work with me, I tell them exactly what to write about and review every line."),
             ("Can we use AI with it?", "Use it to check spelling, not to write. AI drafts come out generic, and generic is the opposite of what this page is for."),
-            ("More than one college?", "Unlock each college on its own page. Or choose Work with me, which covers 1 to 5 colleges in one checkout."),
+            ("More than one college?", "Unlock each college on its own page. Or choose Work with me: $249 for your first college, then $149 for each one after that. Every essay that college asks for is included, and you pick how many colleges at checkout. Special programs, like BS/MD or honors, may have extra essays. I'll tell you the price before you pay."),
             ("Is this the same as your free cheat sheet?", "No. The free cheat sheet shows the basics. This is the full research: every priority, ranked and linked, with a step-by-step card for each one.")]
     out.append('<section><p class="kicker">Questions</p>' + "".join(f'<details><summary>{e(q)}</summary><p style="margin:8px 0 0">{e(a)}</p></details>' for q, a in faqs) + '</section>')
     out.append('<section><img class="photo" src="/assets/hp/amanda-writing.jpg" alt="Ms Sweeney writing notes outside" width="720" height="720" loading="lazy">'
@@ -1106,7 +1106,7 @@ def unlocked(c):
              '<div class="rec"><span class="badge">MY RECOMMENDATION</span><h3 style="margin:10px 0 4px;color:#fff;font-size:22px">Work with me · $249</h3>'
              '<p style="color:#fff">I study your student\'s whole file, tell them exactly what to write, and review every line in Google Doc comments, including what NOT to change. '
              'You already paid $27 for this page: email me when you book and I\'ll credit it back.</p>'
-             f'<a class="btn" href="{PAY_249}" target="_blank" rel="noopener"><span>Work with me · $249</span><small>1 to 5 colleges in one checkout</small></a></div>'
+             f'<a class="btn" href="{PAY_249}" target="_blank" rel="noopener"><span>Work with me · $249</span><small>First college, every essay included. $149 for each added one</small></a></div>'
              f'<p class="fine"><b>Already wrote it?</b> A Supplement read ($99) is reading only: the 3 biggest fixes and a label, Ready to submit, Needs a fix or Needs a rethink. <a href="{PAY_99}" target="_blank" rel="noopener">Book a Supplement read →</a></p>'
              f'<p class="fine">Lost this page? Email <a href="mailto:{EMAIL}">{EMAIL}</a> and I\'ll resend the link. Please keep it to your family.</p>'
              f'<p class="fine">Researched for the 2026-27 application year. Colleges change their pages, so open each link the week you submit.</p></section>')
