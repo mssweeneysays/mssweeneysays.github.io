@@ -273,8 +273,8 @@ footer a{color:var(--cobalt);font-weight:800}
     <li><b>School fit:</b> does it match what that school's readers care about?</li>
   </ul>
   <p class="fine">Feedback only. I never rewrite, so every word stays the student's. Feedback comes back in about 5 days. A parent or guardian books.</p>
-  <a class="btn wide" href="https://www.paypal.com/ncp/payment/G2BSHYRRS49U6" target="_blank" rel="noopener" data-p>One school's supplements · $99 →</a>
-  <a class="btn wide" href="https://www.paypal.com/ncp/payment/CX2SPL4Z2TXRY" target="_blank" rel="noopener" data-p>Common App + 2 schools' supplements · $299 →</a>
+  <a class="btn wide" href="/#feedback" data-p>Feedback only · $49 an essay, $19 a short answer →</a>
+  <a class="btn wide" href="/hidden-priorities/" data-p>College Plan: research + feedback · $249 →</a>
   <p class="fine" data-p>Pay by card, no PayPal account needed. Need something bigger? See every option at <a href="../" style="color:inherit">mssweeneysays.github.io</a>.</p>
   <button class="btn wide ghost" type="button" id="copy-note" data-s>Not paying yourself? Copy a note for your parents ⧉</button>
 </section>
@@ -415,7 +415,7 @@ $("copy-map").addEventListener("click",async()=>{const t=mapText();if(!t){say("A
 $("copy-note").addEventListener("click",async()=>{
  const n=st.p.length,s=new Set(st.p.filter(p=>p.s!==null).map(p=>p.s)).size;
  const mine=n?" I mapped my "+n+" supplement prompts"+(s?" down to "+s+" stories":"")+".":"";
- const note="Hi! I've been planning my supplement essays with Ms Sweeney's free Supplement Map (she's a former UChicago admissions reader)."+mine+" She does supplement reads: comments in my Google Doc with what's working and ranked fixes, and she checks nothing repeats across my application. She never rewrites, so it stays mine. A parent has to book it: $99 for one school, or $299 for my Common App essay plus 2 schools. Here's the page: "+url+"#parent";
+ const note="Hi! I've been planning my supplement essays with Ms Sweeney's free Supplement Map (she's a former UChicago admissions reader)."+mine+" She does supplement reads: comments in my Google Doc with what's working and ranked fixes, and she checks nothing repeats across my application. She never rewrites, so it stays mine. A parent has to book it: $49 an essay and $19 a short answer for feedback only. Here's the page: "+url+"#parent";
  try{await navigator.clipboard.writeText(note);say("Note copied. Paste it in a text.")}catch(err){say("Couldn't copy. Screenshot this page instead.")}});
 }
 </script>

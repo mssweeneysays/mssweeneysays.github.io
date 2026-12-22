@@ -22,8 +22,7 @@ import html, urllib.parse, json, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent
 BASE = "https://mssweeneysays.github.io/"
-PAY_249 = "https://www.paypal.com/ncp/payment/VQQDWBLYADDTL"   # Work with me: $249 first college, $149 each added, up to 5
-PAY_99 = "https://www.paypal.com/ncp/payment/G2BSHYRRS49U6"    # Supplement read (Why Us Read)
+PAY_249 = "https://www.paypal.com/ncp/payment/VQQDWBLYADDTL"   # College Plan: $249 first college, $149 each added, up to 5
 PAY_CUSTOM = "https://www.paypal.com/ncp/payment/PLB-Y5SWL5EP4TQL"  # Custom School, $27, note "Which college do you need?", hand-delivered within 24h
 EMAIL = "MsSweeneySays@gmail.com"
 IG = "https://www.instagram.com/mssweeneysays/"
@@ -837,7 +836,7 @@ def evergreen_body(c=None):
     else:
         unlock_href, unlock_label, unlock_small, unlock_attr = "#colleges", "Unlock my college's priorities · $27", "Pick your college below", ""
     unlock = f'<a class="btn" href="{unlock_href}"{unlock_attr}><span>{unlock_label}</span><small>{unlock_small}</small></a>'
-    work = f'<a class="btn second" href="{PAY_249}" target="_blank" rel="noopener"><span>Work with me · $249</span><small>Research + exactly what to write + my feedback</small></a>'
+    work = f'<a class="btn second" href="{PAY_249}" target="_blank" rel="noopener"><span>College Plan · $249</span><small>Research + exactly what to write + my feedback</small></a>'
     out = []
     spine = "" if not c else ('<section><p class="kicker">Why this works</p><h2>Every college has hidden priorities.</h2>'
         '<p>Feel like every supplement has hidden expectations? You\'re right. Every college has hidden priorities: the kinds of students it wants more of this year. '
@@ -891,32 +890,32 @@ def evergreen_body(c=None):
         + "".join(f'<div class="letter"><b class="l">{a}</b><div><b>{b}:</b> {d}</div></div>' for a, b, d in lenses) +
         '<p>Then I bring only the most important, most useful priorities to the front, ranked, with the proof linked. '
         'A priority makes your page only if it shows up through at least 2 lenses, it\'s current this year, and you can actually write about it.</p></section>')
-    out.append('<section id="options"><p class="kicker">After you unlock it</p><h2>Want it done right? Work with me.</h2>'
-        '<div class="rec"><span class="badge">MY RECOMMENDATION</span><h3 style="margin:10px 0 4px;color:#fff;font-size:24px">Work with me · $249</h3>'
+    out.append('<section id="options"><p class="kicker">After you unlock it</p><h2>Want it done right? Get a College Plan.</h2>'
+        '<div class="rec"><span class="badge">MY RECOMMENDATION</span><h3 style="margin:10px 0 4px;color:#fff;font-size:24px">College Plan · $249</h3>'
         '<p style="color:#fff">Writing now or already have a draft: this is the one.</p><ol>'
         '<li>I research your college\'s hidden priorities.</li>'
         '<li>I study your student: resume, Common App essay, activities list, brag sheet. Anything you have.</li>'
         '<li>I tell them exactly what to write: which moments from their life to use, and which to leave out.</li>'
         '<li>They write it in their own words. (Already have a draft? I tell you what to keep and what to swap.)</li>'
-        '<li>I review every line in Google Doc comments: what to change, and what not to change.</li></ol>'
-        f'<a class="btn" href="{PAY_249}" target="_blank" rel="noopener"><span>Work with me · $249</span><small>First college, every essay included. $149 for each added one</small></a>'
-        f'<p style="color:#fff;font-size:14px;margin:0">Bought the $27 unlock first? Email me when you book and I\'ll credit the $27 back.</p>'
+        '<li>I review every line in Google Doc comments, 1 full round: what to change, and what not to change.</li></ol>'
+        f'<a class="btn" href="{PAY_249}" target="_blank" rel="noopener"><span>College Plan · $249</span><small>First college, every essay included. $149 for each added one</small></a>'
+        f'<p style="color:#fff;font-size:14px;margin:0">The plan comes back within 5 business days of getting your student\'s materials, and comments within 5 business days of getting the draft. Want a second look after they revise? Add a $79 Revision Check. <a href="https://ig.me/m/mssweeneysays" target="_blank" rel="noopener" style="color:#FFD43B;font-weight:800">In a rush? DM me first →</a> Bought the $27 unlock first? Email me when you book and I\'ll credit the $27 back.</p>'
         + tq("nina2") + tq("azuree") + '</div>'
-        '<table><tr><th></th><th>Unlock<br>$27</th><th>Supplement read<br>$99</th><th class="win">Work with me<br>$249</th></tr>'
+        '<table><tr><th></th><th>Unlock<br>$27</th><th>Feedback only<br>$49 an essay</th><th class="win">College Plan<br>$249</th></tr>'
         '<tr><td>Your college\'s hidden priorities</td><td>✓</td><td>✕</td><td class="win">✓</td></tr>'
         '<tr><td>I study your student\'s whole file</td><td>✕</td><td>✕</td><td class="win">✓</td></tr>'
         '<tr><td>A plan for exactly what to write</td><td>✕</td><td>✕</td><td class="win">✓</td></tr>'
         '<tr><td>Feedback on the draft</td><td>✕</td><td>Top 3 fixes</td><td class="win">Every line</td></tr>'
         '<tr><td>What NOT to change</td><td>✕</td><td>✕</td><td class="win">✓</td></tr></table>'
         + tq("nina1") + '<p class="fine">Write it yourself: the fill-in page comes with your $27 unlock.</p>'
-        f'<p class="fine"><b>Supplement read · $99:</b> already wrote it? I read every supplement for this college (up to 3 short responses), rank the 3 biggest fixes and mark it Ready to submit, Needs a fix or Needs a rethink. Reading only: no college research and no matching to your student\'s activities. <a href="{PAY_99}" target="_blank" rel="noopener">Book a Supplement read →</a></p></section>')
+        f'<p class="fine"><b>Feedback only · $49 an essay, $19 a short answer:</b> already wrote it? I read the draft, rank the 3 biggest fixes and mark it Ready to submit, Needs a fix or Needs a rethink. Never more than $149 per college. It does not include college research or matching to your student\'s activities. <a href="/#feedback">Get feedback only →</a></p></section>')
     any_college = (f"Each college gets its own research before it goes on sale. Ready now: {', '.join(x['name'] for x in COLLEGES)}. "
                    f"Next up: {', '.join(NEXT_UP)}. Need a different one? Order it for $27 under \"Which college?\" on the main Hidden Priorities page, type the college at checkout, and I'll get it done within 24 hours of payment.")
     faqs = [("Does it work for any college?", any_college),
             ("How fast does it come?", "Right away. After you pay, PayPal sends you straight to your college's page. Bookmark it. I also email you the link, and if you ever lose it, email me and I'll resend it."),
-            ("Will you write the essay?", "No. The student writes it. I never do. With Work with me, I tell them exactly what to write about and review every line."),
+            ("Will you write the essay?", "No. The student writes it. I never do. With a College Plan, I tell them exactly what to write about and review every line."),
             ("Can we use AI with it?", "Use it to check spelling, not to write. AI drafts come out generic, and generic is the opposite of what this page is for."),
-            ("More than one college?", "Unlock each college on its own page. Or choose Work with me: $249 for your first college, then $149 for each one after that. Every essay that college asks for is included, and you pick how many colleges at checkout. Special programs, like BS/MD or honors, may have extra essays. I'll tell you the price before you pay."),
+            ("More than one college?", "Unlock each college on its own page. Or choose a College Plan: $249 for your first college, then $149 for each one after that. Every essay that college asks for is included, and you pick how many colleges at checkout. Special programs, like BS/MD or honors, may have extra essays. I'll tell you the price before you pay."),
             ("Is this the same as your free cheat sheet?", "No. The free cheat sheet shows the basics. This is the full research: every priority, ranked and linked, with a step-by-step card for each one.")]
     out.append('<section><p class="kicker">Questions</p>' + "".join(f'<details><summary>{e(q)}</summary><p style="margin:8px 0 0">{e(a)}</p></details>' for q, a in faqs) + '</section>')
     out.append('<section><img class="photo" src="/assets/hp/amanda-writing.jpg" alt="Ms Sweeney writing notes outside" width="720" height="720" loading="lazy">'
@@ -938,7 +937,7 @@ def evergreen():
             '<p>A Why Us essay only works when it matches what that one college cares about most. Pick the college. I find what it cares about, so you write to it instead of guessing.</p>'
             '<p>Feel like every supplement has hidden expectations? You\'re right. Every college has hidden priorities: the kinds of students it wants more of this year. Your job is to show you\'re one of them, using only the parts of your story that fit.</p>'
             '<a class="btn" href="#colleges"><span>Unlock my college\'s priorities · $27</span><small>Pick your college below</small></a>'
-            f'<a class="btn second" href="{PAY_249}" target="_blank" rel="noopener"><span>Work with me · $249</span><small>Research + exactly what to write + my feedback</small></a>'
+            f'<a class="btn second" href="{PAY_249}" target="_blank" rel="noopener"><span>College Plan · $249</span><small>Research + exactly what to write + my feedback</small></a>'
             '<p class="fine"><a href="#options">Already have a draft? See your options ↓</a></p>' + BIO + '</section>')
     return h + '<main class="wrap">' + hero + evergreen_body(None) + '</main>' + footer() + parent_note_js(url) + "</body></html>\n"
 
@@ -989,7 +988,7 @@ def college_sales(c):
             f'<p style="margin-top:16px"><b>That\'s 1 of {n}.</b> Your full {e(c["name"])} research has the other {n-1}, each with a step-by-step card, plus what to leave out and your fill-in page.</p>'
             + locks +
             f'<a class="btn" href="{c["pay27"]}" target="_blank" rel="noopener"><span>Unlock all of {e(c["name"])}\'s priorities · $27</span><small>Instant: you go straight to your page after you pay</small></a>'
-            f'<a class="btn second" href="{PAY_249}" target="_blank" rel="noopener"><span>Want me to match them to your student? Work with me · $249</span><small>Research + exactly what to write + my feedback</small></a>'
+            f'<a class="btn second" href="{PAY_249}" target="_blank" rel="noopener"><span>Want me to match them to your student? College Plan · $249</span><small>Research + exactly what to write + my feedback</small></a>'
             f'<p class="fine">{e(c["name"])} is due {e(c["deadline"])}. <a href="#options">Already have a draft? See your options ↓</a></p>' + BIO + '</section>')
     return h + '<main class="wrap">' + hero + c7_section(c) + evergreen_body(c) + '</main>' + footer() + parent_note_js(url) + "</body></html>\n"
 
@@ -1006,7 +1005,7 @@ PRIORITY_CTA = [
 
 def cta(k, title, body):
     return ('<aside class="cta"><p class="k">' + e(k) + '</p><h3>' + e(title) + '</h3><p style="margin:0">' + e(body) + '</p>'
-            f'<a class="btn second" href="{PAY_249}" target="_blank" rel="noopener"><span>Work with me · $249</span><small>Your $27 comes off: email me when you book</small></a></aside>')
+            f'<a class="btn second" href="{PAY_249}" target="_blank" rel="noopener"><span>College Plan · $249</span><small>Your $27 comes off: email me when you book</small></a></aside>')
 
 def save_bar(url, name):
     """Top-of-page bar on every paid page: how to get back here later."""
@@ -1061,7 +1060,7 @@ def unlocked(c):
              '<p>Left: what the college cares about. Right: where to look in your own life. Go row by row. The goal is the "oh wait, I DO have that" moment.</p>'
              + "".join(rows) +
              '<div class="card" style="background:var(--yellow);border:2px solid var(--ink)"><b>Your score:</b> 2 or 3 checks = you have your essay. Take each match to its card below. '
-             '1 check = build the whole essay on it. 0 checks = <a href="#next">that\'s what Work with me is for</a>.</div>'
+             '1 check = build the whole essay on it. 0 checks = <a href="#next">that\'s what a College Plan is for</a>.</div>'
              + cta("Next step, with me", "0 checks? Or so many you can't choose?",
                    "Students can't see their own best matches. I read your student's resume, activities list and Common App essay, find the matches they missed, and tell them exactly which 2 or 3 to use.")
              + '</section>')
@@ -1103,11 +1102,11 @@ def unlocked(c):
     o.append('<section id="skip"><p class="kicker">What to leave out</p><h2>Lines readers have seen 100 times</h2>'
              + "".join(f'<div class="fix">❌ {e(x)}</div>' for x in c["skip"]) + '</section>')
     o.append(f'<section id="next"><p class="kicker">Want help?</p><h2>Want me to match this to your student?</h2>' + BIO +
-             '<div class="rec"><span class="badge">MY RECOMMENDATION</span><h3 style="margin:10px 0 4px;color:#fff;font-size:22px">Work with me · $249</h3>'
+             '<div class="rec"><span class="badge">MY RECOMMENDATION</span><h3 style="margin:10px 0 4px;color:#fff;font-size:22px">College Plan · $249</h3>'
              '<p style="color:#fff">I study your student\'s whole file, tell them exactly what to write, and review every line in Google Doc comments, including what NOT to change. '
              'You already paid $27 for this page: email me when you book and I\'ll credit it back.</p>'
-             f'<a class="btn" href="{PAY_249}" target="_blank" rel="noopener"><span>Work with me · $249</span><small>First college, every essay included. $149 for each added one</small></a></div>'
-             f'<p class="fine"><b>Already wrote it?</b> A Supplement read ($99) is reading only: the 3 biggest fixes and a label, Ready to submit, Needs a fix or Needs a rethink. <a href="{PAY_99}" target="_blank" rel="noopener">Book a Supplement read →</a></p>'
+             f'<a class="btn" href="{PAY_249}" target="_blank" rel="noopener"><span>College Plan · $249</span><small>First college, every essay included. $149 for each added one</small></a></div>'
+             f'<p class="fine"><b>Already wrote it?</b> Feedback only is $49 an essay and $19 a short answer: the 3 biggest fixes and a label, Ready to submit, Needs a fix or Needs a rethink. It does not include college research or matching to your student. <a href="/#feedback">Get feedback only →</a></p>'
              f'<p class="fine">Lost this page? Email <a href="mailto:{EMAIL}">{EMAIL}</a> and I\'ll resend the link. Please keep it to your family.</p>'
              f'<p class="fine">Researched for the 2026-27 application year. Colleges change their pages, so open each link the week you submit.</p></section>')
     titles = json.dumps([p["title"] for p in c["priorities"]])

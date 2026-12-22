@@ -254,7 +254,7 @@ footer p{margin-top:8px}
   <div class="worries">
     <div class="worry">
       <h3>"17 essays, 2 months. Where do we even start?"</h3>
-      <p>With the essays that matter most. I tell you what to send first, and big bundles come back in stages, Common App first, so your student can revise while I read the rest.</p>
+      <p>With the essays that matter most. I tell you what to send first, and big orders come back in stages, Common App first, so your student can revise while I read the rest.</p>
       <figure class="tq"><blockquote>"As college applications deadline approached, Ms. Sweeney helped calm our nerves and provided much needed support."</blockquote><figcaption><span class="av" style="background:#B9A7FF" aria-hidden="true">JC</span><span>Jeannette C., parent of a first-year applicant · shared with permission</span></figcaption></figure>
     </div>
     <div class="worry">
@@ -302,7 +302,7 @@ footer p{margin-top:8px}
       <p>{{ tr.line }}</p>
       {% if tr["items"] %}<ul class="inc">{% for i in tr["items"] %}<li>{{ i }}</li>{% endfor %}</ul>{% endif %}
       {% if tr.value or tr.limit %}<p class="fine">{{ tr.value }}{% if tr.value and tr.limit %} · {% endif %}{{ tr.limit }}</p>{% endif %}
-      {% if tr.get('primary') %}{{ book(tr, "Book the package", "btn small") }}{% elif tr.get('was') %}{{ book(tr, "Book read + check", "btn secondary small") }}{% else %}{{ book(tr, "Book the read only", "tlink") }}{% endif %}
+      {% if tr.get('primary') %}{{ book(tr, "Book The Second Read", "btn small") }}{% elif tr.get('was') %}{{ book(tr, "Book read + check", "btn secondary small") }}{% else %}{{ book(tr, "Book the read only", "tlink") }}{% endif %}
     </div>
   {% endfor %}
     <div class="express" id="express">
@@ -331,41 +331,34 @@ footer p{margin-top:8px}
       {% if o.get('value') %}<p class="fine">{{ o.value }}</p>{% endif %}
       {% if o.get('primary') %}<img class="photo" src="assets/hp/amanda-highlighting.jpg" alt="Ms Sweeney highlighting admissions criteria on a printout" width="640" height="828" loading="lazy" style="max-width:220px;margin:14px auto 0;border-color:#F6F2E8">{% endif %}
       {% if o.get('was') %}<span class="save">Bundle: save ${{ o.was - o.price }}</span>{% endif %}
-      {% if o.get('primary') %}{{ book(o, "Book Work with me", "btn small") }}{% elif o.get('bundle') %}{{ book(o, "Book the bundle", "btn small") }}{% elif g.title == "Add-ons" %}{{ book(o, "Add it", "tlink") }}{% else %}{{ book(o, "Book", "btn secondary small") }}{% endif %}
+      {% if o.get('primary') %}{{ book(o, "Book a College Plan", "btn small") }}{% elif o.get('bundle') %}{{ book(o, "Book the bundle", "btn small") }}{% elif g.title == "Add-ons" %}{{ book(o, "Add it", "tlink") }}{% else %}{{ book(o, "Book", "btn secondary small") }}{% endif %}
+      {% if o.get('rush') %}<a class="btn secondary small" href="{{ h.dm_url }}" target="_blank" rel="noopener" data-copy="📌 RUSHED COLLEGE PLAN: College(s): ___. First deadline: ___. Student's grade: ___.">Deadline this week? DM me first →</a>{% endif %}
     </div>
   {% endfor %}
   </div>
-  {% if loop.first %}{% set c = h.calc %}
-  <div class="calc" id="calc">
-    <h4>Applying to more schools? Build your bundle</h4>
-    <p class="calc-rule">With any Common App read, each school's supplements are <b>${{ c.per_school_with_ca }}</b> instead of ${{ c.per_school }}. Up to 3 short responses per school; if a school asks for more, I'll quote it before you pay.</p>
+  {% if loop.first %}{% set f = h.feedback %}
+  <div class="calc" id="feedback">
+    <h4>Already written? Feedback only</h4>
+    <p class="calc-rule"><b>${{ f.essay }}</b> an essay, <b>${{ f.short }}</b> a short answer (under 200 words). Never more than ${{ f.cap }} per college.</p>
+    <p class="calc-rule"><b>Feedback only.</b> It does not include college research, matching to your student or choosing stories. That's the College Plan above.</p>
     <fieldset>
-      <legend>1. The Common App essay</legend>
-      <div class="opts">
-      {% for b in c.bases %}<label class="opt"><input type="radio" name="base" value="{{ b.key }}" data-price="{{ b.price }}" data-alone="{{ b.alone }}" data-label="{{ b.label }}"{% if b.key == "plus" %} checked{% endif %}><span>{{ b.label }}{% if b.price %} · ${{ b.price }}{% endif %}</span></label>{% endfor %}
-      </div>
+      <legend>1. Essays for one college (limit of 200 words or more)</legend>
+      <div class="stepper"><button type="button" class="step" data-k="e" data-d="-1" aria-label="One fewer essay">−</button><output id="n-e" aria-live="polite">1</output><button type="button" class="step" data-k="e" data-d="1" aria-label="One more essay">+</button></div>
     </fieldset>
     <fieldset>
-      <legend>2. How many schools' supplements?</legend>
-      <div class="stepper">
-        <button type="button" class="step" data-d="-1" aria-label="One fewer school">−</button>
-        <output id="n-schools" aria-live="polite">5</output>
-        <button type="button" class="step" data-d="1" aria-label="One more school">+</button>
-        <span class="each" id="each"></span>
-      </div>
+      <legend>2. Short answers (limit under 200 words)</legend>
+      <div class="stepper"><button type="button" class="step" data-k="s" data-d="-1" aria-label="One fewer short answer">−</button><output id="n-s" aria-live="polite">0</output><button type="button" class="step" data-k="s" data-d="1" aria-label="One more short answer">+</button></div>
     </fieldset>
     <fieldset>
       <legend>3. Need it faster?</legend>
-      <label class="opt"><input type="checkbox" id="express-on" data-price="{{ h.express.add }}"><span>⚡ Add Express: back in {{ h.express.hours }} hours · +${{ h.express.add }}</span></label>
-      <p class="fine" id="express-note" hidden>For 3 or more schools, I'll confirm the Express timing in DMs before you pay.</p>
+      <label class="opt"><input type="checkbox" id="express-on"><span>⚡ Add Express: back in {{ h.express.hours }} hours · +${{ h.express.add }}</span></label>
     </fieldset>
     <div class="total" aria-live="polite">
-      <div class="row"><span>Your total</span><b id="total">$</b></div>
+      <div class="row"><span>Total for this college</span><b id="total">${{ f.essay }}</b></div>
       <p id="lines"></p>
-      <p class="saved" id="saved"></p>
     </div>
-    <a class="btn small" id="calc-book" href="{{ h.dm_url }}" target="_blank" rel="noopener" data-copy="">Copy my bundle and DM me →</a>
-    <p class="fine" id="calc-msg">Tap and your bundle is copied. Paste it in my Instagram DMs, and I'll confirm and send a secure PayPal checkout link. Big bundles come back in stages, Common App first, so your student can revise while I read.</p>
+    <a class="btn small" id="calc-book" href="{{ h.dm_url }}" target="_blank" rel="noopener" data-copy="📌 FEEDBACK ONLY: College: ___. Essays: ___. Short answers: ___. Deadline: ___.">Copy my request and DM me →</a>
+    <p class="fine" id="calc-msg">Paste it in my Instagram DMs and I'll send a secure PayPal link. More than one college? Add the others to your message and I'll total them.</p>
   </div>
   {% endif %}
 </section>
@@ -432,7 +425,7 @@ footer p{margin-top:8px}
 
 <section class="bigger" aria-labelledby="h-bigger">
   <p class="kicker">Limited spots</p>
-  <h2 id="h-bigger">Essay bundles: want more than one essay?</h2>
+  <h2 id="h-bigger">Want help with the whole plan?</h2>
   <p class="lede">I keep a small number of spots for families who want a longer plan. Message me to ask if one is open.</p>
   <div class="offers">
   {% for b in h.bigger %}
@@ -475,23 +468,17 @@ footer p{margin-top:8px}
 </footer>
 
 <script>
-// Bundle calculator. Prices come from site/home.json (rendered into the page); no JS = the rule above still reads fine.
-(()=>{const c=document.getElementById("calc");if(!c)return;
-const PER={{ h.calc.per_school }},PERCA={{ h.calc.per_school_with_ca }},MAX={{ h.calc.max_schools }},DM="{{ h.dm_url }}";
-let n=5;const $=id=>document.getElementById(id),f=v=>"$"+v.toLocaleString("en-US");
-function calc(){const b=c.querySelector("input[name=base]:checked"),bp=+b.dataset.price,ba=+b.dataset.alone,ca=bp>0,each=ca?PERCA:PER;
- const ex=document.getElementById("express-on"),xp=ex.checked&&(bp>0||n>0)?+ex.dataset.price:0;
- document.getElementById("express-note").hidden=!(ex.checked&&n>=3);
- const total=bp+n*each+xp,separate=ba+n*PER+xp,save=separate-total;
- $("n-schools").textContent=n;$("each").textContent=n?`${f(each)} per school`:"";
- $("total").textContent=f(total);
- const parts=[];if(ca)parts.push(`${b.dataset.label} ${f(bp)}`);if(n)parts.push(`supplements for ${n} school${n>1?"s":""} ${f(n*each)}`);if(xp&&(ca||n))parts.push(`Express ${f(xp)}`);
- $("lines").textContent=parts.join(" + ")||"Pick at least one.";
- $("saved").textContent=save>0?`You save ${f(save)} vs. booking each one separately`:"";
- const bk=$("calc-book");bk.dataset.copy=`📌 BOOKING REQUEST (my bundle): ${parts.join(" + ")}. Total ${f(total)}. Student first name: ___. Deadline: ___.`;
- bk.toggleAttribute("aria-disabled",!(bp||n));bk.style.opacity=(bp||n)?"":".45";bk.style.pointerEvents=(bp||n)?"":"none";}
+// Feedback-only total for one college. Prices come from site/home.json.
+(()=>{const c=document.getElementById("feedback");if(!c)return;
+const E={{ h.feedback.essay }},S={{ h.feedback.short }},CAP={{ h.feedback.cap }},X={{ h.express.add }},n={e:1,s:0},$=id=>document.getElementById(id);
+function calc(){const raw=n.e*E+n.s*S,sub=Math.min(raw,CAP),any=n.e+n.s>0,x=$("express-on").checked&&any?X:0,total=sub+x;
+ $("n-e").textContent=n.e;$("n-s").textContent=n.s;$("total").textContent="$"+total;
+ const p=[];if(n.e)p.push(`${n.e} essay${n.e>1?"s":""}`);if(n.s)p.push(`${n.s} short answer${n.s>1?"s":""}`);if(x)p.push("Express");
+ $("lines").textContent=any?p.join(" + ")+(raw>CAP?`. Capped at $${CAP} per college${x?", plus Express":""}`:""):"Add at least one.";
+ const b=$("calc-book");b.dataset.copy=`📌 FEEDBACK ONLY: ${p.join(" + ")}. Total $${total}. College: ___. Deadline: ___. Student first name: ___.`;
+ b.toggleAttribute("aria-disabled",!any);b.style.opacity=any?"":".45";b.style.pointerEvents=any?"":"none";}
 c.addEventListener("change",calc);
-c.querySelectorAll(".step").forEach(s=>s.addEventListener("click",()=>{n=Math.max(0,Math.min(MAX,n+ +s.dataset.d));calc();}));
+c.querySelectorAll(".step").forEach(s=>s.addEventListener("click",()=>{const k=s.dataset.k;n[k]=Math.max(0,Math.min(12,n[k]+ +s.dataset.d));calc();}));
 calc();})();
 // Any DM button with data-copy: copy the request, then the link opens Instagram as normal (works without JS too).
 (()=>{const toast=document.createElement("div");toast.className="toast";toast.setAttribute("role","status");document.body.appendChild(toast);

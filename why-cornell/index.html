@@ -21,7 +21,7 @@
 <link rel="preload" href="../assets/fonts/manrope-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* Free Cornell cheat sheet sent by the CORNELL comment keyword. Value: research areas 1-2 of 7. Agitation: 3-7 locked.
-   Ladder: $27 Hidden Priorities, Unlocked: Cornell (/hidden-priorities/cornell/) -> $99 Why Us Read -> $249 Hidden Priorities Package (DM FITPLAN). */
+   Ladder: $27 Hidden Priorities, Unlocked: Cornell (/hidden-priorities/cornell/) -> feedback only -> $249 Hidden Priorities Package (DM FITPLAN). */
 @font-face{font-family:"Manrope";font-weight:500;font-display:swap;src:url(../assets/fonts/manrope-latin-500-normal.woff2) format("woff2")}
 @font-face{font-family:"Manrope";font-weight:700;font-display:swap;src:url(../assets/fonts/manrope-latin-700-normal.woff2) format("woff2")}
 @font-face{font-family:"Manrope";font-weight:800;font-display:swap;src:url(../assets/fonts/manrope-latin-800-normal.woff2) format("woff2")}
@@ -215,9 +215,9 @@ header h1{margin-bottom:8px}
     <div class="count" aria-live="polite"><span><b id="left">…</b> until Jan 2<small>Cornell's Regular Decision deadline. Other materials are due Jan 19.</small></span></div>
     <div class="fast">
       <p class="fast-h">A strong Why Cornell essay means researching <b>7 things Cornell cares about</b>. That's about <b>3 to 4 hours</b>.</p>
-      <a class="btn fastbtn easy" href="https://www.paypal.com/ncp/payment/VQQDWBLYADDTL" target="_blank" rel="noopener"><span>I do the research for you · $249</span><small>Book now · 1 to 5 schools in one checkout</small></a>
+      <a class="btn fastbtn easy" href="https://www.paypal.com/ncp/payment/VQQDWBLYADDTL" target="_blank" rel="noopener"><span>I do the research for you · $249</span><small>First college, every essay included. $149 for each added one</small></a>
       <a class="btn fastbtn" href="../hidden-priorities/cornell/"><span>Unlock Cornell's hidden priorities · $27</span><small>See 1 of them free first</small></a>
-      <a class="fastlink" href="#read">Have a draft? $99 read ↓</a>
+      <a class="fastlink" href="#read">Have a draft? Feedback from $19 ↓</a>
     </div>
     <div class="bar">
       <div class="seg" role="group" aria-label="Who's reading">
@@ -337,26 +337,25 @@ Ms. Sweeney answered my first DM fast, and it was clearly her, not a template. S
   </div>
 
   <div class="rung" id="read">
-    <p class="kicker">Already have a draft · $99</p>
-    <h3>The Why Us Read</h3>
+    <p class="kicker">Already have a draft · $49 an essay, $19 a short answer</p>
+    <h3>Feedback only</h3>
     <ul>
       <li><b>What's working</b> first, so it stays</li>
-      <li><b>Ranked fixes</b>: exactly what to fix, in order</li>
-      <li><b>1 research gap</b>: the one thing your college cares about that your draft misses, for you to dig into and work in</li>
+      <li><b>Ranked fixes</b>: exactly what to fix, in order</li><li><b>Not included:</b> college research or matching to your activities</li>
     </ul>
     <p class="fine">Comments in your Google Doc. I never rewrite. Every word stays yours.</p>
-    <a class="btn wide" href="https://www.paypal.com/ncp/payment/G2BSHYRRS49U6" target="_blank" rel="noopener" data-p>Book the Why Us Read · $99 →</a>
+    <a class="btn wide" href="/#feedback" data-p>Get feedback only →</a>
     <button class="btn wide ghost" type="button" id="copy-note" data-s>Copy a note for your parents ⧉</button>
   </div>
 
   <div class="rung premium" id="package">
     <p class="kicker">I do the research · $249</p>
-    <h3>The Hidden Priorities Package</h3>
+    <h3>College Plan</h3>
     <ul>
       <li><b>I research all 7 things</b> for your college, so you skip the 3 to 4 hours</li>
       <li><b>Your plan:</b> your 3 strongest matches between you and your college</li>
       <li><b>You write the draft</b> from the plan. It's your essay, in your voice.</li>
-      <li><b>Then the Why Us Read</b> is included</li>
+      <li><b>Then 1 full round of feedback</b> on every essay</li>
     </ul>
     <p class="drop">The more schools, the less each one costs:<br><b>1 school $249 · 2 for $398 · 3 for $547</b></p>
     <a class="btn wide easy2" href="https://www.paypal.com/ncp/payment/VQQDWBLYADDTL" target="_blank" rel="noopener">Book now · pick 1 to 5 schools →</a>
@@ -435,7 +434,7 @@ $("share").addEventListener("click",async()=>{
  try{if(navigator.share){await navigator.share({title:"Why Cornell? Wrong question.",url});return}}catch(err){if(err&&err.name==="AbortError")return}
  try{await navigator.clipboard.writeText(url);say("Link copied")}catch(err){say("Copy the link from the address bar")}});
 $("copy-note").addEventListener("click",async()=>{
- const note="Hi! I'm working on my Cornell essay with Ms Sweeney's free cheat sheet (she's a former UChicago admissions reader). She has a $99 Why Us Read: comments in my Google Doc with ranked fixes, plus the 1 thing Cornell cares about that my draft misses. She never rewrites, so it stays mine. Or from $249 she does all the school research and builds my plan, and I write from it. A parent has to book. Here's the page: "+url+"#parent";
+ const note="Hi! I'm working on my Cornell essay with Ms Sweeney's free cheat sheet (she's a former UChicago admissions reader). She gives feedback only for $49 an essay or $19 a short answer: comments in my Google Doc with ranked fixes. She never rewrites, so it stays mine. Or from $249 she does all the school research and builds my plan, and I write from it. A parent has to book. Here's the page: "+url+"#parent";
  try{await navigator.clipboard.writeText(note);say("Note copied. Paste it in a text.")}catch(err){say("Couldn't copy. Screenshot this page instead.")}});
 }
 </script>

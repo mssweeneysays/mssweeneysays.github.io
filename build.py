@@ -126,7 +126,7 @@ def home_faq(h):
     e = h["email"]
     return [
         {"q": "How fast do I get feedback?",
-         "a": "Within 5 business days of when the Google Doc arrives, and often sooner. Need it faster? Express gets feedback back in 48 hours for $100 more, with 2 spots a day. Message me on Instagram to check one is open."},
+         "a": "Within 5 business days of when the Google Doc arrives, and often sooner. Need it faster? Express gets feedback on a finished draft back within 24 hours for $100 more, with 2 spots a day. Message me on Instagram to check one is open."},
         {"q": "Who books, me or my student?",
          "a": "A parent or guardian books and pays. Students: send this page to a parent."},
         {"q": "Do you rewrite or edit the essay?",
@@ -141,15 +141,16 @@ def home_faq(h):
          "a": "Full refund before I start reading, or if I miss the 5 business days. No refund after the feedback is delivered."},
         {"q": "Can you guarantee my student gets in?",
          "a": "No, and no one honestly can. What I can do is show your student how a reader will see the essay, and what to fix first."},
-        {"q": "What's the difference between a $99 Supplement read and Work with me?",
-         "a": "The $99 Supplement read is reading only: I read what your student wrote, rank the 3 biggest fixes and label it Ready to submit, Needs a fix or Needs a rethink. Work with me ($249) starts before the writing: I research what the school wants most, match it to your student's activities and Common App essay, tell them exactly what to write about, then review every line."},
+        {"q": "What's the difference between feedback only and a College Plan?",
+         "a": "Feedback only is for essays that are already written: $49 an essay, $19 a short answer, never more than $149 per college. I rank the 3 biggest fixes. It does not include college research or matching to your student. A College Plan ($249) starts before the writing: I research what the college wants most, match it to your student's own stories, tell them exactly what to write about, then give 1 full round of feedback on every essay."},
         {"q": "What if my student needs more than one essay read?",
-         "a": "Use a bundle above, or message me on Instagram and I'll suggest the right mix."},
+         "a": "Pick each one above, or message me on Instagram and I'll suggest the right mix."},
     ]
 
 
 def home_schema(h, faq):
-    offers = h["tiers"] + [o for g in h["groups"] for o in g["items"]]
+    offers = h["tiers"] + [o for g in h["groups"] for o in g["items"]] + [
+        {"name": "School essay feedback, per essay", "price": h["feedback"]["essay"]}, {"name": "School essay feedback, per short answer", "price": h["feedback"]["short"]}]
     data = {"@context": "https://schema.org", "@graph": [
         {"@type": "Person", "@id": BASE + "#amanda", "name": "Amanda Sweeney", "alternateName": "Ms Sweeney",
          "jobTitle": "College essay coach; former UChicago admissions reader and AP English teacher",

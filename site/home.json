@@ -21,40 +21,26 @@
   },
   "groups": [
     {
-      "title": "Supplement essays",
+      "title": "School essays (supplements)",
       "why": "Supplements are where your student wins over one specific school. Every college wants something it never says out loud, and the essay has to match it. Pick where your student is right now.",
       "items": [
         {
-          "id": "supp-work",
-          "name": "Work with me: one school's supplements",
+          "id": "college-plan",
+          "name": "College Plan",
           "price": 249,
           "pay_url": "https://www.paypal.com/ncp/payment/VQQDWBLYADDTL",
-          "scope": "Not written yet, or not sure it fits? I research what the school wants most this year, study your student's resume, activities list and Common App essay, and tell them exactly what to write about. Then I review every line in Google Doc comments, including what not to change.",
+          "scope": "Not written yet, or not sure it fits? I research what the college wants most this year, study your student's resume, activities list and Common App essay, and tell them exactly what to write about. Then I review every line in Google Doc comments, including what not to change.",
           "items": [
-            "The school's hidden priorities, researched and linked",
-            "Matched to your student's own activities and story",
+            "The college's hidden priorities, researched and linked",
+            "Matched to your student's own activities and stories",
             "Exactly what to write about, and what to leave out",
+            "Every essay that college asks for, included",
             "Every line reviewed, plus what NOT to change"
           ],
-          "value": "Each added school $149, in the same checkout",
+          "value": "1 full round of feedback. A second look is a $79 Revision Check. Each added college $149, in the same checkout. The plan comes back in 5 business days or less, and comments within 5 business days of getting the draft.",
           "primary": true,
-          "tag": "Most support"
-        },
-        {
-          "id": "supp-one",
-          "name": "Supplement read",
-          "price": 99,
-          "pay_url": "https://www.paypal.com/ncp/payment/G2BSHYRRS49U6",
-          "scope": "Already written? I read every supplement for one school, up to 3 short responses: what's working, the top 3 fixes, and a clear label: Ready to submit, Needs a fix or Needs a rethink. Reading only: no school research or matching to the rest of your student's application."
-        },
-        {
-          "id": "supp-bundle",
-          "name": "Common App + 2 schools' supplements",
-          "price": 299,
-          "was": 347,
-          "pay_url": "https://www.paypal.com/ncp/payment/CX2SPL4Z2TXRY",
-          "scope": "The personal statement plus every supplement for 2 schools, read together so no story repeats and each school gets its own reason.",
-          "bundle": true
+          "tag": "Most support",
+          "rush": true
         }
       ],
       "start": {
@@ -114,7 +100,7 @@
   },
   "bigger": [
     {
-      "name": "Strategy session",
+      "name": "90-minute strategy session",
       "price": "$325",
       "scope": "90 minutes on Zoom for one big decision: school list, essay plan or major. Recording and a written game plan within 24 hours."
     },
@@ -137,20 +123,20 @@
   "urgency": "Applying by Jan 1? DM me first and I'll confirm timing.",
   "tiers": [
     {
-      "id": "submit-ready",
-      "tag": "Most support",
-      "name": "Submit-ready package",
-      "price": 349,
-      "pay_url": "https://www.paypal.com/ncp/payment/RVTS555XEJNMS",
-      "line": "For families who want a reader in their corner all the way to submit.",
+      "id": "second-read",
+      "tag": "Whole application",
+      "name": "The Second Read",
+      "price": 299,
+      "pay_url": "https://www.paypal.com/ncp/payment/PLB-984BE2WKLU7Q",
+      "line": "Everything in the Common App, checked together. School essays are separate.",
       "items": [
-        "Common App essay read",
-        "Activities list read",
-        "Revision Check on the revised essay",
-        "Your questions answered by DM until you submit: which prompt, what goes in Additional Information, whether a supplement can reuse a story"
+        "Main essay: keep it, tighten it or replace it, and why",
+        "Activities list, honors and additional information",
+        "A 1-page map: every section marked Ready, Tighten or Rethink",
+        "A check that the essay and activities tell one story"
       ],
-      "value": "Reads alone: $307",
-      "limit": "A few spots each week",
+      "value": "",
+      "limit": "",
       "primary": true
     },
     {
@@ -177,41 +163,15 @@
       "limit": ""
     }
   ],
-  "calc": {
-    "per_school": 99,
-    "per_school_with_ca": 75,
-    "max_schools": 12,
-    "bases": [
-      {
-        "key": "none",
-        "label": "No Common App read",
-        "price": 0,
-        "alone": 0
-      },
-      {
-        "key": "read",
-        "label": "Common App read",
-        "price": 149,
-        "alone": 149
-      },
-      {
-        "key": "plus",
-        "label": "Read + Revision Check",
-        "price": 199,
-        "alone": 228
-      },
-      {
-        "key": "pkg",
-        "label": "Submit-ready package",
-        "price": 349,
-        "alone": 349
-      }
-    ]
-  },
   "express": {
     "add": 100,
-    "hours": 48,
+    "hours": 24,
     "cap": "2 spots a day",
-    "line": "Deadline close? Get feedback back in 48 hours. Add Express to any read: the Common App essay, supplements or a scholarship essay, or to a bundle you build below."
+    "line": "Deadline close and the draft is done? Get feedback back within 24 hours of getting your payment and the draft. Add it to any read: the Common App essay, school essay feedback or a scholarship essay. Finished drafts only."
+  },
+  "feedback": {
+    "essay": 49,
+    "short": 19,
+    "cap": 149
   }
 }
