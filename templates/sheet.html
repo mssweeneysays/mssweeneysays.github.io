@@ -233,7 +233,7 @@
   <div class="kicker">{{ s.offer.kicker }}</div>
   <h2 id="h-offer">{{ sp(s.offer.title) }}</h2>
   <p class="lede">{{ sp(s.offer.lede) }}</p>
-  <a class="btn tap" href="https://ig.me/m/mssweeneysays" target="_blank" rel="noopener">{{ s.offer.cta }}</a>
+  <a class="btn tap" href="{{ s.offer.href or 'https://ig.me/m/mssweeneysays' }}"{% if not s.offer.href %} target="_blank" rel="noopener"{% endif %}>{{ s.offer.cta }}</a>
   <p class="fine s">Parents: you're welcome to message me directly too.</p>
   <button class="btn ghost tap s" type="button" data-copy="offer">Not paying for it yourself? Copy a note for your parents ⧉</button>
   <p class="copied" id="copied-offer" aria-live="polite"></p>

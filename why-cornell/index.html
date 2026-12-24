@@ -205,7 +205,7 @@ header h1{margin-bottom:8px}
 .pull span{display:block;font-size:12.5px;font-weight:600;opacity:.85;margin-top:2px}
 </style>
 </head>
-<body>
+<body data-college="Cornell" data-due="2027-01-02">
 <header>
   <div class="wrap">
     <p class="brand">Ms <mark>Sweeney</mark> Says</p>
@@ -215,7 +215,7 @@ header h1{margin-bottom:8px}
     <div class="count" aria-live="polite"><span><b id="left">…</b> until Jan 2<small>Cornell's Regular Decision deadline. Other materials are due Jan 19.</small></span></div>
     <div class="fast">
       <p class="fast-h">A strong Why Cornell essay means researching <b>7 things Cornell cares about</b>. That's about <b>3 to 4 hours</b>.</p>
-      <a class="btn fastbtn easy" href="https://www.paypal.com/ncp/payment/VQQDWBLYADDTL" target="_blank" rel="noopener"><span>I do the research for you · $249</span><small>First college, every essay included. $149 for each added one</small></a>
+      <a class="btn fastbtn easy" data-plan href="https://www.paypal.com/ncp/payment/VQQDWBLYADDTL" target="_blank" rel="noopener"><span>I do the research for you · $249</span><small>First college, every essay included. $149 for each added one</small></a>
       <a class="btn fastbtn" href="../hidden-priorities/cornell/"><span>Unlock Cornell's hidden priorities · $27</span><small>See 1 of them free first</small></a>
       <a class="fastlink" href="#read">Have a draft? Feedback from $19 ↓</a>
     </div>
@@ -349,7 +349,7 @@ Ms. Sweeney answered my first DM fast, and it was clearly her, not a template. S
   </div>
 
   <div class="rung premium" id="package">
-    <p class="kicker">I do the research · $249</p>
+    <p class="kicker">I do the research · <span data-plan-price>$249</span></p>
     <h3>College Plan</h3>
     <ul>
       <li><b>I research all 7 things</b> for your college, so you skip the 3 to 4 hours</li>
@@ -357,9 +357,10 @@ Ms. Sweeney answered my first DM fast, and it was clearly her, not a template. S
       <li><b>You write the draft</b> from the plan. It's your essay, in your voice.</li>
       <li><b>Then 1 full round of feedback</b> on every essay</li>
     </ul>
-    <p class="drop">The more schools, the less each one costs:<br><b>1 school $249 · 2 for $398 · 3 for $547</b></p>
-    <a class="btn wide easy2" href="https://www.paypal.com/ncp/payment/VQQDWBLYADDTL" target="_blank" rel="noopener">Book now · pick 1 to 5 schools →</a>
-    <p class="fine">One checkout: choose how many schools and the total updates. A parent or guardian books. Pay by card, no PayPal account needed.</p>
+    <p class="drop">The more schools, the less each one costs:<br><b>1 school $249 · 2 for $398 · 3 for $547</b></p>
+    <p class="fine" data-plan-note>$249 if you book by Dec 27. $349 from Dec 28, with the rush for the Jan 2 deadline. You get the game plan within 48 hours of sending your student's materials, and comments within 24 hours of sending the draft. I take 3 families at a time. Booking after Dec 29? Message me first so I can check there's time.</p>
+    <a class="btn wide easy2" data-plan href="https://www.paypal.com/ncp/payment/VQQDWBLYADDTL" target="_blank" rel="noopener">Book now · pick 1 to 5 schools →</a>
+    <p class="fine">At the regular price, choose how many schools at checkout and the total updates. In deadline week, message me before you add more. A parent or guardian books. Pay by card, no PayPal account needed.</p>
     <p class="pull">"They sound like my twins now."<span>Azuree M., mom of twin UC applicants · UC PIQ review</span></p>
     <a class="dm" href="https://ig.me/m/mssweeneysays" target="_blank" rel="noopener">Questions first? DM me <b>FITPLAN</b> <span>@mssweeneysays</span></a>
   </div>
@@ -438,5 +439,6 @@ $("copy-note").addEventListener("click",async()=>{
  try{await navigator.clipboard.writeText(note);say("Note copied. Paste it in a text.")}catch(err){say("Couldn't copy. Screenshot this page instead.")}});
 }
 </script>
+<script src="/assets/hp/plan-dates.js"></script>
 </body>
 </html>

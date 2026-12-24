@@ -231,20 +231,21 @@
     "quote": "A job counts here. UC Irvine rates work and volunteering as high as your GPA. If you work a shift every weekend, that's not a gap in your activities. That's a PIQ. Tell the reader what you learned doing it."
   },
   "offer": {
-    "kicker": "Before you hit submit",
+    "kicker": "Planning ahead",
     "title": {
-      "s": "Want a former admissions reader to read your 4 PIQs?",
-      "p": "Want a former admissions reader to read your student's 4 PIQs?"
+      "s": "Applying to the UCs next fall?",
+      "p": "Is your student applying to the UCs next fall?"
     },
     "lede": {
-      "s": "I read applications at UChicago. I'll read all 4 of your PIQs together the way a reader would and rank what to fix first. You do the writing. I give the feedback. One read covers every UC you apply to.",
-      "p": "I read applications at UChicago. I'll read all 4 of your student's PIQs together the way a reader would and rank what to fix first. Feedback only, so the writing stays theirs. One read covers every UC they apply to."
+      "s": "This year's UC application closed Nov 30. My UC PIQ read ($199 for all 4 answers) opens again in August. Until then, I can help you build the plan: which colleges, which classes, and what to work on next.",
+      "p": "This year's UC application closed Nov 30. My UC PIQ read ($199 for all 4 answers) opens again in August. Until then, I can help your family build the plan: which colleges, which classes, and what to work on next."
     },
-    "cta": "DM me \"PIQESSAY\" on Instagram →"
+    "cta": "See how I help you plan ahead →",
+    "href": "/planning/"
   },
   "notes": {
     "parents": "I'm applying to UC Irvine (UC application due Nov 30). UCI meets about 86% of need on average for students who qualify. Can we run the net price calculator together this week? https://www.ofas.uci.edu/cost/net-price-calculator.php",
-    "offer": "I'm applying to UC Irvine (UC application due Nov 30). Ms Sweeney, a former UChicago admissions reader, gives feedback on all 4 UC essays (Personal Insight Questions, or PIQs) together. Can we talk about it? You can DM her the word PIQESSAY on Instagram: @mssweeneysays"
+    "offer": "I want to plan ahead for the UCs. Ms Sweeney, a former UChicago admissions reader, helps families pick colleges and plan classes before senior year. Can we look at this together? https://mssweeneysays.github.io/planning/"
   },
   "footer_source": "Source: UC Irvine 2025–26 Common Data Set (sections C1, C7, C16, H2), UC Irvine Admissions (2025 admitted profile, 2026–27 budget), UC Admissions. Check UC's site for anything that changes."
 }

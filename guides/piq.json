@@ -283,19 +283,20 @@
     }
   },
   "offer": {
-    "kicker": "Before you hit submit",
+    "kicker": "Planning ahead",
     "title": {
-      "s": "Want a former admissions reader to read your 4 PIQs?",
-      "p": "Want a former admissions reader to read your student's 4 PIQs?"
+      "s": "Applying to the UCs next fall?",
+      "p": "Is your student applying to the UCs next fall?"
     },
     "lede": {
-      "s": "I read applications at UChicago. I'll read all 4 of your answers together the way a reader would and rank what to fix first. You do the writing. I give the feedback. Send them by Mon, Nov 16, so there's time to revise before Nov 30.",
-      "p": "I read applications at UChicago. I'll read all 4 of your student's answers together the way a reader would and rank what to fix first. Feedback only, so the writing stays theirs. Send them by Mon, Nov 16, so there's time to revise before Nov 30."
+      "s": "This year's UC application closed Nov 30. My UC PIQ read ($199 for all 4 answers) opens again in August. Until then, I can help you build the plan: which colleges, which classes, and what to work on next.",
+      "p": "This year's UC application closed Nov 30. My UC PIQ read ($199 for all 4 answers) opens again in August. Until then, I can help your family build the plan: which colleges, which classes, and what to work on next."
     },
-    "cta": "DM me \"PIQESSAY\" on Instagram →"
+    "cta": "See how I help you plan ahead →",
+    "href": "/planning/"
   },
   "notes": {
-    "offer": "Hi! I'm working on my UC Personal Insight Questions (the 4 short answers on the UC application, due Nov 30). Ms Sweeney, a former admissions reader, reads all 4 together and gives ranked feedback. A parent has to book it. Could you DM her \"PIQESSAY\" on Instagram? @mssweeneysays"
+    "offer": "I want to plan ahead for the UCs. Ms Sweeney, a former UChicago admissions reader, helps families pick colleges and plan classes before senior year. Can we look at this together? https://mssweeneysays.github.io/planning/"
   },
   "footer_source": "Prompts and rules: University of California, Personal Insight Questions guide for counselors (fall 2025 first-year edition) and UC's dates and deadlines page. Every example is a made-up student. Check UC's site for anything that changes.",
   "stuck": {
