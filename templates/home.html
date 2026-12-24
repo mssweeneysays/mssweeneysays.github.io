@@ -242,7 +242,7 @@ footer p{margin-top:8px}
       <a class="btn" href="/essays/" style="grid-column:1/-1">Essays due soon? Start here →</a>
       <a class="btn secondary" href="#reads">See Common App options · from ${{ h.featured.price }} ↓</a>
       <a class="btn secondary" href="#more">Supplements, scholarships and more ↓</a>
-      <small>{{ h.urgency }} A parent or guardian books.</small>
+      <small><span class="urg">Applying by Jan 1? There's still time. Start with <a href="/essays/" style="color:inherit;font-weight:800">Essays due soon</a>.</span> A parent or guardian books.</small>
     </div>
   </div>
 </header>
@@ -294,7 +294,7 @@ footer p{margin-top:8px}
   <p class="lede">{{ h.featured.pitch }}</p>
   <p class="lede"><b>Every read includes:</b></p>
   <ul>{% for i in h.featured.includes %}<li>{{ i|safe }}</li>{% endfor %}</ul>
-  <p class="urgent">{{ h.urgency }}</p>
+  <p class="urgent"><span class="urg">Applying by Jan 1? There's still time. Start with <a href="/essays/" style="color:inherit;font-weight:800">Essays due soon</a>.</span></p>
   <div class="tiers">
   {% for tr in h.tiers %}
     <div class="tier{% if tr.get('primary') %} top-tier{% endif %}">
@@ -488,6 +488,11 @@ document.addEventListener("click",e=>{const a=e.target.closest("a[data-copy]");i
  const msg=a.dataset.copy;let p;try{p=navigator.clipboard&&navigator.clipboard.writeText(msg)}catch(_){}
  if(p&&p.then)p.then(()=>say("Copied! In my Instagram DMs, press and hold, then tap Paste."),()=>say("Opening my DMs. Tell me which read you'd like."));
  else say("Opening my DMs. Tell me which read you'd like.");});})();
+</script>
+<script>
+// The Jan 1 line follows the date, Eastern time: 3 days or less = DM first; after Jan 1 = any January deadline.
+(()=>{const d=new Date().toLocaleDateString("en-CA",{timeZone:"America/New_York"});if(d<"2026-12-29")return;
+document.querySelectorAll(".urg").forEach(e=>{if(d<="2027-01-01")e.textContent="Applying by Jan 1? DM me first and I'll confirm timing.";else e.firstChild.data="January deadline? There may still be time. Start with "})})();
 </script>
 </body>
 </html>

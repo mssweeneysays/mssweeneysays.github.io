@@ -234,7 +234,7 @@ footer p{margin-top:8px}
       <a class="btn" href="/essays/" style="grid-column:1/-1">Essays due soon? Start here →</a>
       <a class="btn secondary" href="#reads">See Common App options · from $149 ↓</a>
       <a class="btn secondary" href="#more">Supplements, scholarships and more ↓</a>
-      <small>Applying by Jan 1? DM me first and I&#39;ll confirm timing. A parent or guardian books.</small>
+      <small><span class="urg">Applying by Jan 1? There's still time. Start with <a href="/essays/" style="color:inherit;font-weight:800">Essays due soon</a>.</span> A parent or guardian books.</small>
     </div>
   </div>
 </header>
@@ -286,7 +286,7 @@ footer p{margin-top:8px}
   <p class="lede">The personal statement is the one part of the application your student can still change. I read it the way a college reader does, once and quickly, and show your student exactly what to keep, what to fix first and why.</p>
   <p class="lede"><b>Every read includes:</b></p>
   <ul><li><b>What to keep, and why.</b> The parts that are working, so they don't get cut in revision</li><li><b>The top 3 fixes</b>, ranked, with how long each one takes</li><li><b>A clear label:</b> Ready to submit, Needs a fix or Needs a rethink, so you both know where it stands</li><li><b>Made-up examples</b> that show each move, so every word stays your student's</li><li><b>"My favorite line":</b> the line I'd jot next to your student's name and quote when readers talk through who gets in. Your student keeps it.</li><li><b>A record that it's their work.</b> My comments explain; your student writes. The Doc's history shows every change is theirs.</li><li><b>Bonus:</b> what your student's top schools say they weigh, plus a check that the essay and activities tell one story</li></ul>
-  <p class="urgent">Applying by Jan 1? DM me first and I&#39;ll confirm timing.</p>
+  <p class="urgent"><span class="urg">Applying by Jan 1? There's still time. Start with <a href="/essays/" style="color:inherit;font-weight:800">Essays due soon</a>.</span></p>
   <div class="tiers">
   
     <div class="tier top-tier">
@@ -613,6 +613,11 @@ document.addEventListener("click",e=>{const a=e.target.closest("a[data-copy]");i
  const msg=a.dataset.copy;let p;try{p=navigator.clipboard&&navigator.clipboard.writeText(msg)}catch(_){}
  if(p&&p.then)p.then(()=>say("Copied! In my Instagram DMs, press and hold, then tap Paste."),()=>say("Opening my DMs. Tell me which read you'd like."));
  else say("Opening my DMs. Tell me which read you'd like.");});})();
+</script>
+<script>
+// The Jan 1 line follows the date, Eastern time: 3 days or less = DM first; after Jan 1 = any January deadline.
+(()=>{const d=new Date().toLocaleDateString("en-CA",{timeZone:"America/New_York"});if(d<"2026-12-29")return;
+document.querySelectorAll(".urg").forEach(e=>{if(d<="2027-01-01")e.textContent="Applying by Jan 1? DM me first and I'll confirm timing.";else e.firstChild.data="January deadline? There may still be time. Start with "})})();
 </script>
 </body>
 </html>
