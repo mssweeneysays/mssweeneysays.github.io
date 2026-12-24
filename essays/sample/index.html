@@ -142,7 +142,7 @@ html{scroll-behavior:smooth}.tile,.sec{scroll-margin-top:12px}.jump a{display:fl
 <body>
 <main class="phone">
   <p class="tag">Sample. Jordan is a made-up student.</p>
-  <header class="hero"><div class="top"><a class="brand" href="/">Ms <span class="hl">Sweeney</span> Says</a><a class="tl" href="/#reads">All prices</a></div>
+  <header class="hero"><div class="top"><a class="brand" href="/">Ms <span class="hl">Sweeney</span> Says</a><a class="tl" href="/prices/">All prices</a></div>
     <a class="tl back" href="/essays/">← Back to essays due soon</a>
     <h1 tabindex="-1">Jordan’s draft missed half of Duke’s question.<br><span class="hl">His grandma’s restaurant fixed it.</span></h1>
     <p>1 essay from Jordan’s College Plan. Senior, applying to Duke engineering.</p>
@@ -186,10 +186,10 @@ html{scroll-behavior:smooth}.tile,.sec{scroll-margin-top:12px}.jump a{display:fl
     <p>I do this for any college that asks for its own essays.</p>
     <a class="btn y" href="/essays/#cplan">Get this for your student · from $249</a>
     <p class="no"><b>9th to 11th grade?</b> Start with the research and the game plan. Essays come later.</p>
-    <a class="btn" href="https://ig.me/m/mssweeneysays" target="_blank" rel="noopener" data-copy="📌 SCHOOL MATCH ($99 for 1 college): Student’s grade: ___. College: ___.">Ask me for a School Match · $99</a>
+    <a class="btn" href="/planning/#match">Start a School Match · $99</a>
     <a class="tl" href="https://ig.me/m/mssweeneysays" target="_blank" rel="noopener" data-copy="📌 WHICH ONE FITS? Student’s grade: ___. Colleges we’re thinking about: ___. First deadline, if you know it: ___.">Not sure? Copy 3 questions and DM me</a>
   </section>
-  <footer><p>Jordan, his family and his draft are made up. Duke’s priorities are real.</p><p>Questions? <a href="mailto:MsSweeneySays@gmail.com">MsSweeneySays@gmail.com</a></p></footer>
+  <footer><p>Jordan, his family and his draft are made up. Duke’s priorities are real.</p><p>Questions? <a href="mailto:MsSweeneySays@gmail.com">MsSweeneySays@gmail.com</a> · <a href="https://www.instagram.com/mssweeneysays/">@mssweeneysays</a></p></footer>
   <div class="bar"><a class="btn y" href="/essays/#cplan">Get this for your student · from $249</a></div>
 </main>
 <div class="toast" id="toast" role="status"></div>
@@ -198,7 +198,7 @@ html{scroll-behavior:smooth}.tile,.sec{scroll-margin-top:12px}.jump a{display:fl
 const $=i=>document.getElementById(i);
 // No single word alone on a last line, and no "I" stranded at the end of one.
 const NB='\u00a0',BL='h1,h2,h3,p,li,blockquote,figcaption,.btn,.tl,.rows span,.steps span,.st3 span,.sm span,.sm b,.cm span,.path span,.cnt small,.wd b,.door span span,.opt>span,.jump span,.pr span,.steps b,.pl b,.path b,.st3 b,#cA,#cT,.chk span';
-const tidy=root=>root.querySelectorAll(BL).forEach(el=>{
+function tidy(root){root.querySelectorAll(BL).forEach(el=>{
   const w=document.createTreeWalker(el,4),ns=[];while(w.nextNode())ns.push(w.currentNode);
   ns.forEach(n=>{const v=n.data.replace(/(^|[\s“(])I (?=\S)/g,'$1I'+NB);if(v!==n.data)n.data=v});
   const words=el.textContent.trim().split(/\s+/);if(words.length<2)return;
@@ -208,7 +208,7 @@ const tidy=root=>root.querySelectorAll(BL).forEach(el=>{
   for(let i=ns.length-1;i>=0&&left;i--){let s=ns[i].data,k=s.length;if(end){k=s.trimEnd().length;if(!k)continue;end=false}
     while(left&&k>0){k--;if(s[k]===NB){left--}else if(/\s/.test(s[k])){if(!s.slice(0,k).trim()&&i===0)break;s=s.slice(0,k)+NB+s.slice(k+1);left--}}
     if(s!==ns[i].data)ns[i].data=s}
-});
+})}
 tidy(document);
 
 // DM buttons copy the message first; the link then opens Instagram.

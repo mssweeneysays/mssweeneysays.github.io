@@ -908,7 +908,7 @@ def evergreen_body(c=None):
         '<tr><td>Feedback on the draft</td><td>✕</td><td>Top 3 fixes</td><td class="win">Every line</td></tr>'
         '<tr><td>What NOT to change</td><td>✕</td><td>✕</td><td class="win">✓</td></tr></table>'
         + tq("nina1") + '<p class="fine">Write it yourself: the fill-in page comes with your $27 unlock.</p>'
-        f'<p class="fine"><b>Feedback only · $49 an essay, $19 a short answer:</b> already wrote it? I read the draft, rank the 3 biggest fixes and mark it Ready to submit, Needs a fix or Needs a rethink. Never more than $149 per college. It does not include college research or matching to your student\'s activities. <a href="/#feedback">Get feedback only →</a></p></section>')
+        f'<p class="fine"><b>Feedback only · $49 an essay, $19 a short answer:</b> already wrote it? I read the draft, rank the 3 biggest fixes and mark it Ready to submit, Needs a fix or Needs a rethink. Never more than $149 per college. It does not include college research or matching to your student\'s activities. <a href="/essays/#fb">Get feedback only →</a></p></section>')
     any_college = (f"Each college gets its own research before it goes on sale. Ready now: {', '.join(x['name'] for x in COLLEGES)}. "
                    f"Next up: {', '.join(NEXT_UP)}. Need a different one? Order it for $27 under \"Which college?\" on the main Hidden Priorities page, type the college at checkout, and I'll get it done within 24 hours of payment.")
     faqs = [("Does it work for any college?", any_college),
@@ -1106,7 +1106,7 @@ def unlocked(c):
              '<p style="color:#fff">I study your student\'s whole file, tell them exactly what to write, and review every line in Google Doc comments, including what NOT to change. '
              'You already paid $27 for this page: email me when you book and I\'ll credit it back.</p>'
              f'<a class="btn" href="{PAY_249}" target="_blank" rel="noopener"><span>College Plan · $249</span><small>First college, every essay included. $149 for each added one</small></a></div>'
-             f'<p class="fine"><b>Already wrote it?</b> Feedback only is $49 an essay and $19 a short answer: the 3 biggest fixes and a label, Ready to submit, Needs a fix or Needs a rethink. It does not include college research or matching to your student. <a href="/#feedback">Get feedback only →</a></p>'
+             f'<p class="fine"><b>Already wrote it?</b> Feedback only is $49 an essay and $19 a short answer: the 3 biggest fixes and a label, Ready to submit, Needs a fix or Needs a rethink. It does not include college research or matching to your student. <a href="/essays/#fb">Get feedback only →</a></p>'
              f'<p class="fine">Lost this page? Email <a href="mailto:{EMAIL}">{EMAIL}</a> and I\'ll resend the link. Please keep it to your family.</p>'
              f'<p class="fine">Researched for the 2026-27 application year. Colleges change their pages, so open each link the week you submit.</p></section>')
     titles = json.dumps([p["title"] for p in c["priorities"]])
