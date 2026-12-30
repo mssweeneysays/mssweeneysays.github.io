@@ -2,12 +2,12 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Your scholarship plan · Ms Sweeney Says</title>
+<title>Your plan · Ms Sweeney Says</title>
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ms Sweeney Says">
-<meta property="og:title" content="Your scholarship plan · Ms Sweeney Says">
-<meta property="og:description" content="Your private scholarship page from Ms Sweeney.">
+<meta property="og:title" content="Your plan · Ms Sweeney Says">
+<meta property="og:description" content="Your private page from Ms Sweeney.">
 <meta property="og:url" content="https://mssweeneysays.github.io/for/ary-3e94ab3e/">
 <meta property="og:image" content="https://mssweeneysays.github.io/for/og.png?v=20261122b">
 <meta property="og:image:width" content="1200">
@@ -86,9 +86,71 @@
   .fav .hand{font-size:29px;line-height:1.25;margin:0 0 8px}
   .sig{font-size:34px;line-height:1.2}
   .match td{min-width:0}
+  .topnav{position:sticky;top:0;z-index:20;background:#F6F2E8;margin:0 -4px 14px;padding:10px 4px 8px;box-shadow:0 1px 0 var(--line)}
+  .tabs{display:flex;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .tabs a{flex:1 0 auto;min-height:48px;box-sizing:border-box;text-align:center;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:7px 14px;font-weight:800;font-size:16px;line-height:1.25}
+  .tabs a small{display:block;font-size:12px;font-weight:700;color:var(--muted)}
+  .tabs a[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+  .tabs a[aria-selected=true] small{color:#fff}
+  .tabs a:focus-visible,.jump a:focus-visible{outline:3px solid var(--cobalt);outline-offset:2px}
+  .jump{display:flex;gap:8px;margin-top:8px;font-size:14px;font-weight:800;flex-wrap:wrap}
+  .jump a{color:var(--cobalt);padding:6px 14px;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:999px}
+  .panel[hidden],.jump[hidden]{display:none}
+  .panel section{scroll-margin-top:142px}
 </style>
 </head>
 <body><main class="wrap">
+<div class="topnav"><div class="tabs" role="tablist" aria-label="Ary's projects">
+<a role="tab" id="tab-emory" href="#emory" aria-controls="panel-emory">Emory<small>Due Fri, Jan 1</small></a>
+<a role="tab" id="tab-scholarship" href="#scholarship" aria-controls="panel-scholarship">Scholarship<small>Due Thu, Dec 31</small></a></div>
+<nav class="jump" data-for="emory" aria-label="In the Emory tab"><a href="#emory-moves">3 moves</a><a href="#emory-facts">Facts</a><a href="#emory-todo">Checklist</a></nav>
+<nav class="jump" data-for="scholarship" aria-label="In the Scholarship tab"><a href="#research">Research</a><a href="#moves">3 moves</a><a href="#todo">Checklist</a></nav></div>
+<div class="panel" id="panel-emory" role="tabpanel" aria-labelledby="tab-emory">
+<header class="hero"><div class="eyebrow">Your Emory plan · made for Ary</div>
+<h1>The builder who <span class="hl">asks why</span></h1>
+<p class="sub">Your 2 essays are full of big, thoughtful questions. Now let's show Emory where they came&nbsp;from.</p>
+<div class="deadline"><div class="dl-box"><b>Jan 1</b><span>Emory, Regular Decision</span></div><div class="dl-box dl-days"><b id="days-e">3</b><span>days left</span></div></div></header>
+<section class="parent-box"><div class="kicker">For your parent · 3 lines</div><h2>The short version</h2><ol>
+<li><b>What's strong:</b> Ary's ideas are thoughtful, and every Emory program she names is real. She doesn't have to start over on either essay.</li>
+<li><b>The moves that matter:</b> show 1 real disagreement, show where 1 question came from, and trade 1 belief for proof. About 55 minutes total.</li>
+<li><b>What's next:</b> Ary revises in the same Google Doc and submits Thursday, Dec 31, a day early.</li></ol></section>
+<section class="label-card"><div class="kicker">Your essay card</div><h2>Where your essays are <span class="hl">and where they're going</span></h2>
+<div class="tbl"><table class="match"><thead><tr><th>Essay</th><th>Now</th><th>After your moves</th></tr></thead><tbody>
+<tr><td>Disagreement</td><td><span class="part">Strong start</span></td><td><span class="ok">Ready to submit</span></td></tr>
+<tr><td>Academic interests</td><td><span class="part">Almost there</span></td><td><span class="ok">Ready to submit</span></td></tr></tbody></table></div>
+</section>
+<section><div class="kicker">What a reader remembers</div><h2>The 3 words <span class="hl">next to your name</span></h2><p class="frame">Now</p><div class="words"><span>thoughtful</span><span>curious</span><span>ambitious</span></div><p class="frame">After your moves</p><div class="words after"><span>hands-on</span><span>open-minded</span><span>builder</span></div></section>
+<section id="emory-moves"><div class="kicker">⬆️ Your Top 3 moves</div><h2>3 moves, <span class="hl">most important first</span></h2><p class="lede">Each one matches a ⬆️ comment in your Google Doc. Your typing saves on this phone only.</p>
+<div class="move"><h3>1 · Show 1 real disagreement <span class="time">(~25 min)</span></h3><p class="rv">Where: the middle of your disagreement essay. A small, everyday one is perfect. Leave out&nbsp;names.</p><div class="ex"><b>Made-up example (a different student)</b>"Our stage manager wanted to cut my porch set. I asked why before I argued. It took 40 seconds to move. We kept only the door."</div><p class="frame">Your turn: "___ and I disagreed about ___. I asked ___. I learned ___, so we ___."</p>
+<textarea class="field mine" data-k="e1" aria-label="Your turn: Show 1 real disagreement"></textarea><div class="saved" aria-live="polite"></div></div>
+<div class="move"><h3>2 · Show where 1 question came from <span class="time">(~20 min)</span></h3><p class="rv">Where: the 3 questions in your academic interests essay. Keep 1. Swap the other 2 for the moment that made you&nbsp;ask.</p><div class="ex"><b>Made-up example (a different student)</b>"At our school garden, the tomatoes by the brick wall ripened 2 weeks early. I wanted to know why."</div><p class="frame">Your turn: "When I ___ for my shop, I noticed ___. I wanted to know ___."</p>
+<textarea class="field mine" data-k="e2" aria-label="Your turn: Show where 1 question came from"></textarea><div class="saved" aria-live="polite"></div></div>
+<div class="move"><h3>3 · Trade the belief for proof <span class="time">(~10 min)</span></h3><p class="rv">Where: your sentence about the Business &amp; Society Institute. Say what you did and what you want to learn&nbsp;there.</p><div class="ex"><b>Made-up example (a different student)</b>"because I fix bikes for free and want to know who our bus routes miss"</div><p class="frame">Your turn: "because I ___ and want to learn ___"</p>
+<textarea class="field mine" data-k="e3" aria-label="Your turn: Trade the belief for proof"></textarea><div class="saved" aria-live="polite"></div></div>
+</section>
+<section><div class="kicker">💛 My favorite</div><h2>My favorite line <span class="hl">in your essays</span></h2><div class="fav"><p class="hand">So honest!</p><p>It's marked 💛 in your disagreement essay. It's the line I'd write next to your name if I were speaking up for you. Keep it exactly where it&nbsp;is.</p></div></section>
+<section id="emory-facts"><div class="kicker">✅ Fact check</div><h2>I checked <span class="hl">your Emory facts</span></h2>
+<div class="means"><b>Real and current</b>Goizueta Business School, economics, psychology and the Business &amp; Society Institute are all real and current. You can keep every&nbsp;one.</div>
+<div class="twin"><b>Good to know</b>First-years start at Emory College or Oxford College. They move into Goizueta after they finish its required classes. Your essay already works with&nbsp;that.</div>
+</section>
+<section id="emory-todo"><div class="kicker">Thursday's plan</div><h2>Your checklist, <span class="hl">in order</span></h2><p class="todo-hint">Tap each one when it's done ✓ (saved on your phone only)</p>
+<ul class="todo" id="todo-emory">
+<li><label><input type="checkbox"><div><b><span class="step-n">1</span>Move 1: your disagreement <span class="time">(~25 min)</span></b><span class="when">Thursday, Dec 31</span><span>3 messy sentences is perfect.</span></div></label></li>
+<li><label><input type="checkbox"><div><b><span class="step-n">2</span>Moves 2 and 3: academic interests <span class="time">(~30 min)</span></b><span class="when">Thursday</span></div></label></li>
+<li><label><input type="checkbox"><div><b><span class="step-n">3</span>Check your counts and read both out loud <span class="time">(~10 min)</span></b><span class="when">Thursday</span><span>200 words for academic interests, 150 for disagreement.</span></div></label></li>
+<li><label><input type="checkbox"><div><b><span class="step-n">4</span>Preview, then submit <span class="time">(~15 min)</span></b><span class="when">Thursday</span><span>Make sure both last sentences made it in. Then take Friday off!</span></div></label></li>
+</ul><p class="progress" id="progress-emory" aria-live="polite">0 of 4 done</p>
+</section>
+<section class="take"><div class="kicker">From Ms Sweeney</div><div class="take-head"><img src="../../assets/amanda.jpg" alt="Amanda Sweeney" width="84" height="84"><p><b>Amanda Sweeney</b>Former AP English teacher and college admissions reader</p></div>
+<blockquote>You have real stories behind these ideas, Ary. Let Emory see 2 of&nbsp;them.</blockquote><p class="sig">— Ms Sweeney</p></section>
+<section><div class="kicker">Sources</div><h2 style="font-size:20px">Where this comes from</h2><div class="src">Checked Dec 29, 2026. Emory's own site has the final word on dates and rules.<ol>
+<li><a href="https://blog.emoryadmission.com/2024/07/emorys-short-answer-questions-2024-25/">Emory's 2026-27 short answer questions</a> (questions, word counts)</li>
+<li><a href="https://apply.emory.edu/apply/first-year/plans-deadlines/index.html">Plans and deadlines</a></li>
+<li><a href="https://apply.emory.edu/majors-minors.html">Majors and minors</a> (business, economics, psychology)</li>
+<li><a href="https://goizueta.emory.edu/node/771">Business &amp; Society Institute</a></li>
+<li><a href="https://goizueta.emory.edu/undergraduate-business-degree/eligibility/application">How students enter Goizueta</a></li></ol></div></section>
+</div>
+<div class="panel" id="panel-scholarship" role="tabpanel" aria-labelledby="tab-scholarship">
 <header class="hero"><div class="eyebrow">Your scholarship plan · made for Ary</div>
 <h1>The athlete who <span class="hl">makes room</span> for others</h1>
 <p class="sub">I looked into who is giving this scholarship and what they care about. You're already doing the work they want to support. Now let's make sure they see it.</p>
@@ -97,7 +159,7 @@
 <li><b>What's strong:</b> Ary's work in the community lines up closely with what this foundation funds. No restart needed.</li>
 <li><b>The moves that matter:</b> show 1 captain moment, show 1 kid she helped, and cut 66 words to make room. About 45 minutes total.</li>
 <li><b>What's next:</b> Ary revises in the same Google Doc and submits Wed Dec 30, a day early.</li></ol></section>
-<section><div class="kicker">🔎 The research</div><h2>Who's behind <span class="hl">this scholarship</span></h2>
+<section id="research"><div class="kicker">🔎 The research</div><h2>Who's behind <span class="hl">this scholarship</span></h2>
 <p class="lede">The Power of Sports Foundation, in Boca Raton. It started in 2025. Its goal is to make the world better through sports.</p>
 <div class="stories">
 <div><b>3 awards, $10,000 each</b>For seniors in Palm Beach, Broward and Miami-Dade who play a school&nbsp;sport.</div>
@@ -123,7 +185,7 @@
 <tr><td>Word count</td><td><span class="part">650</span> That's the limit. Cut first, then add. Aim for 640.</td></tr>
 </tbody></table></div></section>
 <section><div class="kicker">What a judge remembers</div><h2>The 3 words <span class="hl">next to your name</span></h2><p class="frame">Now</p><div class="words"><span>driven</span><span>capable</span><span>generous</span></div><p class="frame">After your moves</p><div class="words after"><span>kind</span><span>trusted</span><span>door-opener</span></div></section>
-<section><div class="kicker">⬆️ Your Top 3 moves</div><h2>3 moves, <span class="hl">most important first</span></h2><p class="lede">Each one matches a ⬆️ comment in your Google Doc. Your typing saves on this phone only.</p>
+<section id="moves"><div class="kicker">⬆️ Your Top 3 moves</div><h2>3 moves, <span class="hl">most important first</span></h2><p class="lede">Each one matches a ⬆️ comment in your Google Doc. Your typing saves on this phone only.</p>
 <div class="move"><h3>1 · Show 1 captain moment <span class="time">(~20 min)</span></h3><p class="rv">Where: your sentence about what being captain means. Swap it for 2 or 3 sentences about 1 teammate, 1 hard day and what you did.</p>
 <div class="ex"><b>Made-up example (a different student)</b>"After our relay lost, Priya sat alone on the bus with her hood up. I sat down and asked about dinner, not the race. On Monday, she was first in the pool."</div><p class="frame">Your turn: "When ___ happened, my teammate ___. I ___. After that, ___."</p>
 <textarea class="field mine" data-k="m1" aria-label="Your turn: Show 1 captain moment"></textarea><div class="saved" aria-live="polite"></div></div>
@@ -158,13 +220,40 @@
 <li><a href="https://www.thepowerofsports.com/terms-and-conditions">The foundation's impact page</a> (its 2030 goal for girls and women)</li>
 <li><a href="https://thepowerofsports.jotform.com/262126303161949">The application form</a> (question, word limit, extra files)</li>
 <li><a href="https://www.upressonline.com/2026/02/how-the-power-of-sports-is-uplifting-florida-atlantic-and-the-boca-raton-community/">University Press</a> (how the foundation started)</li></ol></div></section>
+</div>
 <footer><span class="me">Made for Ary by Ms Sweeney · Ms Sweeney Says</span></footer></main>
 <script>
 (function(){
-  var d = document.getElementById('days');
-  var due = new Date('2027-01-01T04:59:00Z');
-  var n = Math.ceil((due - new Date()) / 86400000);
-  d.textContent = n > 0 ? n : 0;
+  // Whole calendar days left, counted in Eastern Time
+  var today = new Intl.DateTimeFormat('en-CA', {timeZone:'America/New_York', year:'numeric', month:'2-digit', day:'2-digit'}).format(new Date());
+  function left(id, due){
+    var n = Math.round((Date.parse(due) - Date.parse(today)) / 86400000), el = document.getElementById(id);
+    el.textContent = n > 0 ? n : (n === 0 ? 'Today' : 'Done');
+    el.nextElementSibling.textContent = n > 1 ? 'days left' : (n === 1 ? 'day left' : (n === 0 ? "is the day. You've got this!" : 'This date has passed'));
+  }
+  left('days', '2026-12-31'); left('days-e', '2027-01-01');
+  // Tabs. A link with no # opens whatever is due next.
+  var names = ['emory', 'scholarship'];
+  function show(fromTap){
+    var h = location.hash.slice(1), t = null, target = h && document.getElementById(h);
+    names.forEach(function(n){ if (h === n || (target && document.getElementById('panel-' + n).contains(target))) t = n; });
+    if (!t) t = today > '2026-12-31' ? 'emory' : 'scholarship';
+    names.forEach(function(n){
+      var on = n === t, tab = document.getElementById('tab-' + n);
+      document.getElementById('panel-' + n).hidden = !on;
+      document.querySelector('.jump[data-for=' + n + ']').hidden = !on;
+      tab.setAttribute('aria-selected', on); tab.tabIndex = on ? 0 : -1;
+    });
+    if (target) target.scrollIntoView(); else if (fromTap) window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', function(){ show(true); });
+  document.querySelector('.tabs').addEventListener('keydown', function(e){
+    if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+    var i = names.indexOf(document.activeElement.id.slice(4)); if (i < 0) return;
+    var n = names[(i + (e.key === 'ArrowRight' ? 1 : names.length - 1)) % names.length];
+    location.hash = n; document.getElementById('tab-' + n).focus(); e.preventDefault();
+  });
+  show(false);
   var KEY = 'msd-ary-3e94ab3e', saved = {};
   try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch(e) {}
   function save(){ try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch(e) {} }
@@ -178,6 +267,16 @@
     b.addEventListener('change', function(){ saved['t' + i] = b.checked; save(); update(); });
   });
   update();
+  var eb = document.querySelectorAll('#todo-emory input');
+  function eup(){
+    var c = 0; eb.forEach(function(b){ if (b.checked) c++; });
+    document.getElementById('progress-emory').textContent = c === eb.length ? 'All done. Go celebrate. 🎉' : c + ' of ' + eb.length + ' done';
+  }
+  eb.forEach(function(b, i){
+    b.checked = !!saved['et' + i];
+    b.addEventListener('change', function(){ saved['et' + i] = b.checked; save(); eup(); });
+  });
+  eup();
   document.querySelectorAll('.mine').forEach(function(el){
     var k = el.getAttribute('data-k');
     if (saved[k]) el.value = saved[k];
