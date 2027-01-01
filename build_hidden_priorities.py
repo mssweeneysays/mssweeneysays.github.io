@@ -666,6 +666,154 @@ dict(
       there=("At Penn, I'll study Urban Studies in the College because I want to keep working with cities on real problems. I want to take it further: help towns use data to keep kids safe.",
              "Penn has many partnerships.")),
   ]),
+dict(
+  slug="harvard", name="Harvard", key="e990a583", deadline="Jan 1",
+  pay27="#pending",  # swap in the Harvard $27 PayPal link once Amanda creates it. Until then Harvard isn't built.
+  prompt_note=("Harvard has no Why Harvard essay. Instead, it asks 5 short questions, 150 words at most each: "
+               "how your life experiences will help you contribute to Harvard, a time you strongly disagreed with someone, "
+               "the activities, jobs, travel or family responsibilities that shaped you, how you hope to use your Harvard education, "
+               "and the top 3 things your roommates might like to know about you. "
+               "The cards below help you write 3 sentences: a moment, a proof, and what you'll do at Harvard. "
+               "Use the \"At Harvard, I'll\" sentence in question 1 or question 4. Leave it out of the other 3."),
+  homework=("Write the numbers 1 to 5 down a page. Next to each, write 1 true story from your life. "
+            "If the same story shows up twice, pick a new one. Harvard gives you 5 chances to show 5 sides of you."),
+  free_good=("When my sister stopped driving Grandma to the doctor, I thought she was being lazy. "
+             "So I asked, and she told me she was scared to drive at night. I took nights, and she took mornings. "
+             "At Harvard, I'll ask one more question before I decide someone is wrong."),
+  free_vague=("When I disagreed with my friend, I learned that everyone's opinion matters. "
+              "At Harvard, I'll meet people from all over the world."),
+  asks_cta_title="Not sure which story goes with which of Harvard's 5 questions?",
+  asks_cta_body=("That's the first thing I settle with your student: 5 questions, 5 different stories, and which hidden priority each one should show."),
+  skip=["\"Harvard is the best\" or anything about prestige or rankings.",
+        "Widener Library, the Yard, \"Veritas\" or Legally Blonde.",
+        "Famous alumni, or a professor whose work you've never read.",
+        "Admit rates, financial aid, or Harvard in the news.",
+        "A hot-button political fight, picked to look brave, for the disagreement question.",
+        "3 jokes for your roommates with nothing true underneath."],
+  priorities=[
+    dict(title="Disagreeing well", lenses="L (Language it repeats) + K (Key numbers: who it admits and how)",
+      says=("Harvard says it changed its admissions process to value students who can \"engage constructively with different perspectives, show empathy.\" "
+            "Everyone on the Harvard College admissions committee took training on it in September 2025. And 1 of the 5 questions asks about a time you \"strongly disagreed with someone.\""),
+      sources=[("Harvard: Admissions and early student experiences (updated Nov 2026)", "https://www.harvard.edu/task-force-on-antisemitism/admissions-and-early-student-experiences/"),
+               ("Harvard College: Intellectual Vitality", "https://intellectualvitality.college.harvard.edu/"),
+               ("Harvard's 2026-27 questions (PDF)", "https://college.harvard.edu/sites/default/files/2026-08/Harvard_FY_supplement_2026-2027.pdf")],
+      tells="Harvard wants students who can disagree without trying to win.",
+      one="I listened to someone I disagreed with, and something changed because I did.",
+      fit="you changed your mind, even a little, or helped 2 sides get something done.",
+      extra="question 2, the disagreement question. It can also fit question 1.",
+      skipif="your story ends with you proving the other person wrong.",
+      act_look="a team, a job, a group project, student government, debate, a shared bedroom, or a family decision.",
+      act_yes=["Split driving Grandma with my sister after we argued about it", "Got 2 halves of the band to agree on 1 set list"],
+      act_no="\"Debate team, 3 years.\" Winning an argument isn't the match. Learning from one is.",
+      ess_look="a time you thought you were right, asked a question, and found out there was more to it.",
+      bulbs=["Who do you argue with but still love?", "When did 1 question change how you saw someone?",
+             "What did you used to believe that you don't anymore?"],
+      moment=("My sister stopped driving Grandma to the doctor, and I thought she was being lazy.", "I've always respected other people's opinions."),
+      proof=("I asked her why. She was scared to drive at night. So I took nights, she took mornings, and Grandma hasn't missed a visit in 8 months.", "I learned that everyone's opinion matters."),
+      there=("At Harvard, I'll bring that habit to my first-year writing class: ask one more question before I decide someone is wrong. I want to take it further: help my dorm solve fights the way my sister and I did.",
+             "Harvard's diverse community will open my mind.")),
+    dict(title="Using AI, with your own judgment in charge", lenses="U (Up top) + N (News + money)",
+      says=("On the first day of fall classes in 2026, Harvard's president talked about how fast AI is speeding up research. "
+            "Harvard's own news site summed up his message: AI is a powerful tool, and human intelligence and values stay in charge. "
+            "The student newspaper also reports that AI training became required in first-year writing classes in spring 2026."),
+      sources=[("Harvard Gazette: Garber at Morning Prayers (Sept 2026)", "https://news.harvard.edu/gazette/story/2026/09/our-university-is-at-its-heart-an-affirmation-of-humanity/"),
+               ("Harvard President: Remarks from Morning Prayers 2026", "https://www.harvard.edu/president/speeches/2026/remarks-from-morning-prayers-2026/"),
+               ("The Harvard Crimson, student newspaper: AI training in first-year writing (April 2026)", "https://www.thecrimson.com/article/2026/4/23/expository-writing-ai/")],
+      tells="Harvard wants students who use new tools and still think for themselves.",
+      one="I use new tools, I check their work, and the thinking is mine.",
+      fit="you used AI or another tool on something real and caught where it was wrong.",
+      extra="question 4, how you'll use your education. It can also fit question 3 if it's a real activity.",
+      skipif="your only link is \"AI will change the world.\"",
+      act_look="coding, research, a club, a job, a small business, or any project where you checked a tool's work.",
+      act_yes=["Checked a clinic's AI-translated flyers by hand and fixed 11 mistakes", "Built a schedule tool for my job, then kept the parts people did better"],
+      act_no="\"Uses AI to study.\" Using it isn't the match. Catching it, or choosing not to use it, is.",
+      ess_look="a time the fast answer was wrong, or a time you did something the slow way on purpose.",
+      bulbs=["When did a tool get something wrong that you knew was right?", "What do you refuse to let a computer do for you?",
+             "Who would get hurt if no one checked the answer?"],
+      moment=("My aunt read \"once a day\" on her pills. In Spanish, \"once\" means 11.", "I'm fascinated by artificial intelligence."),
+      proof=("Her clinic used AI to translate its flyers. I checked all 6 by hand, found 11 mistakes, and now 2 of us read every page before it prints.", "I'm very good with technology."),
+      there=("At Harvard, I'll study computer science and language together because I care what happens when a machine gets 1 word wrong. I want to take it further: build health tools my aunt can trust.",
+             "Harvard is a leader in AI.")),
+    dict(title="Chasing a big science question", lenses="N (News + money)",
+      says=("In September 2026, Harvard launched a $150 million research plan. It names neuroscience, immunology, quantum, artificial intelligence, and energy and climate. "
+            "That money is for faculty, but students do research too: the Harvard College Research Program helps pay for undergraduate projects in every major."),
+      sources=[("Harvard Gazette: $150 million research initiative (Sept 2026)", "https://news.harvard.edu/gazette/story/2026/09/harvard-launches-150-million-research-initiative/"),
+               ("Harvard College Research Program", "https://uraf.harvard.edu/hcrp")],
+      tells="If your student already chases questions in one of these fields, it lines up with where Harvard is putting its money right now.",
+      one="I have a question I can't let go of, and I've already started on it.",
+      fit="you asked your own question in one of these fields and did something to answer it.",
+      extra="question 4. Put the project itself in your activities list or question 3.",
+      skipif="you aren't into these fields. That's fine. Don't fake it. The other 5 priorities fit any major.",
+      act_look="science fair, a lab, a long paper, a coding project, a garden, a weather log, or a health question in your family.",
+      act_yes=["Logged my grandpa's sleep and memory for 90 days", "Measured how hot 14 bus stops get in July"],
+      act_no="\"Attended a summer science program.\" Being there isn't the match. Your own question is.",
+      ess_look="a question that started at home, at work or outside, and kept going after the assignment was over.",
+      bulbs=["What question do you look up when no one assigned it?", "What's happening to someone you love that science can't explain yet?",
+             "What have you measured, counted or tracked just to find out?"],
+      moment=("My grandpa forgot my name on a Tuesday and remembered it on Wednesday. I wanted to know why.", "I've always loved science."),
+      proof=("I logged his sleep and his memory for 90 days. His worst days came after his worst nights, and his doctor changed when he takes his medicine.", "I've taken every science class at my school."),
+      there=("At Harvard, I'll study neuroscience and apply to the Harvard College Research Program because I want to keep asking about sleep and memory. I want to take it further: help families like mine know what to watch for.",
+             "Harvard has world-class labs.")),
+    dict(title="What you bring to the people you live with", lenses="L (Language it repeats) + C (Campus + community)",
+      says=("2 of Harvard's 5 questions are about other people: how your life will help you \"contribute to Harvard,\" "
+            "and the \"Top 3 things your roommates might like to know about you.\""),
+      sources=[("Harvard's 2026-27 questions (PDF)", "https://college.harvard.edu/sites/default/files/2026-08/Harvard_FY_supplement_2026-2027.pdf")],
+      tells="Harvard is picking roommates and neighbors, not just students.",
+      one="Here's the specific way I make a place better for the people in it.",
+      fit="there's 1 small thing you do that people would miss if you stopped.",
+      extra="question 5, the roommate question, and question 1.",
+      skipif="your only link is \"I'm a people person.\"",
+      act_look="cooking, rides, a group chat you run, a house rule you made up, a team tradition, or taking care of family.",
+      act_yes=["Make soup for 6 every Sunday, and anyone can come", "Run the group chat that actually gets plans made"],
+      act_no="\"Friendly and outgoing.\" A trait isn't the match. A thing you do every week is.",
+      ess_look="a habit, a joke, a food or a rule that only the people who live with you know about.",
+      bulbs=["What would your family miss most the week after you leave?", "What do people always come to you for?",
+             "What's a rule you made up that stuck?"],
+      moment=("The first Sunday after my parents split up, no one knew what to do about dinner. So I made soup.", "I love being around people."),
+      proof=("I've made it every Sunday for 2 years. It started with 3 bowls. Now it's 6, and 2 of them are neighbors.", "I'm a great friend and a good listener."),
+      there=("At Harvard, I'll make soup for my floor on Sundays because I know what it's like when no one's sure where to sit. I want to take it further: make it the night anyone can knock.",
+             "I can't wait to make lifelong friends at Harvard.")),
+    dict(title="Leading where no one gives you a title", lenses="K (Key numbers: who it admits and how)",
+      says=("In fall 2025, Harvard College updated its admissions process to say that leadership in a faith community is valued the same as other kinds of leadership. "
+            "And question 3 puts jobs and family responsibilities right next to activities."),
+      sources=[("Harvard: Admissions and early student experiences (updated Nov 2026)", "https://www.harvard.edu/task-force-on-antisemitism/admissions-and-early-student-experiences/"),
+               ("Harvard's 2026-27 questions (PDF)", "https://college.harvard.edu/sites/default/files/2026-08/Harvard_FY_supplement_2026-2027.pdf")],
+      tells="Leading at home, at work or in a faith community counts. You don't need to be president of a club.",
+      one="People count on me, and something is different because I led.",
+      fit="people depend on you somewhere that never shows up as a school title.",
+      extra="question 3 and your activities list.",
+      skipif="you'd only be listing titles you already have in your activities list.",
+      act_look="a job, raising siblings, a family business, a church, mosque, temple or synagogue, translating, or coaching little kids.",
+      act_yes=["Train every new hire at the grocery store, 9 so far", "Run the nursery at my church so 12 parents can sit in the service"],
+      act_no="\"President of 3 clubs.\" A title isn't the match. What changed because of you is.",
+      ess_look="a time someone handed you a job no one else wanted, and you made it work better.",
+      bulbs=["Who would call you first if something went wrong?", "What do you run that no one voted you into?",
+             "What works better now than before you got there?"],
+      moment=("On my 3rd week at the grocery store, the new cashier cried in the break room.", "I've always been a natural leader."),
+      proof=("I wrote her a 1-page cheat sheet. My manager now gives it to everyone, and I've trained 9 people with it.", "I've held many leadership positions."),
+      there=("At Harvard, I'll look for the jobs that need someone to show up every week, because that's where I do my best work. I want to take it further: make the first month easier for whoever comes next.",
+             "I will be a leader on campus.")),
+    dict(title="Turning what you learn into service", lenses="C (Campus + community)",
+      says=("Harvard College's Mindich Program offers courses that mix classwork with real community work. "
+            "Harvard is also home to the Phillips Brooks House Association, a service group run by students."),
+      sources=[("Harvard: Mindich Program in Engaged Scholarship", "https://engagedscholarship.fas.harvard.edu/about"),
+               ("Harvard College: Public service", "https://publicservice.fas.harvard.edu/public-service-harvard-college")],
+      tells="Harvard likes students who use what they learn to help real people.",
+      one="I learned something, and I used it to help someone.",
+      fit="you can name who you helped and what changed for them.",
+      extra="question 4. It can also fit question 3.",
+      skipif="your only service is required hours you don't care about.",
+      act_look="tutoring, a community group, a job, helping neighbors, or a class project that left the classroom.",
+      act_yes=["Used my statistics class to show the food bank its busiest hours", "Taught 5 neighbors to spot scam texts"],
+      act_no="\"100 volunteer hours.\" Hours aren't the match. What changed is.",
+      ess_look="a time something from school turned out to be useful to someone outside it.",
+      bulbs=["Which class have you actually used outside school?", "Who is better off because you knew how to do something?",
+             "What problem near you could a class help fix?"],
+      moment=("At the food bank, 40 people stood in line on Tuesdays and no one came on Thursdays.", "I'm passionate about giving back."),
+      proof=("I used what I learned in statistics to chart 10 weeks of visits. They moved 4 volunteers to Tuesdays, and the wait dropped from 50 minutes to 20.", "I've volunteered over 100 hours."),
+      there=("At Harvard, I'll take a Mindich engaged scholarship course because I want my classes to leave the classroom. I want to take it further: help small food banks use their own numbers.",
+             "Harvard will help me change the world.")),
+  ]),
 ]
 
 NEXT_UP = ["Harvard", "Northwestern", "Brown", "Syracuse", "USC", "Purdue", "Michigan"]
@@ -1112,7 +1260,7 @@ def unlocked(c):
             + "".join(f'<label class="check"><input type="checkbox" data-k="c{i}{j}"> {t}</label>' for j, t in enumerate(
                 ["Only I could have written this.", "It has at least 1 number.", f"It names something real at {c['name']}.", "Nothing is made up."]))
             + '</div></div>'
-            + cta("Next step, with me", *[x.format(name=c["name"], n3=3 * n) for x in PRIORITY_CTA[min(i, len(PRIORITY_CTA) - 1)]])
+            + cta("Next step, with me", *[x.format(name=c["name"], n3=3 * n) for x in PRIORITY_CTA[-1 if i == n - 1 else i % 3]])
             + '</section>')
     o.append('<section id="mine"><p class="kicker">Step 4</p><h2>Your sentences, all together</h2>'
              '<p>Everything you wrote above, in one place. Copy it into your draft, then write the essay in your own words around it.</p>'
